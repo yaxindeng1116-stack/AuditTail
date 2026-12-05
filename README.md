@@ -1,7 +1,5 @@
 # AuditTail Training
 
-From the ACL27 project root, activate a Python environment and install the dependencies.
-
 ```bash
 bash reproduction/setup.sh
 ```
