@@ -1,0 +1,803 @@
+{"case_id":"CASE-0001","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"A buyer requests a return for a failed module."}
+{"case_id":"CASE-0001","node_id":"IN.02","status":"known","value":"enterprise delegate","available_at":0,"revision":1,"evidence":"The request comes from the purchasing company's receiving agent."}
+{"case_id":"CASE-0001","node_id":"IN.04","status":"known","value":"closed price concession","available_at":0,"revision":1,"evidence":"The line already received a service-price credit before the failure."}
+{"case_id":"CASE-0002","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0002","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0002","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0018","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0018","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0034","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0034","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0034","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0050","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0050","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0066","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0066","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0066","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0082","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0082","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0098","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0098","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0098","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0114","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0114","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0130","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0130","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0130","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0146","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0146","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0162","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0162","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0162","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0178","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0178","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0194","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0194","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0194","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0210","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0210","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0226","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0226","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0226","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0242","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0242","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0258","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0258","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0258","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0274","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0274","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0290","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0290","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0290","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0306","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0306","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0322","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0322","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0322","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0338","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0338","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0354","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0354","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0354","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0370","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0370","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0386","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0386","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0386","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0402","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0402","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0418","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0418","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0418","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0434","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0434","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0450","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0450","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0450","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0466","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0466","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0482","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0482","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0482","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0498","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0498","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0514","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0514","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0514","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0530","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0530","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0546","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0546","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0546","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0562","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0562","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0578","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0578","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0578","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0594","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0594","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0610","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0610","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0610","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0626","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0626","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0642","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0642","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0642","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0658","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0658","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0674","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0674","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0674","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0690","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0690","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0706","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0706","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0706","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0722","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0722","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0738","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0738","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0738","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0754","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0754","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0770","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0770","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0770","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0786","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0786","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0802","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0802","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0802","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0818","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0818","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0834","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0834","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0834","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0850","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0850","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0866","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0866","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0866","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0882","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0882","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0898","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0898","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0898","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0914","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0914","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0930","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0930","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0930","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0946","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0946","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0962","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0962","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0962","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0978","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0978","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0994","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0994","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-0994","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1010","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1010","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1026","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1026","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1026","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1042","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1042","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1058","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1058","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1058","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1074","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1074","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1090","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1090","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1090","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1106","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1106","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1122","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1122","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1122","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1138","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1138","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1154","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1154","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1154","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1170","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1170","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1186","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1186","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1186","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1202","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1202","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1218","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1218","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1218","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1234","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1234","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1250","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1250","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1250","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1266","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1266","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1282","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1282","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1282","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1298","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1298","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1314","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1314","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1314","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1330","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1330","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1346","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1346","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1346","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1362","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1362","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1378","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1378","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1378","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1394","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1394","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1410","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1410","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1410","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1426","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1426","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1442","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1442","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1442","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1458","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1458","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1474","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1474","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1474","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1490","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1490","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1506","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1506","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1506","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1522","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1522","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1538","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1538","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1538","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1554","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1554","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1570","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1570","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1570","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1586","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1586","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1602","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1602","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1602","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1618","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1618","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1634","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1634","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1634","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1650","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1650","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1666","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1666","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1666","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1682","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1682","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1698","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1698","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1698","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1714","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1714","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1730","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1730","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1730","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1746","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1746","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1762","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1762","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1762","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1778","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1778","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1794","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1794","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1794","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1810","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1810","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1826","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1826","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1826","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1842","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1842","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1858","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1858","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1858","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1874","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1874","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1890","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1890","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1890","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1906","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1906","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1922","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1922","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1922","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1938","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1938","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1954","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1954","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1954","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1970","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1970","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1986","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1986","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-1986","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2002","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2002","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2018","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2018","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2018","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2034","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2034","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2050","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2050","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2050","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2066","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2066","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2082","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2082","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2082","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2098","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2098","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2114","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2114","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2114","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2130","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2130","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2146","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2146","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2146","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2162","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2162","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2178","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2178","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2178","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2194","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2194","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2210","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2210","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2210","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2226","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2226","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2242","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2242","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2242","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2258","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2258","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2274","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2274","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2274","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2290","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2290","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2306","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2306","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2306","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2322","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2322","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2338","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2338","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2338","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2354","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2354","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2370","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2370","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2370","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2386","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2386","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2402","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2402","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2402","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2418","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2418","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2434","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2434","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2434","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2450","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2450","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2466","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2466","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2466","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2482","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2482","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2498","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2498","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2498","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2514","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2514","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2530","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2530","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2530","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2546","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2546","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2562","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2562","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2562","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2578","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2578","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2594","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2594","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2594","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2610","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2610","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2626","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2626","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2626","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2642","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2642","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2658","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2658","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2658","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2674","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2674","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2690","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2690","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2690","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2706","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2706","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2722","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2722","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2722","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2738","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2738","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2754","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2754","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2754","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2770","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2770","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2786","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2786","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2786","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2802","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2802","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2818","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2818","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2818","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2834","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2834","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2850","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2850","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2850","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2866","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2866","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2882","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2882","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2882","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2898","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2898","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2914","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2914","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2914","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2930","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2930","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2946","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2946","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2946","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2962","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2962","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2978","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2978","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2978","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2994","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-2994","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3010","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3010","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3010","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3026","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3026","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3042","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3042","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3042","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3058","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3058","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3074","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3074","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3074","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3090","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3090","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3106","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3106","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3106","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3122","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3122","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3138","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3138","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3138","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3154","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3154","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3170","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3170","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3170","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3186","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3186","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3202","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3202","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3202","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3218","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3218","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3234","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3234","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3234","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3250","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3250","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3266","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3266","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3266","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3282","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3282","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3298","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3298","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3298","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3314","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3314","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3330","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3330","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3330","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3346","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3346","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3362","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3362","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3362","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3378","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3378","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3394","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3394","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3394","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3410","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3410","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3426","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3426","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3426","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3442","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3442","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3458","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3458","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3458","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3474","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3474","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3490","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3490","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3490","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3506","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3506","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3522","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3522","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3522","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3538","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3538","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3554","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3554","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3554","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3570","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3570","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3586","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3586","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3586","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3602","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3602","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3618","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3618","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3618","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3634","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3634","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3650","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3650","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3650","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3666","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3666","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3682","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3682","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3682","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3698","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3698","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3714","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3714","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3714","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3730","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3730","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3746","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3746","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3746","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3762","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3762","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3778","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3778","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3778","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3794","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3794","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3810","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3810","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3810","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3826","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3826","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3842","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3842","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3842","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3858","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3858","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3874","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3874","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3874","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3890","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3890","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3906","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3906","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3906","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3922","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3922","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3938","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3938","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3938","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3954","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3954","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3970","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3970","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3970","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3986","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-3986","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4002","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4002","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4002","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4018","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4018","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4034","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4034","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4034","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4050","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4050","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4066","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4066","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4066","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4082","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4082","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4098","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4098","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4098","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4114","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4114","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4130","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4130","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4130","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4146","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4146","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4162","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4162","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4162","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4178","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4178","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4194","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4194","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4194","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4210","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4210","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4226","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4226","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4226","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4242","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4242","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4258","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4258","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4258","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4274","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4274","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4290","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4290","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4290","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4306","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4306","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4322","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4322","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4322","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4338","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4338","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4354","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4354","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4354","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4370","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4370","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4386","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4386","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4386","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4402","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4402","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4418","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4418","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4418","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4434","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4434","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4450","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4450","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4450","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4466","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4466","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4482","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4482","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4482","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4498","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4498","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4514","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4514","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4514","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4530","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4530","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4546","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4546","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4546","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4562","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4562","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4578","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4578","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4578","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4594","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4594","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4610","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4610","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4610","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4626","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4626","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4642","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4642","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4642","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4658","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4658","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4674","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4674","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4674","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4690","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4690","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4706","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4706","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4706","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4722","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4722","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4738","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4738","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4738","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4754","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4754","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4770","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4770","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4770","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4786","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4786","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4802","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4802","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4802","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4818","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4818","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4834","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4834","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4834","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4850","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4850","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4866","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4866","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4866","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4882","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4882","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4898","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4898","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4898","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4914","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4914","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4930","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4930","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4930","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4946","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4946","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4962","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4962","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4962","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4978","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4978","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4994","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4994","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-4994","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5010","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5010","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5026","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5026","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5026","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5042","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5042","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5058","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5058","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5058","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5074","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5074","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5090","node_id":"IN.01","status":"known","value":"return or repair","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5090","node_id":"IN.02","status":"known","value":"gift recipient","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5090","node_id":"IN.03","status":"known","value":"read only","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5106","node_id":"IN.01","status":"known","value":"multiple commitments","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}
+{"case_id":"CASE-5106","node_id":"IN.05","status":"known","value":"independent obligations","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped access record."}

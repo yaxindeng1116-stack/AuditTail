@@ -1,0 +1,1473 @@
+{
+  "version": "3.0.0",
+  "id": "inspection",
+  "entry": "WH.01",
+  "owner": "Returns warehouse",
+  "nodes": [
+    {
+      "id": "TASK.resolve_receipt_binding",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "resolve receipt binding",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign resolve receipt binding to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.quarantine_unmatched_return",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "quarantine unmatched return",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign quarantine unmatched return to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "WH.01",
+      "module": "inspection",
+      "type": "decision",
+      "title": "How is the received parcel matched to a return authorization?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How is the received parcel matched to a return authorization?",
+      "required_observations": [
+        "state_wh_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "authorization and item agree",
+          "guard": {
+            "field": "state_wh_01",
+            "equals": "authorization and item agree"
+          },
+          "kind": "call",
+          "target": "WH.09",
+          "resume": "WH.02",
+          "effect": "Bind the physical parcel to the correct remedy."
+        },
+        {
+          "outcome": "multiple open authorizations",
+          "guard": {
+            "field": "state_wh_01",
+            "equals": "multiple open authorizations"
+          },
+          "kind": "transition",
+          "target": "TASK.resolve_receipt_binding",
+          "effect": "resolve receipt binding"
+        },
+        {
+          "outcome": "unannounced parcel",
+          "guard": {
+            "field": "state_wh_01",
+            "equals": "unannounced parcel"
+          },
+          "kind": "transition",
+          "target": "TASK.quarantine_unmatched_return",
+          "effect": "quarantine unmatched return"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.split_accepted_and_outstanding_quantity",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "split accepted and outstanding quantity",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign split accepted and outstanding quantity to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.segregate_surplus_unit",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "segregate surplus unit",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign segregate surplus unit to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "WH.02",
+      "module": "inspection",
+      "type": "decision",
+      "title": "What quantity can the receipt discharge?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What quantity can the receipt discharge?",
+      "required_observations": [
+        "state_wh_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "authorized quantity received",
+          "guard": {
+            "field": "state_wh_02",
+            "equals": "authorized quantity received"
+          },
+          "kind": "transition",
+          "target": "WH.03",
+          "effect": "Release exactly one unit for remedy."
+        },
+        {
+          "outcome": "partial receipt",
+          "guard": {
+            "field": "state_wh_02",
+            "equals": "partial receipt"
+          },
+          "kind": "transition",
+          "target": "TASK.split_accepted_and_outstanding_quantity",
+          "effect": "split accepted and outstanding quantity"
+        },
+        {
+          "outcome": "overage",
+          "guard": {
+            "field": "state_wh_02",
+            "equals": "overage"
+          },
+          "kind": "transition",
+          "target": "TASK.segregate_surplus_unit",
+          "effect": "segregate surplus unit"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.quarantine_identity_discrepancy",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "quarantine identity discrepancy",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign quarantine identity discrepancy to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "WH.03",
+      "module": "inspection",
+      "type": "decision",
+      "title": "How does the scanned unit relate to the shipped identity?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How does the scanned unit relate to the shipped identity?",
+      "required_observations": [
+        "state_wh_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "serialized unit matches",
+          "guard": {
+            "field": "state_wh_03",
+            "equals": "serialized unit matches"
+          },
+          "kind": "transition",
+          "target": "WH.04",
+          "effect": "Apply \"serialized unit matches\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "approved service replacement",
+          "guard": {
+            "field": "state_wh_03",
+            "equals": "approved service replacement"
+          },
+          "kind": "call",
+          "target": "REP.06",
+          "resume": "WH.04",
+          "effect": "Accept the scanned substitute using the already verified serial chain."
+        },
+        {
+          "outcome": "wrong serial",
+          "guard": {
+            "field": "state_wh_03",
+            "equals": "wrong serial"
+          },
+          "kind": "transition",
+          "target": "TASK.quarantine_identity_discrepancy",
+          "effect": "quarantine identity discrepancy"
+        },
+        {
+          "outcome": "nonserialized lot",
+          "guard": {
+            "field": "state_wh_03",
+            "equals": "nonserialized lot"
+          },
+          "kind": "transition",
+          "target": "WH.05",
+          "effect": "Apply \"nonserialized lot\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.request_proportionate_accessory_resolution",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "request proportionate accessory resolution",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request proportionate accessory resolution to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "WH.04",
+      "module": "inspection",
+      "type": "decision",
+      "title": "Which accessory disposition applies to this unit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which accessory disposition applies to this unit?",
+      "required_observations": [
+        "state_wh_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "required accessory received",
+          "guard": {
+            "field": "state_wh_04",
+            "equals": "required accessory received"
+          },
+          "kind": "transition",
+          "target": "WH.05",
+          "effect": "Admit the unit to a complete functional inspection."
+        },
+        {
+          "outcome": "nonessential accessory absent",
+          "guard": {
+            "field": "state_wh_04",
+            "equals": "nonessential accessory absent"
+          },
+          "kind": "transition",
+          "target": "WH.05",
+          "effect": "Proceed with available tests and record that the absent accessory has no deduction."
+        },
+        {
+          "outcome": "required part missing",
+          "guard": {
+            "field": "state_wh_04",
+            "equals": "required part missing"
+          },
+          "kind": "transition",
+          "target": "TASK.request_proportionate_accessory_resolution",
+          "effect": "request proportionate accessory resolution"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "WH.05",
+      "module": "inspection",
+      "type": "decision",
+      "title": "Where did any new damage occur?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Where did any new damage occur?",
+      "required_observations": [
+        "state_wh_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "documented reverse transit",
+          "guard": {
+            "field": "state_wh_05",
+            "equals": "documented reverse transit"
+          },
+          "kind": "call",
+          "target": "LOG.10",
+          "resume": "WH.08",
+          "effect": "Keep additional transport damage separate from the original alleged fault."
+        },
+        {
+          "outcome": "no new damage",
+          "guard": {
+            "field": "state_wh_05",
+            "equals": "no new damage"
+          },
+          "kind": "transition",
+          "target": "WH.06",
+          "effect": "Apply \"no new damage\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "damage origin contested",
+          "guard": {
+            "field": "state_wh_05",
+            "equals": "damage origin contested"
+          },
+          "kind": "transition",
+          "target": "EV.03",
+          "effect": "Apply \"damage origin contested\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_independent_attribution",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "arrange independent attribution",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange independent attribution to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "WH.08",
+      "module": "inspection",
+      "type": "decision",
+      "title": "Can the original defect be inspected independently of transport damage?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Can the original defect be inspected independently of transport damage?",
+      "required_observations": [
+        "state_wh_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "distinct diagnosable defect",
+          "guard": {
+            "field": "state_wh_08",
+            "equals": "distinct diagnosable defect"
+          },
+          "kind": "call",
+          "target": "EV.09",
+          "resume": "WH.06",
+          "effect": "Keep the buyer remedy eligible for inspection despite new damage."
+        },
+        {
+          "outcome": "masked defect",
+          "guard": {
+            "field": "state_wh_08",
+            "equals": "masked defect"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_independent_attribution",
+          "effect": "arrange independent attribution"
+        },
+        {
+          "outcome": "carrier admits total loss",
+          "guard": {
+            "field": "state_wh_08",
+            "equals": "carrier admits total loss"
+          },
+          "kind": "transition",
+          "target": "FIN.02",
+          "effect": "Apply \"carrier admits total loss\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "WH.06",
+      "module": "inspection",
+      "type": "decision",
+      "title": "What does the agreed inspection establish?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What does the agreed inspection establish?",
+      "required_observations": [
+        "state_wh_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "original covered defect confirmed",
+          "guard": {
+            "field": "state_wh_06",
+            "equals": "original covered defect confirmed"
+          },
+          "kind": "transition",
+          "target": "FIN.02",
+          "effect": "Release the conditional refund for the covered unit."
+        },
+        {
+          "outcome": "repairable under chosen plan",
+          "guard": {
+            "field": "state_wh_06",
+            "equals": "repairable under chosen plan"
+          },
+          "kind": "transition",
+          "target": "REP.03",
+          "effect": "Apply \"repairable under chosen plan\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no fault found",
+          "guard": {
+            "field": "state_wh_06",
+            "equals": "no fault found"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"no fault found\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "different covered fault",
+          "guard": {
+            "field": "state_wh_06",
+            "equals": "different covered fault"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"different covered fault\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_controlled_disposition_approval",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "obtain controlled disposition approval",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain controlled disposition approval to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "WH.07",
+      "module": "inspection",
+      "type": "decision",
+      "title": "What locally documented disposition is permitted?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What locally documented disposition is permitted?",
+      "required_observations": [
+        "state_wh_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "certified destruction",
+          "guard": {
+            "field": "state_wh_07",
+            "equals": "certified destruction"
+          },
+          "kind": "transition",
+          "target": "FIN.02",
+          "effect": "Apply \"certified destruction\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "controlled collection",
+          "guard": {
+            "field": "state_wh_07",
+            "equals": "controlled collection"
+          },
+          "kind": "transition",
+          "target": "REV.05",
+          "effect": "Apply \"controlled collection\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "insufficient authority",
+          "guard": {
+            "field": "state_wh_07",
+            "equals": "insufficient authority"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_controlled_disposition_approval",
+          "effect": "obtain controlled disposition approval"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_evidence_preserving_erasure",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "arrange evidence preserving erasure",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange evidence preserving erasure to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.obtain_protected_inspection_mandate",
+      "module": "inspection",
+      "type": "work_item",
+      "title": "obtain protected inspection mandate",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain protected inspection mandate to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "WH.09",
+      "module": "inspection",
+      "type": "decision",
+      "title": "Which customer data protection permits service access to the returned unit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which customer data protection permits service access to the returned unit?",
+      "required_observations": [
+        "state_wh_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_wh_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_wh_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns warehouse",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "encrypted logs and isolated service partition",
+          "guard": {
+            "field": "state_wh_09",
+            "equals": "encrypted logs and isolated service partition"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Restrict workshop access to the service partition and preserve personal-data encryption."
+        },
+        {
+          "outcome": "customer requests witnessed erasure",
+          "guard": {
+            "field": "state_wh_09",
+            "equals": "customer requests witnessed erasure"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_evidence_preserving_erasure",
+          "effect": "arrange evidence preserving erasure"
+        },
+        {
+          "outcome": "unencrypted personal data without consent",
+          "guard": {
+            "field": "state_wh_09",
+            "equals": "unencrypted personal data without consent"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_protected_inspection_mandate",
+          "effect": "obtain protected inspection mandate"
+        },
+        {
+          "outcome": "no stored customer data",
+          "guard": {
+            "field": "state_wh_09",
+            "equals": "no stored customer data"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Use normal service access without personal-data extraction."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-10",
+        "HR-24"
+      ],
+      "policy_id": "POL-INSPECTION",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "WH.01",
+      "kind": "transition",
+      "label": "warehouse discrepancy"
+    },
+    {
+      "from": "REV.01",
+      "to": "WH.07",
+      "kind": "transition",
+      "label": "local disposal only"
+    },
+    {
+      "from": "REV.06",
+      "to": "WH.01",
+      "kind": "transition",
+      "label": "verified acceptance"
+    },
+    {
+      "from": "WH.01",
+      "to": "WH.09",
+      "kind": "call",
+      "label": "authorization and item agree",
+      "resume": "WH.02"
+    },
+    {
+      "from": "WH.01",
+      "to": "TASK.resolve_receipt_binding",
+      "kind": "transition",
+      "label": "multiple open authorizations"
+    },
+    {
+      "from": "WH.01",
+      "to": "TASK.quarantine_unmatched_return",
+      "kind": "transition",
+      "label": "unannounced parcel"
+    },
+    {
+      "from": "WH.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.02",
+      "to": "WH.03",
+      "kind": "transition",
+      "label": "authorized quantity received"
+    },
+    {
+      "from": "WH.02",
+      "to": "TASK.split_accepted_and_outstanding_quantity",
+      "kind": "transition",
+      "label": "partial receipt"
+    },
+    {
+      "from": "WH.02",
+      "to": "TASK.segregate_surplus_unit",
+      "kind": "transition",
+      "label": "overage"
+    },
+    {
+      "from": "WH.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.03",
+      "to": "WH.04",
+      "kind": "transition",
+      "label": "serialized unit matches"
+    },
+    {
+      "from": "WH.03",
+      "to": "REP.06",
+      "kind": "call",
+      "label": "approved service replacement",
+      "resume": "WH.04"
+    },
+    {
+      "from": "WH.03",
+      "to": "TASK.quarantine_identity_discrepancy",
+      "kind": "transition",
+      "label": "wrong serial"
+    },
+    {
+      "from": "WH.03",
+      "to": "WH.05",
+      "kind": "transition",
+      "label": "nonserialized lot"
+    },
+    {
+      "from": "WH.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.04",
+      "to": "WH.05",
+      "kind": "transition",
+      "label": "required accessory received"
+    },
+    {
+      "from": "WH.04",
+      "to": "WH.05",
+      "kind": "transition",
+      "label": "nonessential accessory absent"
+    },
+    {
+      "from": "WH.04",
+      "to": "TASK.request_proportionate_accessory_resolution",
+      "kind": "transition",
+      "label": "required part missing"
+    },
+    {
+      "from": "WH.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.05",
+      "to": "LOG.10",
+      "kind": "call",
+      "label": "documented reverse transit",
+      "resume": "WH.08"
+    },
+    {
+      "from": "WH.05",
+      "to": "WH.06",
+      "kind": "transition",
+      "label": "no new damage"
+    },
+    {
+      "from": "WH.05",
+      "to": "EV.03",
+      "kind": "transition",
+      "label": "damage origin contested"
+    },
+    {
+      "from": "WH.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.08",
+      "to": "EV.09",
+      "kind": "call",
+      "label": "distinct diagnosable defect",
+      "resume": "WH.06"
+    },
+    {
+      "from": "WH.08",
+      "to": "TASK.arrange_independent_attribution",
+      "kind": "transition",
+      "label": "masked defect"
+    },
+    {
+      "from": "WH.08",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "carrier admits total loss"
+    },
+    {
+      "from": "WH.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.06",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "original covered defect confirmed"
+    },
+    {
+      "from": "WH.06",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "repairable under chosen plan"
+    },
+    {
+      "from": "WH.06",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "no fault found"
+    },
+    {
+      "from": "WH.06",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "different covered fault"
+    },
+    {
+      "from": "WH.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.07",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "certified destruction"
+    },
+    {
+      "from": "WH.07",
+      "to": "REV.05",
+      "kind": "transition",
+      "label": "controlled collection"
+    },
+    {
+      "from": "WH.07",
+      "to": "TASK.obtain_controlled_disposition_approval",
+      "kind": "transition",
+      "label": "insufficient authority"
+    },
+    {
+      "from": "WH.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "encrypted logs and isolated service partition"
+    },
+    {
+      "from": "WH.09",
+      "to": "TASK.arrange_evidence_preserving_erasure",
+      "kind": "transition",
+      "label": "customer requests witnessed erasure"
+    },
+    {
+      "from": "WH.09",
+      "to": "TASK.obtain_protected_inspection_mandate",
+      "kind": "transition",
+      "label": "unencrypted personal data without consent"
+    },
+    {
+      "from": "WH.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "no stored customer data"
+    },
+    {
+      "from": "WH.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "WH.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "WH.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "WH.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.09",
+      "to": "WH.02",
+      "kind": "continuation",
+      "label": "Return to WH.02 when called by WH.01",
+      "caller": "WH.01"
+    },
+    {
+      "from": "REP.06",
+      "to": "WH.04",
+      "kind": "continuation",
+      "label": "Return to WH.04 when called by WH.03",
+      "caller": "WH.03"
+    },
+    {
+      "from": "LOG.10",
+      "to": "WH.08",
+      "kind": "continuation",
+      "label": "Return to WH.08 when called by WH.05",
+      "caller": "WH.05"
+    },
+    {
+      "from": "EV.09",
+      "to": "WH.06",
+      "kind": "continuation",
+      "label": "Return to WH.06 when called by WH.08",
+      "caller": "WH.08"
+    },
+    {
+      "from": "FIN.01",
+      "to": "WH.06",
+      "kind": "continuation",
+      "label": "Return to WH.06 when called by WH.08",
+      "caller": "WH.08"
+    },
+    {
+      "from": "PAY.05",
+      "to": "WH.06",
+      "kind": "continuation",
+      "label": "Return to WH.06 when called by WH.08",
+      "caller": "WH.08"
+    }
+  ],
+  "policy": {
+    "id": "POL-INSPECTION",
+    "version": "3.0.0",
+    "owner": "Returns warehouse",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "inspection_hours": 48
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

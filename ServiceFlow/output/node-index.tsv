@@ -1,0 +1,388 @@
+id	module	type	title
+WAIT.evidence	exception	wait	Obtain authoritative evidence
+WAIT.review	exception	wait	Reconcile conflicting or inapplicable evidence
+WAIT.reconcile	exception	wait	Reconcile tool outcome before retry
+TASK.service_design_triage	access	work_item	service design triage
+IN.01	access	decision	Which service record owns the requested outcome?
+TASK.verify_account_possession	access	work_item	verify account possession
+IN.02	access	decision	Who is exercising the return right for this line?
+DONE.disclose_scoped_status	access	outcome	disclose scoped status
+TASK.obtain_payer_mandate	access	work_item	obtain payer mandate
+TASK.renew_scoped_mandate	access	work_item	renew scoped mandate
+IN.03	access	decision	What does the delegation allow for this line?
+IN.04	access	decision	Which case currently controls the affected entitlement?
+TASK.open_separately_owned_child_cases	access	work_item	open separately owned child cases
+IN.05	access	decision	How do the requested outcomes depend on one another?
+CAT.01	presale	decision	Which promise must be established before purchase?
+DONE.confirm_documented_configuration	presale	outcome	confirm documented configuration
+DONE.present_supported_variants	presale	outcome	present supported variants
+TASK.merchant_engineering_review	presale	work_item	merchant engineering review
+CAT.02	presale	decision	What does the compatibility matrix establish?
+TASK.quote_stock_transfer	presale	work_item	quote stock transfer
+DONE.offer_remaining_alternatives	presale	outcome	offer remaining alternatives
+CAT.03	presale	decision	Which inventory pool can serve the destination?
+DONE.quote_standard_window	presale	outcome	quote standard window
+DONE.provide_eligible_pickup_sites	presale	outcome	provide eligible pickup sites
+CAT.04	presale	decision	What delivery service covers the requested site?
+DONE.quote_reserved_release_date	presale	outcome	quote reserved release date
+DONE.quote_estimated_window	presale	outcome	quote estimated window
+TASK.register_availability_alert	presale	work_item	register availability alert
+CAT.05	presale	decision	What commitment is attached to the release allocation?
+DONE.quote_revision_and_lead_time	presale	outcome	quote revision and lead time
+TASK.obtain_merchant_specification	presale	work_item	obtain merchant specification
+CAT.06	presale	decision	Which component of the request changes the merchant promise?
+DONE.quote_perpetual_terms	presale	outcome	quote perpetual terms
+DONE.offer_region_eligible_license	presale	outcome	offer region-eligible license
+CAT.07	presale	decision	What license can be activated in the requested region?
+ACC.01	account	decision	Which identity lifecycle operation is being requested?
+TASK.refer_verified_organization_administrator	account	work_item	refer verified organization administrator
+ACC.02	account	decision	Which authority controls sign-in for the identifier?
+DONE.issue_scoped_reset_challenge	account	outcome	issue scoped reset challenge
+TASK.specialist_ownership_recovery	account	work_item	specialist ownership recovery
+ACC.03	account	decision	Which recovery evidence is available now?
+TASK.defer_binding_until_hold_expires	account	work_item	defer binding until hold expires
+ACC.04	account	decision	What governs the requested factor replacement?
+ACC.05	account	decision	What obligation survives closure?
+TASK.request_organization_nomination	account	work_item	request organization nomination
+ACC.06	account	decision	Who can assume the enterprise owner role?
+DONE.migrate_verified_entitlement	account	outcome	migrate verified entitlement
+DONE.retain_original_ownership	account	outcome	retain original ownership
+ACC.07	account	decision	What may happen to the active service entitlement?
+DONE.create_verified_identity	account	outcome	create verified identity
+TASK.request_enterprise_invitation	account	work_item	request enterprise invitation
+ACC.08	account	decision	What is the status of this registration identifier?
+TASK.await_successor_acceptance	account	work_item	await successor acceptance
+ACC.09	account	decision	Did the ownership transfer commit?
+MKT.01	marketing	decision	Which pricing mechanism is under dispute?
+DONE.explain_qualifying_spend	marketing	outcome	explain qualifying spend
+DONE.explain_merchant_scope	marketing	outcome	explain merchant scope
+MKT.02	marketing	decision	How did the coupon qualify at checkout?
+DONE.quote_combined_discounts	marketing	outcome	quote combined discounts
+MKT.03	marketing	decision	Which combination is permitted by the recorded offer terms?
+DONE.explain_dated_expiry	marketing	outcome	explain dated expiry
+TASK.await_vesting	marketing	work_item	await vesting
+TASK.reconcile_rewards_journal	marketing	work_item	reconcile rewards journal
+MKT.04	marketing	decision	What kind of points entry is contested?
+TASK.authorize_price_protection_credit	marketing	work_item	authorize price protection credit
+DONE.explain_dated_protection_limit	marketing	outcome	explain dated protection limit
+MKT.05	marketing	decision	How does the comparison offer differ?
+DONE.disclose_renewal_price	marketing	outcome	disclose renewal price
+DONE.confirm_fixed_renewal_terms	marketing	outcome	confirm fixed renewal terms
+DONE.stop_future_renewal	marketing	outcome	stop future renewal
+MKT.06	marketing	decision	How will the next subscription charge be determined?
+DONE.retain_gift	marketing	outcome	retain gift
+MKT.07	marketing	decision	How does retained spend affect the attached gift right?
+TASK.correct_order_price	marketing	work_item	correct order price
+DONE.explain_effective_period	marketing	outcome	explain effective period
+MKT.08	marketing	decision	What does the sale-time listing establish?
+ORD.01	order	decision	Which order event requires intervention?
+DONE.provide_verified_order_status	order	outcome	provide verified order status
+DONE.offer_new_checkout	order	outcome	offer new checkout
+ORD.02	order	decision	What survived the interrupted checkout?
+DONE.cancel_authorized_quantity	order	outcome	cancel authorized quantity
+ORD.03	order	decision	Where is the requested quantity in warehouse release?
+DONE.update_verified_address	order	outcome	update verified address
+ORD.04	order	decision	Which routing change is still possible?
+DONE.swap_reserved_variant	order	outcome	swap reserved variant
+ORD.05	order	decision	Can the proposed variant use the original reservation?
+DONE.open_balance_checkout	order	outcome	open balance checkout
+ORD.06	order	decision	What is the balance collection status?
+DONE.retain_dated_backorder	order	outcome	retain dated backorder
+TASK.await_buyer_selection	order	work_item	await buyer selection
+ORD.07	order	decision	Which supply alternative did the buyer accept?
+DONE.confirm_order_obligation_discharged	order	outcome	confirm order obligation discharged
+ORD.08	order	decision	What can be released independently?
+DONE.release_expired_hold	payment	outcome	release expired hold
+DONE.reconcile_reversal	payment	outcome	reconcile reversal
+PAY.01	payment	decision	Which authoritative payment event is being reconciled?
+DONE.void_eligible_authorization	payment	outcome	void eligible authorization
+PAY.02	payment	decision	What amount is still capturable?
+DONE.reconcile_linked_payment	payment	outcome	reconcile linked payment
+TASK.restore_order_link	payment	work_item	restore order link
+TASK.reverse_orphan_capture	payment	work_item	reverse orphan capture
+PAY.03	payment	decision	How does the capture bind to the sales record?
+TASK.recover_duplicate_principal	payment	work_item	recover duplicate principal
+DONE.explain_hold_release	payment	outcome	explain hold release
+DONE.show_redacted_allocations	payment	outcome	show redacted allocations
+PAY.04	payment	decision	Which postings represent separate economic charges?
+TASK.coordinate_with_dispute_owner	payment	work_item	coordinate with dispute owner
+PAY.05	payment	decision	Which portion of the remedy is reserved by the external dispute?
+DONE.confirm_credit_availability	payment	outcome	confirm credit availability
+TASK.verify_successor_wallet	payment	work_item	verify successor wallet
+TASK.refer_credit_instrument_owner	payment	work_item	refer credit instrument owner
+PAY.06	payment	decision	What restriction applies to the original credit instrument?
+TASK.obtain_installment_adjustment	payment	work_item	obtain installment adjustment
+PAY.07	payment	decision	How must a refund affect the installment plan?
+LOG.01	logistics	decision	Which custody event is contested?
+TASK.book_intercept	logistics	work_item	book intercept
+DONE.quote_updated_transit_window	logistics	outcome	quote updated transit window
+TASK.open_carrier_trace	logistics	work_item	open carrier trace
+LOG.02	logistics	decision	What can the carrier still do with this parcel?
+DONE.provide_redacted_proxy_receipt	logistics	outcome	provide redacted proxy receipt
+TASK.trace_missing_parcel	logistics	work_item	trace missing parcel
+LOG.03	logistics	decision	Who took custody at the recorded delivery?
+TASK.recover_misdelivered_parcel	logistics	work_item	recover misdelivered parcel
+TASK.request_redacted_carrier_evidence	logistics	work_item	request redacted carrier evidence
+LOG.04	logistics	decision	Where was the shipment left relative to the agreed location?
+TASK.request_scoped_customs_declaration	logistics	work_item	request scoped customs declaration
+TASK.issue_duty_settlement_options	logistics	work_item	issue duty settlement options
+LOG.05	logistics	decision	What blocks border release?
+TASK.open_documented_outbound_damage_claim	logistics	work_item	open documented outbound damage claim
+LOG.06	logistics	decision	Which damage evidence can establish transit liability?
+TASK.arrange_merchant_reshipment	logistics	work_item	arrange merchant reshipment
+LOG.07	logistics	decision	Why did the carrier return the parcel?
+DONE.provide_scoped_collection_instructions	logistics	outcome	provide scoped collection instructions
+LOG.08	logistics	decision	What is the locker collection state?
+EL.01	eligibility	decision	Which entitlement covers the reported failure?
+TASK.arrange_warranty_referral	eligibility	work_item	arrange warranty referral
+EL.02	eligibility	decision	Which recorded coverage period governs this unit?
+EL.03	eligibility	decision	What is the discretionary return position?
+EL.04	eligibility	decision	How can the affected item be separated from its sales bundle?
+TASK.restore_access_or_offer_remedy	eligibility	work_item	restore access or offer remedy
+EL.05	eligibility	decision	What digital performance has occurred?
+TASK.obtain_warranty_authorization	eligibility	work_item	obtain warranty authorization
+EL.06	eligibility	decision	Which party must fund the covered service under the contract?
+TASK.obtain_exception_owner_decision	eligibility	work_item	obtain exception owner decision
+EL.07	eligibility	decision	Which alternate ground supports an exception?
+EL.08	eligibility	decision	Which right remains with the retained kit components?
+EV.01	evidence	decision	Which evidence can establish the reported condition safely?
+TASK.request_serial_or_safe_inspection	evidence	work_item	request serial or safe inspection
+TASK.obtain_alternative_evidence	evidence	work_item	obtain alternative evidence
+EV.02	evidence	decision	How does the diagnostic record identify the affected unit?
+TASK.independent_evidence_review	evidence	work_item	independent evidence review
+EV.03	evidence	decision	How do the independent condition records agree?
+EV.04	evidence	decision	What responsibility follows from the available evidence?
+TASK.retain_unresolved_offer	evidence	work_item	retain unresolved offer
+EV.05	evidence	decision	Which remedy has the authorized buyer selected?
+TASK.request_explicit_revised_consent	evidence	work_item	request explicit revised consent
+EV.06	evidence	decision	Does the revised offer preserve the previously accepted obligations?
+REV.01	reverse	decision	Which reverse network can carry the authorized unit?
+TASK.obtain_specialist_route	reverse	work_item	obtain specialist route
+REV.02	reverse	decision	What border treatment applies to the returning commodity?
+TASK.hold_for_customs_broker	reverse	work_item	hold for customs broker
+REV.08	reverse	decision	What establishes eligibility for reimport relief?
+TASK.dispatch_return_packaging	reverse	work_item	dispatch return packaging
+REV.03	reverse	decision	What packaging is suitable for the selected carrier lane?
+REV.04	reverse	decision	Who bears approved reverse freight under the accepted cause?
+REV.05	reverse	decision	How will custody transfer at the return origin?
+TASK.rebook_agreed_pickup	reverse	work_item	rebook agreed pickup
+REV.06	reverse	decision	Which carrier event now controls the return?
+TASK.quote_permitted_alternatives	reverse	work_item	quote permitted alternatives
+REV.07	reverse	decision	What alternative handoff can the program fund?
+TASK.resolve_receipt_binding	inspection	work_item	resolve receipt binding
+TASK.quarantine_unmatched_return	inspection	work_item	quarantine unmatched return
+WH.01	inspection	decision	How is the received parcel matched to a return authorization?
+TASK.split_accepted_and_outstanding_quantity	inspection	work_item	split accepted and outstanding quantity
+TASK.segregate_surplus_unit	inspection	work_item	segregate surplus unit
+WH.02	inspection	decision	What quantity can the receipt discharge?
+TASK.quarantine_identity_discrepancy	inspection	work_item	quarantine identity discrepancy
+WH.03	inspection	decision	How does the scanned unit relate to the shipped identity?
+TASK.request_proportionate_accessory_resolution	inspection	work_item	request proportionate accessory resolution
+WH.04	inspection	decision	Which accessory disposition applies to this unit?
+WH.05	inspection	decision	Where did any new damage occur?
+TASK.arrange_independent_attribution	inspection	work_item	arrange independent attribution
+WH.08	inspection	decision	Can the original defect be inspected independently of transport damage?
+WH.06	inspection	decision	What does the agreed inspection establish?
+TASK.obtain_controlled_disposition_approval	inspection	work_item	obtain controlled disposition approval
+WH.07	inspection	decision	What locally documented disposition is permitted?
+REP.01	repair	decision	Which service history changes the available remedies?
+TASK.arrange_specialist_assessment	repair	work_item	arrange specialist assessment
+REP.05	repair	decision	What remedy does the repeat-fault commitment permit?
+REP.02	repair	decision	What replacement can be reserved for the buyer?
+TASK.issue_repair_estimate	repair	work_item	issue repair estimate
+REP.03	repair	decision	What repair authorization is required?
+TASK.arrange_protected_repair_intake	repair	work_item	arrange protected repair intake
+TASK.release_authorized_repair	repair	work_item	release authorized repair
+REP.04	repair	decision	What protection does the device require before service?
+TASK.review_serial_provenance	repair	work_item	review serial provenance
+REP.06	repair	decision	What establishes the service replacement serial chain?
+FIN.01	refund	decision	How did an earlier concession affect this entitlement?
+FIN.02	refund	decision	Which sales basis determines the refundable line amount?
+FIN.03	refund	decision	How is the kit-level discount attributed to the returned component?
+TASK.obtain_benefit_owner_approval	refund	work_item	obtain benefit owner approval
+FIN.04	refund	decision	How must the refund treat the consumed promotional tender?
+FIN.05	refund	decision	What happened to the loyalty points earned on this line?
+TASK.refer_benefit_adjustment	refund	work_item	refer benefit adjustment
+FIN.14	refund	decision	How may a spent reward be recovered under the sale terms?
+TASK.request_broker_tax_adjustment	refund	work_item	request broker tax adjustment
+FIN.06	refund	decision	What tax treatment applies to the physical refund?
+FIN.07	refund	decision	How does the remaining basket qualify after the return?
+FIN.08	refund	decision	Which outbound service charge is attributable to the defective line?
+FIN.09	refund	decision	Which original capture pools back the adjusted principal?
+TASK.reconcile_prior_funding_source	refund	work_item	reconcile prior funding source
+FIN.16	refund	decision	How do prior credits reduce the mixed-tender ceiling?
+TASK.coordinate_collector_balance	refund	work_item	coordinate collector balance
+FIN.17	refund	decision	Which instrument is subject to a separate repayment schedule?
+FIN.15	refund	decision	What route is available for the approved funding legs?
+TASK.hold_affected_funding_leg	refund	work_item	hold affected funding leg
+FIN.10	refund	decision	What alternate route has the payer and payment owner approved?
+TASK.reconcile_source_ceiling	refund	work_item	reconcile source ceiling
+FIN.18	refund	decision	Which mutation owns this refund reservation?
+TASK.await_settlement_callback	refund	work_item	await settlement callback
+FIN.11	refund	decision	What is the authoritative settlement position?
+FIN.12	refund	decision	What happened to the outstanding leg independently of settled legs?
+DONE.show_scoped_purchase_status	enterprise	outcome	show scoped purchase status
+TASK.obtain_named_approver	enterprise	work_item	obtain named approver
+TASK.restore_authorized_representation	enterprise	work_item	restore authorized representation
+BIZ.01	enterprise	decision	Which enterprise mandate covers this delegate and purchase line?
+TASK.verify_purchasing_entity	enterprise	work_item	verify purchasing entity
+BIZ.02	enterprise	decision	Which compatible term was recorded at transaction time?
+TASK.resolve_importer_responsibility	enterprise	work_item	resolve importer responsibility
+BIZ.03	enterprise	decision	Who is authorized to act as importer for the return?
+BIZ.04	enterprise	decision	How does settlement affect the sales invoice?
+TASK.split_by_billing_entity	enterprise	work_item	split by billing entity
+BIZ.05	enterprise	decision	What portion of the issued invoice is reversed?
+TASK.obtain_finance_posting_decision	enterprise	work_item	obtain finance posting decision
+BIZ.06	enterprise	decision	Which accounting period can receive the linked credit note?
+DONE.update_verified_billing_draft	enterprise	outcome	update verified billing draft
+TASK.authorize_invoice_correction	enterprise	work_item	authorize invoice correction
+BIZ.07	enterprise	decision	Which invoice change is requested?
+DONE.provide_verified_invoice	enterprise	outcome	provide verified invoice
+DONE.provide_redacted_billing_summary	enterprise	outcome	provide redacted billing summary
+TASK.request_billing_delegation	enterprise	work_item	request billing delegation
+BIZ.08	enterprise	decision	Which billing fields can the verified requester receive?
+SAFE.01	safety	decision	Which protected service is requested?
+TASK.issue_safe_isolation_guidance	safety	work_item	issue safe isolation guidance
+TASK.urgent_specialist_case	safety	work_item	urgent specialist case
+TASK.arrange_controlled_collection	safety	work_item	arrange controlled collection
+SAFE.02	safety	decision	Which exposure requires immediate containment?
+TASK.independent_appeal_reviewer	safety	work_item	independent appeal reviewer
+DONE.explain_recorded_decision	safety	outcome	explain recorded decision
+SAFE.03	safety	decision	Which remedy determination is being challenged?
+TASK.revoke_affected_sessions	safety	work_item	revoke affected sessions
+TASK.open_payment_protection_dispute	safety	work_item	open payment protection dispute
+TASK.review_reported_signal	safety	work_item	review reported signal
+SAFE.04	safety	decision	Which assets are exposed to suspected misuse?
+SAFE.05	safety	decision	Which privacy operation is authorized?
+TASK.separate_remedy_and_investigate	safety	work_item	separate remedy and investigate
+TASK.assign_supervisor	safety	work_item	assign supervisor
+SAFE.06	safety	decision	What service conduct needs investigation?
+DONE.deliver_redacted_export	safety	outcome	deliver redacted export
+DONE.deliver_scoped_export	safety	outcome	deliver scoped export
+SAFE.07	safety	decision	What must be removed from the disclosure?
+TASK.restrict_retained_data_and_schedule_deletion	safety	work_item	restrict retained data and schedule deletion
+SAFE.08	safety	decision	Which records remain subject to retention?
+TASK.assign_accountable_queue	exception	work_item	assign accountable queue
+OPS.01	exception	decision	What does the overdue obligation depend on?
+TASK.attach_request_to_active_owner	exception	work_item	attach request to active owner
+DONE.provide_existing_operation_receipt	exception	outcome	provide existing operation receipt
+OPS.02	exception	decision	What is the controlling task state?
+DONE.recover_existing_receipt	exception	outcome	recover existing receipt
+TASK.replan_with_current_version	exception	work_item	replan with current version
+TASK.await_authoritative_reconciliation	exception	work_item	await authoritative reconciliation
+OPS.03	exception	decision	What can the source prove after an uncertain write?
+TASK.payments_reconciliation	exception	work_item	payments reconciliation
+TASK.enterprise_contract_owner	exception	work_item	enterprise contract owner
+OPS.04	exception	decision	Which authority can resolve the conflicting records?
+DONE.close_confirmed_case	exception	outcome	close confirmed case
+TASK.close_eligible_child_only	exception	work_item	close eligible child only
+OPS.05	exception	decision	Which commitments remain after the remedy posts?
+TASK.obtain_payer_instruction	access	work_item	obtain payer instruction
+IN.06	access	decision	Which financial rights accompany the delegate's return mandate?
+TASK.request_procurement_countersignature	enterprise	work_item	request procurement countersignature
+TASK.obtain_purchasing_approval	enterprise	work_item	obtain purchasing approval
+BIZ.09	enterprise	decision	Which procurement instrument can commit this cost center to a partial return?
+TASK.reconstruct_eligible_quantity	eligibility	work_item	reconstruct eligible quantity
+TASK.route_to_lessor	eligibility	work_item	route to lessor
+EL.09	eligibility	decision	Which unit was sold with the retained kit entitlement?
+TASK.book_insured_collection	reverse	work_item	book insured collection
+REV.09	reverse	decision	What declared value cover is available on the authorized carrier lane?
+TASK.arrange_authorized_collection_point	logistics	work_item	arrange authorized collection point
+LOG.09	logistics	decision	Which collection service can enter the return premises?
+TASK.warehouse_custody_investigation	logistics	work_item	warehouse custody investigation
+TASK.carrier_investigation	logistics	work_item	carrier investigation
+LOG.10	logistics	decision	What custody evidence controls the separate transit claim?
+TASK.reconstruct_capture_allocation	payment	work_item	reconstruct capture allocation
+PAY.08	payment	decision	Which payment-source allocation method was recorded for a partial reversal?
+TASK.reconcile_settlement_currency	payment	work_item	reconcile settlement currency
+PAY.09	payment	decision	How is the refundable amount denominated across the two ledgers?
+TASK.obtain_scoped_finance_approval	refund	work_item	obtain scoped finance approval
+TASK.reconcile_authorized_principal	refund	work_item	reconcile authorized principal
+FIN.19	refund	decision	Who may release the computed principal under the configured amount mandate?
+TASK.reconcile_duplicate_settlement	payment	work_item	reconcile duplicate settlement
+PAY.10	payment	decision	Do the two receipts reconcile to the same funding obligation?
+TASK.refer_invoice_tax_allocation	enterprise	work_item	refer invoice tax allocation
+BIZ.10	enterprise	decision	How is the negative tax entry attributed on the original invoice?
+DONE.confirm_bundled_compatibility	presale	outcome	confirm bundled compatibility
+DONE.offer_electrically_compatible_variant	presale	outcome	offer electrically compatible variant
+CAT.08	presale	decision	Which adapter can satisfy the documented interface requirements?
+DONE.quote_installed_service	presale	outcome	quote installed service
+TASK.book_site_survey	presale	work_item	book site survey
+CAT.09	presale	decision	What does the site preparation record permit?
+DONE.replace_verified_binding	account	outcome	replace verified binding
+DONE.confirm_existing_binding	account	outcome	confirm existing binding
+TASK.resolve_binding_ownership	account	work_item	resolve binding ownership
+ACC.10	account	decision	Who currently owns the requested replacement contact channel?
+DONE.close_verified_account	account	outcome	close verified account
+ACC.11	account	decision	Which shared resources would lose an owner at closure?
+DONE.quote_highest_saving	marketing	outcome	quote highest saving
+DONE.preserve_points_and_apply_other_offer	marketing	outcome	preserve points and apply other offer
+TASK.request_offer_selection	marketing	work_item	request offer selection
+MKT.09	marketing	decision	How was the preferred exclusive benefit selected?
+MKT.10	marketing	decision	Which subscription period did the renewal fund?
+DONE.cancel_unreleased_pick_units	order	outcome	cancel unreleased pick units
+TASK.request_warehouse_repack	order	work_item	request warehouse repack
+ORD.09	order	decision	How can the warehouse release the uncancelled quantity?
+TASK.book_verified_pickup_point	logistics	work_item	book verified pickup point
+TASK.request_merchant_redirect	logistics	work_item	request merchant redirect
+LOG.11	logistics	decision	Which redirect authority is recorded for the shipment?
+EL.10	eligibility	decision	Which portion of the paid service is independently reversible?
+EV.07	evidence	decision	What does the exchange consent cover?
+TASK.reserve_service_unit	repair	work_item	reserve service unit
+REP.07	repair	decision	Which replacement inventory is actually available to reserve?
+TASK.issue_revised_estimate	repair	work_item	issue revised estimate
+REP.08	repair	decision	What did diagnosis change relative to the accepted repair estimate?
+DONE.correct_supported_personal_data	safety	outcome	correct supported personal data
+TASK.refer_enterprise_directory_owner	safety	work_item	refer enterprise directory owner
+SAFE.09	safety	decision	Which authoritative source controls the disputed personal field?
+DONE.erase_eligible_account_data	safety	outcome	erase eligible account data
+TASK.separate_subject_records	safety	work_item	separate subject records
+SAFE.10	safety	decision	Which form of erasure preserves unrelated account rights?
+TASK.escalate_carrier_trace	exception	work_item	escalate carrier trace
+TASK.escalate_settlement_trace	exception	work_item	escalate settlement trace
+TASK.schedule_consented_follow_up	exception	work_item	schedule consented follow-up
+OPS.06	exception	decision	Which escalation is permitted for this missed callback?
+DONE.apply_documented_sale_time_promise	exception	outcome	apply documented sale-time promise
+DONE.apply_accepted_amendment	exception	outcome	apply accepted amendment
+TASK.assign_independent_policy_review	exception	work_item	assign independent policy review
+OPS.07	exception	decision	Which issued commitment resolves the competing merchant terms?
+FIN.20	refund	decision	How does final valuation compare with the authorized conditional return offer?
+TASK.assign_merchant_funding_recovery	payment	work_item	assign merchant funding recovery
+PAY.11	payment	decision	Which balance can fund this merchant-liable refund before source disbursement?
+TASK.request_guarantee_authorization	payment	work_item	request guarantee authorization
+TASK.assign_unfunded_remedy_resolution	payment	work_item	assign unfunded remedy resolution
+PAY.12	payment	decision	Which recorded guarantee covers the merchant shortfall?
+TASK.reconcile_pick_and_carrier_weights	order	work_item	reconcile pick and carrier weights
+ORD.10	order	decision	Which fulfillment evidence explains the reported missing quantity?
+EV.08	evidence	decision	Which disposition for the linked accessory was agreed before return?
+EL.11	eligibility	decision	What service modification occurred after the last authorized repair?
+TASK.independent_technical_attribution	evidence	work_item	independent technical attribution
+EV.10	evidence	decision	What establishes whether the modification caused the claimed failure?
+TASK.arrange_approved_battery_packaging	reverse	work_item	arrange approved battery packaging
+REV.10	reverse	decision	Which battery configuration is declared for the reverse parcel?
+TASK.arrange_decontamination_before_collection	reverse	work_item	arrange decontamination before collection
+REV.11	reverse	decision	What liquid or process contamination remains in the returned equipment?
+TASK.arrange_evidence_preserving_erasure	inspection	work_item	arrange evidence preserving erasure
+TASK.obtain_protected_inspection_mandate	inspection	work_item	obtain protected inspection mandate
+WH.09	inspection	decision	Which customer data protection permits service access to the returned unit?
+TASK.obtain_specific_inspection_permission	evidence	work_item	obtain specific inspection permission
+EV.09	evidence	decision	What inspection method can establish the agreed defect without exceeding the mandate?
+TASK.reconstruct_credit_origin	payment	work_item	reconstruct credit origin
+PAY.13	payment	decision	Which legal-economic origin backs the captured store credit?
+TASK.quote_permitted_benefit_disposition	refund	work_item	quote permitted benefit disposition
+FIN.24	refund	decision	What remedy restores the noncash grant under its earning terms?
+TASK.reconcile_concurrent_dispute_reserve	refund	work_item	reconcile concurrent dispute reserve
+FIN.21	refund	decision	Which concurrent payment dispute encumbers this line at reservation time?
+FIN.23	refund	decision	Which prior adjustment state supplies the remaining line ceiling?
+TASK.quote_separate_finance_charge_remedy	payment	work_item	quote separate finance charge remedy
+TASK.reconcile_installment_charges	payment	work_item	reconcile installment charges
+PAY.14	payment	decision	How does the installment provider treat unearned finance charges after the principal credit?
+TASK.obtain_equivalent_benefit_remedy	marketing	work_item	obtain equivalent benefit remedy
+MKT.11	marketing	decision	What validity should the restored coupon carry under the original defect terms?
+TASK.reconcile_residual_tax_ceiling	enterprise	work_item	reconcile residual tax ceiling
+TASK.reconcile_issued_tax_documents	enterprise	work_item	reconcile issued tax documents
+BIZ.11	enterprise	decision	What earlier tax adjustment affects the eligible component tax?
+FIN.25	refund	decision	What valuation remains after removing previously credited tax?
+TASK.resolve_stored_value_recipient	payment	work_item	resolve stored value recipient
+PAY.15	payment	decision	Who owns the original stored-value instrument when the refund is committed?
+RETURN	exception	return	Return the scoped result to the caller

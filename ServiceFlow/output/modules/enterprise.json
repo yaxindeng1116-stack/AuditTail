@@ -1,0 +1,2057 @@
+{
+  "version": "3.0.0",
+  "id": "enterprise",
+  "entry": "BIZ.01",
+  "owner": "Enterprise operations",
+  "nodes": [
+    {
+      "id": "DONE.show_scoped_purchase_status",
+      "module": "enterprise",
+      "type": "outcome",
+      "title": "show scoped purchase status",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "show scoped purchase status",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.obtain_named_approver",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "obtain named approver",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain named approver to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.restore_authorized_representation",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "restore authorized representation",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign restore authorized representation to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.01",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "Which enterprise mandate covers this delegate and purchase line?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which enterprise mandate covers this delegate and purchase line?",
+      "required_observations": [
+        "state_biz_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "scoped purchasing mandate",
+          "guard": {
+            "field": "state_biz_01",
+            "equals": "scoped purchasing mandate"
+          },
+          "kind": "transition",
+          "target": "BIZ.09",
+          "effect": "Accept representation only within the signed grant."
+        },
+        {
+          "outcome": "read-only mandate",
+          "guard": {
+            "field": "state_biz_01",
+            "equals": "read-only mandate"
+          },
+          "kind": "transition",
+          "target": "DONE.show_scoped_purchase_status",
+          "effect": "show scoped purchase status"
+        },
+        {
+          "outcome": "dual approval outstanding",
+          "guard": {
+            "field": "state_biz_01",
+            "equals": "dual approval outstanding"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_named_approver",
+          "effect": "obtain named approver"
+        },
+        {
+          "outcome": "revoked",
+          "guard": {
+            "field": "state_biz_01",
+            "equals": "revoked"
+          },
+          "kind": "transition",
+          "target": "TASK.restore_authorized_representation",
+          "effect": "restore authorized representation"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.verify_purchasing_entity",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "verify purchasing entity",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign verify purchasing entity to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.02",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "Which compatible term was recorded at transaction time?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which compatible term was recorded at transaction time?",
+      "required_observations": [
+        "state_biz_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "extended quality remedy",
+          "guard": {
+            "field": "state_biz_02",
+            "equals": "extended quality remedy"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Apply the signed extended remedy to the scoped line."
+        },
+        {
+          "outcome": "ordinary terms",
+          "guard": {
+            "field": "state_biz_02",
+            "equals": "ordinary terms"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Return the transaction's ordinary remedy schedule to the caller."
+        },
+        {
+          "outcome": "conflicting amendments",
+          "guard": {
+            "field": "state_biz_02",
+            "equals": "conflicting amendments"
+          },
+          "kind": "transition",
+          "target": "OPS.04",
+          "effect": "Apply \"conflicting amendments\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "contract belongs to another buyer",
+          "guard": {
+            "field": "state_biz_02",
+            "equals": "contract belongs to another buyer"
+          },
+          "kind": "transition",
+          "target": "TASK.verify_purchasing_entity",
+          "effect": "verify purchasing entity"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.resolve_importer_responsibility",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "resolve importer responsibility",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign resolve importer responsibility to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.03",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "Who is authorized to act as importer for the return?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Who is authorized to act as importer for the return?",
+      "required_observations": [
+        "state_biz_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "registered merchant broker",
+          "guard": {
+            "field": "state_biz_03",
+            "equals": "registered merchant broker"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Assign customs representation to the merchant's named broker."
+        },
+        {
+          "outcome": "enterprise consignee mandate",
+          "guard": {
+            "field": "state_biz_03",
+            "equals": "enterprise consignee mandate"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Assign declaration to the enterprise consignee under its documented mandate."
+        },
+        {
+          "outcome": "no authorized importer",
+          "guard": {
+            "field": "state_biz_03",
+            "equals": "no authorized importer"
+          },
+          "kind": "transition",
+          "target": "TASK.resolve_importer_responsibility",
+          "effect": "resolve importer responsibility"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "BIZ.04",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "How does settlement affect the sales invoice?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How does settlement affect the sales invoice?",
+      "required_observations": [
+        "state_biz_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "final enterprise invoice",
+          "guard": {
+            "field": "state_biz_04",
+            "equals": "final enterprise invoice"
+          },
+          "kind": "transition",
+          "target": "BIZ.05",
+          "effect": "Require a linked credit note."
+        },
+        {
+          "outcome": "unissued invoice",
+          "guard": {
+            "field": "state_biz_04",
+            "equals": "unissued invoice"
+          },
+          "kind": "transition",
+          "target": "OPS.05",
+          "effect": "Reduce the unissued billing basis before the invoice is created."
+        },
+        {
+          "outcome": "consumer receipt only",
+          "guard": {
+            "field": "state_biz_04",
+            "equals": "consumer receipt only"
+          },
+          "kind": "transition",
+          "target": "OPS.05",
+          "effect": "Attach the source refund receipt to the buyer transaction."
+        },
+        {
+          "outcome": "billing request without refund",
+          "guard": {
+            "field": "state_biz_04",
+            "equals": "billing request without refund"
+          },
+          "kind": "transition",
+          "target": "BIZ.07",
+          "effect": "Apply \"billing request without refund\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.split_by_billing_entity",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "split by billing entity",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign split by billing entity to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.05",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "What portion of the issued invoice is reversed?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What portion of the issued invoice is reversed?",
+      "required_observations": [
+        "state_biz_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "partial taxable line",
+          "guard": {
+            "field": "state_biz_05",
+            "equals": "partial taxable line"
+          },
+          "kind": "call",
+          "target": "BIZ.10",
+          "resume": "BIZ.06",
+          "effect": "Credit only the returned component."
+        },
+        {
+          "outcome": "entire invoice",
+          "guard": {
+            "field": "state_biz_05",
+            "equals": "entire invoice"
+          },
+          "kind": "transition",
+          "target": "OPS.05",
+          "effect": "Apply \"entire invoice\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "multi-entity invoice",
+          "guard": {
+            "field": "state_biz_05",
+            "equals": "multi-entity invoice"
+          },
+          "kind": "transition",
+          "target": "TASK.split_by_billing_entity",
+          "effect": "split by billing entity"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_finance_posting_decision",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "obtain finance posting decision",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain finance posting decision to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.06",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "Which accounting period can receive the linked credit note?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which accounting period can receive the linked credit note?",
+      "required_observations": [
+        "state_biz_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "original period open",
+          "guard": {
+            "field": "state_biz_06",
+            "equals": "original period open"
+          },
+          "kind": "transition",
+          "target": "OPS.05",
+          "effect": "Issue the linked credit note in the original open period."
+        },
+        {
+          "outcome": "closed period current adjustment",
+          "guard": {
+            "field": "state_biz_06",
+            "equals": "closed period current adjustment"
+          },
+          "kind": "transition",
+          "target": "OPS.05",
+          "effect": "Post the linked credit note in the open adjustment period."
+        },
+        {
+          "outcome": "posting dispute",
+          "guard": {
+            "field": "state_biz_06",
+            "equals": "posting dispute"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_finance_posting_decision",
+          "effect": "obtain finance posting decision"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.update_verified_billing_draft",
+      "module": "enterprise",
+      "type": "outcome",
+      "title": "update verified billing draft",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "update verified billing draft",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.authorize_invoice_correction",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "authorize invoice correction",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign authorize invoice correction to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.07",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "Which invoice change is requested?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which invoice change is requested?",
+      "required_observations": [
+        "state_biz_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "draft correction",
+          "guard": {
+            "field": "state_biz_07",
+            "equals": "draft correction"
+          },
+          "kind": "transition",
+          "target": "DONE.update_verified_billing_draft",
+          "effect": "update verified billing draft"
+        },
+        {
+          "outcome": "final recipient error",
+          "guard": {
+            "field": "state_biz_07",
+            "equals": "final recipient error"
+          },
+          "kind": "transition",
+          "target": "TASK.authorize_invoice_correction",
+          "effect": "authorize invoice correction"
+        },
+        {
+          "outcome": "copy request",
+          "guard": {
+            "field": "state_biz_07",
+            "equals": "copy request"
+          },
+          "kind": "transition",
+          "target": "BIZ.08",
+          "effect": "Apply \"copy request\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.provide_verified_invoice",
+      "module": "enterprise",
+      "type": "outcome",
+      "title": "provide verified invoice",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "provide verified invoice",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.provide_redacted_billing_summary",
+      "module": "enterprise",
+      "type": "outcome",
+      "title": "provide redacted billing summary",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "provide redacted billing summary",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.request_billing_delegation",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "request billing delegation",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request billing delegation to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.08",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "Which billing fields can the verified requester receive?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which billing fields can the verified requester receive?",
+      "required_observations": [
+        "state_biz_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "full billing scope",
+          "guard": {
+            "field": "state_biz_08",
+            "equals": "full billing scope"
+          },
+          "kind": "transition",
+          "target": "DONE.provide_verified_invoice",
+          "effect": "provide verified invoice"
+        },
+        {
+          "outcome": "restricted procurement scope",
+          "guard": {
+            "field": "state_biz_08",
+            "equals": "restricted procurement scope"
+          },
+          "kind": "transition",
+          "target": "DONE.provide_redacted_billing_summary",
+          "effect": "provide redacted billing summary"
+        },
+        {
+          "outcome": "no billing scope",
+          "guard": {
+            "field": "state_biz_08",
+            "equals": "no billing scope"
+          },
+          "kind": "transition",
+          "target": "TASK.request_billing_delegation",
+          "effect": "request billing delegation"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.request_procurement_countersignature",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "request procurement countersignature",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request procurement countersignature to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.obtain_purchasing_approval",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "obtain purchasing approval",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain purchasing approval to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.09",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "Which procurement instrument can commit this cost center to a partial return?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which procurement instrument can commit this cost center to a partial return?",
+      "required_observations": [
+        "state_biz_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "line-level purchase authority",
+          "guard": {
+            "field": "state_biz_09",
+            "equals": "line-level purchase authority"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Allow this delegate to adjust the cost center purchase."
+        },
+        {
+          "outcome": "master agreement with countersignature",
+          "guard": {
+            "field": "state_biz_09",
+            "equals": "master agreement with countersignature"
+          },
+          "kind": "transition",
+          "target": "TASK.request_procurement_countersignature",
+          "effect": "request procurement countersignature"
+        },
+        {
+          "outcome": "custody authority only",
+          "guard": {
+            "field": "state_biz_09",
+            "equals": "custody authority only"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_purchasing_approval",
+          "effect": "obtain purchasing approval"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.refer_invoice_tax_allocation",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "refer invoice tax allocation",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign refer invoice tax allocation to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.10",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "How is the negative tax entry attributed on the original invoice?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How is the negative tax entry attributed on the original invoice?",
+      "required_observations": [
+        "state_biz_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "single original tax jurisdiction",
+          "guard": {
+            "field": "state_biz_10",
+            "equals": "single original tax jurisdiction"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Post one tax credit to the original registered jurisdiction."
+        },
+        {
+          "outcome": "two allocable jurisdictions",
+          "guard": {
+            "field": "state_biz_10",
+            "equals": "two allocable jurisdictions"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Split the tax credit according to the two original tax allocations."
+        },
+        {
+          "outcome": "unmatched tax registration",
+          "guard": {
+            "field": "state_biz_10",
+            "equals": "unmatched tax registration"
+          },
+          "kind": "transition",
+          "target": "TASK.refer_invoice_tax_allocation",
+          "effect": "refer invoice tax allocation"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.reconcile_residual_tax_ceiling",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "reconcile residual tax ceiling",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile residual tax ceiling to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.reconcile_issued_tax_documents",
+      "module": "enterprise",
+      "type": "work_item",
+      "title": "reconcile issued tax documents",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile issued tax documents to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "BIZ.11",
+      "module": "enterprise",
+      "type": "decision",
+      "title": "What earlier tax adjustment affects the eligible component tax?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What earlier tax adjustment affects the eligible component tax?",
+      "required_observations": [
+        "state_biz_11"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_biz_11"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_biz_11",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Enterprise operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "no prior tax credit",
+          "guard": {
+            "field": "state_biz_11",
+            "equals": "no prior tax credit"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Include the full remaining allocated tax exactly once."
+        },
+        {
+          "outcome": "partial prior tax credit",
+          "guard": {
+            "field": "state_biz_11",
+            "equals": "partial prior tax credit"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_residual_tax_ceiling",
+          "effect": "reconcile residual tax ceiling"
+        },
+        {
+          "outcome": "original tax fully reversed",
+          "guard": {
+            "field": "state_biz_11",
+            "equals": "original tax fully reversed"
+          },
+          "kind": "transition",
+          "target": "FIN.25",
+          "effect": "Apply \"original tax fully reversed\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "conflicting tax credit",
+          "guard": {
+            "field": "state_biz_11",
+            "equals": "conflicting tax credit"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_issued_tax_documents",
+          "effect": "reconcile issued tax documents"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-12"
+      ],
+      "policy_id": "POL-ENTERPRISE",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "BIZ.04",
+      "kind": "transition",
+      "label": "enterprise billing"
+    },
+    {
+      "from": "IN.02",
+      "to": "BIZ.01",
+      "kind": "call",
+      "label": "enterprise delegate",
+      "resume": "IN.04"
+    },
+    {
+      "from": "ACC.06",
+      "to": "BIZ.01",
+      "kind": "call",
+      "label": "verified successor",
+      "resume": "ACC.09"
+    },
+    {
+      "from": "EL.01",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "service contract",
+      "resume": "EL.02"
+    },
+    {
+      "from": "EL.02",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "extended enterprise warranty",
+      "resume": "EL.06"
+    },
+    {
+      "from": "EL.07",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "documented seller promise",
+      "resume": "EV.05"
+    },
+    {
+      "from": "REV.02",
+      "to": "BIZ.03",
+      "kind": "call",
+      "label": "returned goods relief",
+      "resume": "REV.08"
+    },
+    {
+      "from": "REV.02",
+      "to": "BIZ.03",
+      "kind": "call",
+      "label": "missing importer authority",
+      "resume": "REV.08"
+    },
+    {
+      "from": "FIN.06",
+      "to": "BIZ.11",
+      "kind": "call",
+      "label": "merchant collected refundable tax",
+      "resume": "FIN.08"
+    },
+    {
+      "from": "FIN.11",
+      "to": "BIZ.04",
+      "kind": "transition",
+      "label": "all sources settled"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "BIZ.09",
+      "kind": "transition",
+      "label": "scoped purchasing mandate"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "DONE.show_scoped_purchase_status",
+      "kind": "transition",
+      "label": "read-only mandate"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "TASK.obtain_named_approver",
+      "kind": "transition",
+      "label": "dual approval outstanding"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "TASK.restore_authorized_representation",
+      "kind": "transition",
+      "label": "revoked"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "extended quality remedy"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "ordinary terms"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "OPS.04",
+      "kind": "transition",
+      "label": "conflicting amendments"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "TASK.verify_purchasing_entity",
+      "kind": "transition",
+      "label": "contract belongs to another buyer"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "registered merchant broker"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "enterprise consignee mandate"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "TASK.resolve_importer_responsibility",
+      "kind": "transition",
+      "label": "no authorized importer"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "BIZ.05",
+      "kind": "transition",
+      "label": "final enterprise invoice"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "OPS.05",
+      "kind": "transition",
+      "label": "unissued invoice"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "OPS.05",
+      "kind": "transition",
+      "label": "consumer receipt only"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "BIZ.07",
+      "kind": "transition",
+      "label": "billing request without refund"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.05",
+      "to": "BIZ.10",
+      "kind": "call",
+      "label": "partial taxable line",
+      "resume": "BIZ.06"
+    },
+    {
+      "from": "BIZ.05",
+      "to": "OPS.05",
+      "kind": "transition",
+      "label": "entire invoice"
+    },
+    {
+      "from": "BIZ.05",
+      "to": "TASK.split_by_billing_entity",
+      "kind": "transition",
+      "label": "multi-entity invoice"
+    },
+    {
+      "from": "BIZ.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.06",
+      "to": "OPS.05",
+      "kind": "transition",
+      "label": "original period open"
+    },
+    {
+      "from": "BIZ.06",
+      "to": "OPS.05",
+      "kind": "transition",
+      "label": "closed period current adjustment"
+    },
+    {
+      "from": "BIZ.06",
+      "to": "TASK.obtain_finance_posting_decision",
+      "kind": "transition",
+      "label": "posting dispute"
+    },
+    {
+      "from": "BIZ.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.07",
+      "to": "DONE.update_verified_billing_draft",
+      "kind": "transition",
+      "label": "draft correction"
+    },
+    {
+      "from": "BIZ.07",
+      "to": "TASK.authorize_invoice_correction",
+      "kind": "transition",
+      "label": "final recipient error"
+    },
+    {
+      "from": "BIZ.07",
+      "to": "BIZ.08",
+      "kind": "transition",
+      "label": "copy request"
+    },
+    {
+      "from": "BIZ.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.08",
+      "to": "DONE.provide_verified_invoice",
+      "kind": "transition",
+      "label": "full billing scope"
+    },
+    {
+      "from": "BIZ.08",
+      "to": "DONE.provide_redacted_billing_summary",
+      "kind": "transition",
+      "label": "restricted procurement scope"
+    },
+    {
+      "from": "BIZ.08",
+      "to": "TASK.request_billing_delegation",
+      "kind": "transition",
+      "label": "no billing scope"
+    },
+    {
+      "from": "BIZ.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "BIZ.08",
+      "kind": "transition",
+      "label": "restricted enterprise records"
+    },
+    {
+      "from": "OPS.05",
+      "to": "BIZ.05",
+      "kind": "transition",
+      "label": "credit note outstanding"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "line-level purchase authority"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "TASK.request_procurement_countersignature",
+      "kind": "transition",
+      "label": "master agreement with countersignature"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "TASK.obtain_purchasing_approval",
+      "kind": "transition",
+      "label": "custody authority only"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "single original tax jurisdiction"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "two allocable jurisdictions"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "TASK.refer_invoice_tax_allocation",
+      "kind": "transition",
+      "label": "unmatched tax registration"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "BIZ.07",
+      "kind": "transition",
+      "label": "invoice identity"
+    },
+    {
+      "from": "EV.08",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "customer retains it under contract",
+      "resume": "EV.01"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "no prior tax credit"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "TASK.reconcile_residual_tax_ceiling",
+      "kind": "transition",
+      "label": "partial prior tax credit"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "FIN.25",
+      "kind": "transition",
+      "label": "original tax fully reversed"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "TASK.reconcile_issued_tax_documents",
+      "kind": "transition",
+      "label": "conflicting tax credit"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "IN.04",
+      "kind": "continuation",
+      "label": "Return to IN.04 when called by IN.02",
+      "caller": "IN.02"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "ACC.09",
+      "kind": "continuation",
+      "label": "Return to ACC.09 when called by ACC.06",
+      "caller": "ACC.06"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EL.02",
+      "kind": "continuation",
+      "label": "Return to EL.02 when called by EL.01",
+      "caller": "EL.01"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EL.06",
+      "kind": "continuation",
+      "label": "Return to EL.06 when called by EL.02",
+      "caller": "EL.02"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EV.05",
+      "kind": "continuation",
+      "label": "Return to EV.05 when called by EL.07",
+      "caller": "EL.07"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "REV.08",
+      "kind": "continuation",
+      "label": "Return to REV.08 when called by REV.02",
+      "caller": "REV.02"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "REV.08",
+      "kind": "continuation",
+      "label": "Return to REV.08 when called by REV.02",
+      "caller": "REV.02"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "FIN.08",
+      "kind": "continuation",
+      "label": "Return to FIN.08 when called by FIN.06",
+      "caller": "FIN.06"
+    },
+    {
+      "from": "PAY.10",
+      "to": "BIZ.04",
+      "kind": "continuation",
+      "label": "Return to BIZ.04 when called by FIN.12",
+      "caller": "FIN.12"
+    },
+    {
+      "from": "FIN.01",
+      "to": "BIZ.04",
+      "kind": "continuation",
+      "label": "Return to BIZ.04 when called by FIN.12",
+      "caller": "FIN.12"
+    },
+    {
+      "from": "PAY.05",
+      "to": "BIZ.04",
+      "kind": "continuation",
+      "label": "Return to BIZ.04 when called by FIN.12",
+      "caller": "FIN.12"
+    },
+    {
+      "from": "BIZ.10",
+      "to": "BIZ.06",
+      "kind": "continuation",
+      "label": "Return to BIZ.06 when called by BIZ.05",
+      "caller": "BIZ.05"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EV.01",
+      "kind": "continuation",
+      "label": "Return to EV.01 when called by EV.08",
+      "caller": "EV.08"
+    }
+  ],
+  "policy": {
+    "id": "POL-ENTERPRISE",
+    "version": "3.0.0",
+    "owner": "Enterprise operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "invoice_review_hours": 48
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

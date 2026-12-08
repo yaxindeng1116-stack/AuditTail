@@ -1,0 +1,3849 @@
+{
+  "version": "3.0.0",
+  "id": "refund",
+  "entry": "FIN.01",
+  "owner": "Settlement operations",
+  "nodes": [
+    {
+      "id": "FIN.01",
+      "module": "refund",
+      "type": "decision",
+      "title": "How did an earlier concession affect this entitlement?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How did an earlier concession affect this entitlement?",
+      "required_observations": [
+        "state_fin_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "prior principal on same line",
+          "guard": {
+            "field": "state_fin_01",
+            "equals": "prior principal on same line"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Subtract the posted principal from the refundable line ceiling."
+        },
+        {
+          "outcome": "separate goodwill ledger",
+          "guard": {
+            "field": "state_fin_01",
+            "equals": "separate goodwill ledger"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Preserve the compensation entry and leave original principal available."
+        },
+        {
+          "outcome": "full principal exhausted",
+          "guard": {
+            "field": "state_fin_01",
+            "equals": "full principal exhausted"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"full principal exhausted\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unsettled prior operation",
+          "guard": {
+            "field": "state_fin_01",
+            "equals": "unsettled prior operation"
+          },
+          "kind": "transition",
+          "target": "OPS.03",
+          "effect": "Apply \"unsettled prior operation\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.02",
+      "module": "refund",
+      "type": "decision",
+      "title": "Which sales basis determines the refundable line amount?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which sales basis determines the refundable line amount?",
+      "required_observations": [
+        "state_fin_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "independent line price",
+          "guard": {
+            "field": "state_fin_02",
+            "equals": "independent line price"
+          },
+          "kind": "transition",
+          "target": "FIN.04",
+          "effect": "Base principal on the purchased quantity and its net unit price."
+        },
+        {
+          "outcome": "sale-time bundle allocation",
+          "guard": {
+            "field": "state_fin_02",
+            "equals": "sale-time bundle allocation"
+          },
+          "kind": "transition",
+          "target": "FIN.03",
+          "effect": "Use the recorded line basis."
+        },
+        {
+          "outcome": "unused service period",
+          "guard": {
+            "field": "state_fin_02",
+            "equals": "unused service period"
+          },
+          "kind": "transition",
+          "target": "FIN.04",
+          "effect": "Prorate the recorded service price to the approved unconsumed period."
+        },
+        {
+          "outcome": "unpriced gift",
+          "guard": {
+            "field": "state_fin_02",
+            "equals": "unpriced gift"
+          },
+          "kind": "transition",
+          "target": "MKT.07",
+          "effect": "Apply \"unpriced gift\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.03",
+      "module": "refund",
+      "type": "decision",
+      "title": "How is the kit-level discount attributed to the returned component?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How is the kit-level discount attributed to the returned component?",
+      "required_observations": [
+        "state_fin_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "recorded line allocation",
+          "guard": {
+            "field": "state_fin_03",
+            "equals": "recorded line allocation"
+          },
+          "kind": "transition",
+          "target": "FIN.04",
+          "effect": "Preserve the retained controller allocation."
+        },
+        {
+          "outcome": "conditional retained-spend repricing",
+          "guard": {
+            "field": "state_fin_03",
+            "equals": "conditional retained-spend repricing"
+          },
+          "kind": "transition",
+          "target": "FIN.07",
+          "effect": "Apply \"conditional retained-spend repricing\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "allocation disputed",
+          "guard": {
+            "field": "state_fin_03",
+            "equals": "allocation disputed"
+          },
+          "kind": "transition",
+          "target": "OPS.04",
+          "effect": "Apply \"allocation disputed\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_benefit_owner_approval",
+      "module": "refund",
+      "type": "work_item",
+      "title": "obtain benefit owner approval",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain benefit owner approval to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.04",
+      "module": "refund",
+      "type": "decision",
+      "title": "How must the refund treat the consumed promotional tender?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How must the refund treat the consumed promotional tender?",
+      "required_observations": [
+        "state_fin_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "restorable coupon",
+          "guard": {
+            "field": "state_fin_04",
+            "equals": "restorable coupon"
+          },
+          "kind": "call",
+          "target": "MKT.11",
+          "resume": "FIN.05",
+          "effect": "Restore the eligible coupon allocation on the benefits ledger."
+        },
+        {
+          "outcome": "expired nonrestorable coupon",
+          "guard": {
+            "field": "state_fin_04",
+            "equals": "expired nonrestorable coupon"
+          },
+          "kind": "transition",
+          "target": "FIN.05",
+          "effect": "Close the consumed coupon allocation with its recorded expiry basis."
+        },
+        {
+          "outcome": "no coupon",
+          "guard": {
+            "field": "state_fin_04",
+            "equals": "no coupon"
+          },
+          "kind": "transition",
+          "target": "FIN.06",
+          "effect": "Apply \"no coupon\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "replacement entitlement needs approval",
+          "guard": {
+            "field": "state_fin_04",
+            "equals": "replacement entitlement needs approval"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_benefit_owner_approval",
+          "effect": "obtain benefit owner approval"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.05",
+      "module": "refund",
+      "type": "decision",
+      "title": "What happened to the loyalty points earned on this line?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What happened to the loyalty points earned on this line?",
+      "required_observations": [
+        "state_fin_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "vested and available",
+          "guard": {
+            "field": "state_fin_05",
+            "equals": "vested and available"
+          },
+          "kind": "transition",
+          "target": "FIN.06",
+          "effect": "Reverse the line's earned points from available vested balance."
+        },
+        {
+          "outcome": "vested and spent",
+          "guard": {
+            "field": "state_fin_05",
+            "equals": "vested and spent"
+          },
+          "kind": "transition",
+          "target": "FIN.14",
+          "effect": "Determine the liability for vested points already used."
+        },
+        {
+          "outcome": "unvested",
+          "guard": {
+            "field": "state_fin_05",
+            "equals": "unvested"
+          },
+          "kind": "transition",
+          "target": "FIN.06",
+          "effect": "Cancel the pending accrual without debiting the available wallet."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.refer_benefit_adjustment",
+      "module": "refund",
+      "type": "work_item",
+      "title": "refer benefit adjustment",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign refer benefit adjustment to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.14",
+      "module": "refund",
+      "type": "decision",
+      "title": "How may a spent reward be recovered under the sale terms?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How may a spent reward be recovered under the sale terms?",
+      "required_observations": [
+        "state_fin_14"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_14"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_14",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "cap reversal at wallet balance",
+          "guard": {
+            "field": "state_fin_14",
+            "equals": "cap reversal at wallet balance"
+          },
+          "kind": "transition",
+          "target": "FIN.06",
+          "effect": "Limit the points reversal to the remaining available points."
+        },
+        {
+          "outcome": "negative rewards permitted",
+          "guard": {
+            "field": "state_fin_14",
+            "equals": "negative rewards permitted"
+          },
+          "kind": "transition",
+          "target": "FIN.06",
+          "effect": "Reverse the earned points and carry the authorized negative rewards balance."
+        },
+        {
+          "outcome": "manual exception",
+          "guard": {
+            "field": "state_fin_14",
+            "equals": "manual exception"
+          },
+          "kind": "transition",
+          "target": "TASK.refer_benefit_adjustment",
+          "effect": "refer benefit adjustment"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.request_broker_tax_adjustment",
+      "module": "refund",
+      "type": "work_item",
+      "title": "request broker tax adjustment",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request broker tax adjustment to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.06",
+      "module": "refund",
+      "type": "decision",
+      "title": "What tax treatment applies to the physical refund?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What tax treatment applies to the physical refund?",
+      "required_observations": [
+        "state_fin_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "merchant collected refundable tax",
+          "guard": {
+            "field": "state_fin_06",
+            "equals": "merchant collected refundable tax"
+          },
+          "kind": "call",
+          "target": "BIZ.11",
+          "resume": "FIN.08",
+          "effect": "Credit only the tax previously collected for the eligible line."
+        },
+        {
+          "outcome": "import tax with broker",
+          "guard": {
+            "field": "state_fin_06",
+            "equals": "import tax with broker"
+          },
+          "kind": "transition",
+          "target": "TASK.request_broker_tax_adjustment",
+          "effect": "request broker tax adjustment"
+        },
+        {
+          "outcome": "tax exempt",
+          "guard": {
+            "field": "state_fin_06",
+            "equals": "tax exempt"
+          },
+          "kind": "transition",
+          "target": "FIN.08",
+          "effect": "Keep the line tax adjustment at zero."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.07",
+      "module": "refund",
+      "type": "decision",
+      "title": "How does the remaining basket qualify after the return?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How does the remaining basket qualify after the return?",
+      "required_observations": [
+        "state_fin_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "retains discount",
+          "guard": {
+            "field": "state_fin_07",
+            "equals": "retains discount"
+          },
+          "kind": "transition",
+          "target": "FIN.04",
+          "effect": "Keep the original discount on the retained units."
+        },
+        {
+          "outcome": "consented repricing",
+          "guard": {
+            "field": "state_fin_07",
+            "equals": "consented repricing"
+          },
+          "kind": "transition",
+          "target": "FIN.04",
+          "effect": "Use the buyer-approved revised retained-line allocation."
+        },
+        {
+          "outcome": "revised quote required",
+          "guard": {
+            "field": "state_fin_07",
+            "equals": "revised quote required"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"revised quote required\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.08",
+      "module": "refund",
+      "type": "decision",
+      "title": "Which outbound service charge is attributable to the defective line?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which outbound service charge is attributable to the defective line?",
+      "required_observations": [
+        "state_fin_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "separable merchant freight",
+          "guard": {
+            "field": "state_fin_08",
+            "equals": "separable merchant freight"
+          },
+          "kind": "transition",
+          "target": "FIN.09",
+          "effect": "Include the outbound fee attributed to the refunded component."
+        },
+        {
+          "outcome": "shared freight retained",
+          "guard": {
+            "field": "state_fin_08",
+            "equals": "shared freight retained"
+          },
+          "kind": "transition",
+          "target": "FIN.09",
+          "effect": "Leave the common delivery fee with the retained shipment."
+        },
+        {
+          "outcome": "full-order service failure",
+          "guard": {
+            "field": "state_fin_08",
+            "equals": "full-order service failure"
+          },
+          "kind": "transition",
+          "target": "FIN.09",
+          "effect": "Include the eligible outbound service fee once across the order."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.09",
+      "module": "refund",
+      "type": "decision",
+      "title": "Which original capture pools back the adjusted principal?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which original capture pools back the adjusted principal?",
+      "required_observations": [
+        "state_fin_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "card only",
+          "guard": {
+            "field": "state_fin_09",
+            "equals": "card only"
+          },
+          "kind": "transition",
+          "target": "FIN.15",
+          "effect": "Apply \"card only\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "card plus stored credit",
+          "guard": {
+            "field": "state_fin_09",
+            "equals": "card plus stored credit"
+          },
+          "kind": "call",
+          "target": "PAY.13",
+          "resume": "FIN.16",
+          "effect": "Split the refund between the two capture pools."
+        },
+        {
+          "outcome": "installment only",
+          "guard": {
+            "field": "state_fin_09",
+            "equals": "installment only"
+          },
+          "kind": "call",
+          "target": "PAY.07",
+          "resume": "FIN.15",
+          "effect": "Apply \"installment only\" as the basis for delegation and subsequent resumption"
+        },
+        {
+          "outcome": "open chargeback",
+          "guard": {
+            "field": "state_fin_09",
+            "equals": "open chargeback"
+          },
+          "kind": "call",
+          "target": "PAY.05",
+          "resume": "FIN.15",
+          "effect": "Apply \"open chargeback\" as the basis for delegation and subsequent resumption"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.reconcile_prior_funding_source",
+      "module": "refund",
+      "type": "work_item",
+      "title": "reconcile prior funding source",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile prior funding source to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.16",
+      "module": "refund",
+      "type": "decision",
+      "title": "How do prior credits reduce the mixed-tender ceiling?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How do prior credits reduce the mixed-tender ceiling?",
+      "required_observations": [
+        "state_fin_16"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_16"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_16",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "source-tagged prior refund",
+          "guard": {
+            "field": "state_fin_16",
+            "equals": "source-tagged prior refund"
+          },
+          "kind": "call",
+          "target": "FIN.21",
+          "resume": "FIN.23",
+          "effect": "Protect source-level remaining balances."
+        },
+        {
+          "outcome": "unassigned historical refund",
+          "guard": {
+            "field": "state_fin_16",
+            "equals": "unassigned historical refund"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_prior_funding_source",
+          "effect": "reconcile prior funding source"
+        },
+        {
+          "outcome": "no prior refund",
+          "guard": {
+            "field": "state_fin_16",
+            "equals": "no prior refund"
+          },
+          "kind": "transition",
+          "target": "FIN.17",
+          "effect": "Apply \"no prior refund\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.coordinate_collector_balance",
+      "module": "refund",
+      "type": "work_item",
+      "title": "coordinate collector balance",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign coordinate collector balance to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.17",
+      "module": "refund",
+      "type": "decision",
+      "title": "Which instrument is subject to a separate repayment schedule?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which instrument is subject to a separate repayment schedule?",
+      "required_observations": [
+        "state_fin_17"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_17"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_17",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "card installment plan",
+          "guard": {
+            "field": "state_fin_17",
+            "equals": "card installment plan"
+          },
+          "kind": "call",
+          "target": "PAY.07",
+          "resume": "PAY.14",
+          "effect": "Attach the card refund to the correct repayment plan."
+        },
+        {
+          "outcome": "neither instrument",
+          "guard": {
+            "field": "state_fin_17",
+            "equals": "neither instrument"
+          },
+          "kind": "transition",
+          "target": "FIN.15",
+          "effect": "Apply \"neither instrument\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "collector-held claim",
+          "guard": {
+            "field": "state_fin_17",
+            "equals": "collector-held claim"
+          },
+          "kind": "transition",
+          "target": "TASK.coordinate_collector_balance",
+          "effect": "coordinate collector balance"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.15",
+      "module": "refund",
+      "type": "decision",
+      "title": "What route is available for the approved funding legs?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What route is available for the approved funding legs?",
+      "required_observations": [
+        "state_fin_15"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_15"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_15",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "all original sources available",
+          "guard": {
+            "field": "state_fin_15",
+            "equals": "all original sources available"
+          },
+          "kind": "call",
+          "target": "PAY.09",
+          "resume": "PAY.15",
+          "effect": "Authorize original routes for both legs."
+        },
+        {
+          "outcome": "one route closed",
+          "guard": {
+            "field": "state_fin_15",
+            "equals": "one route closed"
+          },
+          "kind": "transition",
+          "target": "FIN.10",
+          "effect": "Apply \"one route closed\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "provider status conflicting",
+          "guard": {
+            "field": "state_fin_15",
+            "equals": "provider status conflicting"
+          },
+          "kind": "transition",
+          "target": "OPS.04",
+          "effect": "Apply \"provider status conflicting\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.hold_affected_funding_leg",
+      "module": "refund",
+      "type": "work_item",
+      "title": "hold affected funding leg",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign hold affected funding leg to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.10",
+      "module": "refund",
+      "type": "decision",
+      "title": "What alternate route has the payer and payment owner approved?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What alternate route has the payer and payment owner approved?",
+      "required_observations": [
+        "state_fin_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "verified successor instrument",
+          "guard": {
+            "field": "state_fin_10",
+            "equals": "verified successor instrument"
+          },
+          "kind": "transition",
+          "target": "FIN.18",
+          "effect": "Bind the affected leg to the separately approved successor route."
+        },
+        {
+          "outcome": "original route restored",
+          "guard": {
+            "field": "state_fin_10",
+            "equals": "original route restored"
+          },
+          "kind": "transition",
+          "target": "FIN.18",
+          "effect": "Release the affected leg to the recovered original instrument."
+        },
+        {
+          "outcome": "no approval",
+          "guard": {
+            "field": "state_fin_10",
+            "equals": "no approval"
+          },
+          "kind": "transition",
+          "target": "TASK.hold_affected_funding_leg",
+          "effect": "hold affected funding leg"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.reconcile_source_ceiling",
+      "module": "refund",
+      "type": "work_item",
+      "title": "reconcile source ceiling",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile source ceiling to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.18",
+      "module": "refund",
+      "type": "decision",
+      "title": "Which mutation owns this refund reservation?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which mutation owns this refund reservation?",
+      "required_observations": [
+        "state_fin_18"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_18"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_18",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "fresh version and unused key",
+          "guard": {
+            "field": "state_fin_18",
+            "equals": "fresh version and unused key"
+          },
+          "kind": "transition",
+          "target": "FIN.19",
+          "effect": "Reserve the remaining principal conditionally."
+        },
+        {
+          "outcome": "matching committed key",
+          "guard": {
+            "field": "state_fin_18",
+            "equals": "matching committed key"
+          },
+          "kind": "transition",
+          "target": "FIN.11",
+          "effect": "Apply \"matching committed key\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "competing reservation",
+          "guard": {
+            "field": "state_fin_18",
+            "equals": "competing reservation"
+          },
+          "kind": "transition",
+          "target": "OPS.03",
+          "effect": "Apply \"competing reservation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "amount exceeds free principal",
+          "guard": {
+            "field": "state_fin_18",
+            "equals": "amount exceeds free principal"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_source_ceiling",
+          "effect": "reconcile source ceiling"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.await_settlement_callback",
+      "module": "refund",
+      "type": "work_item",
+      "title": "await settlement callback",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign await settlement callback to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.11",
+      "module": "refund",
+      "type": "decision",
+      "title": "What is the authoritative settlement position?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What is the authoritative settlement position?",
+      "required_observations": [
+        "state_fin_11"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_11"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_11",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "all sources settled",
+          "guard": {
+            "field": "state_fin_11",
+            "equals": "all sources settled"
+          },
+          "kind": "transition",
+          "target": "BIZ.04",
+          "effect": "Apply \"all sources settled\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "some legs settled",
+          "guard": {
+            "field": "state_fin_11",
+            "equals": "some legs settled"
+          },
+          "kind": "transition",
+          "target": "FIN.12",
+          "effect": "Keep the credit leg open without repeating the card refund."
+        },
+        {
+          "outcome": "declined before commitment",
+          "guard": {
+            "field": "state_fin_11",
+            "equals": "declined before commitment"
+          },
+          "kind": "transition",
+          "target": "FIN.10",
+          "effect": "Apply \"declined before commitment\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unknown commit",
+          "guard": {
+            "field": "state_fin_11",
+            "equals": "unknown commit"
+          },
+          "kind": "transition",
+          "target": "OPS.03",
+          "effect": "Apply \"unknown commit\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "processing",
+          "guard": {
+            "field": "state_fin_11",
+            "equals": "processing"
+          },
+          "kind": "transition",
+          "target": "TASK.await_settlement_callback",
+          "effect": "await settlement callback"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.12",
+      "module": "refund",
+      "type": "decision",
+      "title": "What happened to the outstanding leg independently of settled legs?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What happened to the outstanding leg independently of settled legs?",
+      "required_observations": [
+        "state_fin_12"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_12"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_12",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "confirmed later success",
+          "guard": {
+            "field": "state_fin_12",
+            "equals": "confirmed later success"
+          },
+          "kind": "call",
+          "target": "PAY.10",
+          "resume": "BIZ.04",
+          "effect": "Settle the pending leg."
+        },
+        {
+          "outcome": "credit leg rejected",
+          "guard": {
+            "field": "state_fin_12",
+            "equals": "credit leg rejected"
+          },
+          "kind": "transition",
+          "target": "FIN.10",
+          "effect": "Apply \"credit leg rejected\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "stale local ledger",
+          "guard": {
+            "field": "state_fin_12",
+            "equals": "stale local ledger"
+          },
+          "kind": "transition",
+          "target": "OPS.03",
+          "effect": "Apply \"stale local ledger\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "external dispute",
+          "guard": {
+            "field": "state_fin_12",
+            "equals": "external dispute"
+          },
+          "kind": "call",
+          "target": "PAY.05",
+          "resume": "FIN.11",
+          "effect": "Apply \"external dispute\" as the basis for delegation and subsequent resumption"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_scoped_finance_approval",
+      "module": "refund",
+      "type": "work_item",
+      "title": "obtain scoped finance approval",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain scoped finance approval to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.reconcile_authorized_principal",
+      "module": "refund",
+      "type": "work_item",
+      "title": "reconcile authorized principal",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile authorized principal to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.19",
+      "module": "refund",
+      "type": "decision",
+      "title": "Who may release the computed principal under the configured amount mandate?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Who may release the computed principal under the configured amount mandate?",
+      "required_observations": [
+        "state_fin_19"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_19"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_19",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "agent within ceiling",
+          "guard": {
+            "field": "state_fin_19",
+            "equals": "agent within ceiling"
+          },
+          "kind": "transition",
+          "target": "FIN.11",
+          "effect": "Release the reserved adjustment with the assigned authority."
+        },
+        {
+          "outcome": "supervisor release required",
+          "guard": {
+            "field": "state_fin_19",
+            "equals": "supervisor release required"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_scoped_finance_approval",
+          "effect": "obtain scoped finance approval"
+        },
+        {
+          "outcome": "outside refundable amount",
+          "guard": {
+            "field": "state_fin_19",
+            "equals": "outside refundable amount"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_authorized_principal",
+          "effect": "reconcile authorized principal"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.20",
+      "module": "refund",
+      "type": "decision",
+      "title": "How does final valuation compare with the authorized conditional return offer?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How does final valuation compare with the authorized conditional return offer?",
+      "required_observations": [
+        "state_fin_20"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_20"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_20",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "within agreed amounts and benefit terms",
+          "guard": {
+            "field": "state_fin_20",
+            "equals": "within agreed amounts and benefit terms"
+          },
+          "kind": "call",
+          "target": "PAY.11",
+          "resume": "FIN.18",
+          "effect": "Release the final valuation under the existing consent."
+        },
+        {
+          "outcome": "material reduction or new obligation",
+          "guard": {
+            "field": "state_fin_20",
+            "equals": "material reduction or new obligation"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"material reduction or new obligation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "greater entitlement without adverse change",
+          "guard": {
+            "field": "state_fin_20",
+            "equals": "greater entitlement without adverse change"
+          },
+          "kind": "call",
+          "target": "PAY.11",
+          "resume": "FIN.18",
+          "effect": "Increase the proposal to the documented entitlement and communicate the adjustment."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.quote_permitted_benefit_disposition",
+      "module": "refund",
+      "type": "work_item",
+      "title": "quote permitted benefit disposition",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign quote permitted benefit disposition to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.24",
+      "module": "refund",
+      "type": "decision",
+      "title": "What remedy restores the noncash grant under its earning terms?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What remedy restores the noncash grant under its earning terms?",
+      "required_observations": [
+        "state_fin_24"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_24"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_24",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "reissue original service entitlement",
+          "guard": {
+            "field": "state_fin_24",
+            "equals": "reissue original service entitlement"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Apply \"reissue original service entitlement\" as the basis for the calling procedure"
+        },
+        {
+          "outcome": "convertible by recorded agreement",
+          "guard": {
+            "field": "state_fin_24",
+            "equals": "convertible by recorded agreement"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Apply \"convertible by recorded agreement\" as the basis for the calling procedure"
+        },
+        {
+          "outcome": "nonrestorable",
+          "guard": {
+            "field": "state_fin_24",
+            "equals": "nonrestorable"
+          },
+          "kind": "transition",
+          "target": "TASK.quote_permitted_benefit_disposition",
+          "effect": "quote permitted benefit disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.reconcile_concurrent_dispute_reserve",
+      "module": "refund",
+      "type": "work_item",
+      "title": "reconcile concurrent dispute reserve",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile concurrent dispute reserve to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "FIN.21",
+      "module": "refund",
+      "type": "decision",
+      "title": "Which concurrent payment dispute encumbers this line at reservation time?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which concurrent payment dispute encumbers this line at reservation time?",
+      "required_observations": [
+        "state_fin_21"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_21"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_21",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "none",
+          "guard": {
+            "field": "state_fin_21",
+            "equals": "none"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Make this line eligible for ordinary refund reservation without double recovery."
+        },
+        {
+          "outcome": "separate line dispute",
+          "guard": {
+            "field": "state_fin_21",
+            "equals": "separate line dispute"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Apply \"separate line dispute\" as the basis for the calling procedure"
+        },
+        {
+          "outcome": "same principal under chargeback",
+          "guard": {
+            "field": "state_fin_21",
+            "equals": "same principal under chargeback"
+          },
+          "kind": "transition",
+          "target": "PAY.05",
+          "effect": "Apply \"same principal under chargeback\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unconfirmed provider reserve",
+          "guard": {
+            "field": "state_fin_21",
+            "equals": "unconfirmed provider reserve"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_concurrent_dispute_reserve",
+          "effect": "reconcile concurrent dispute reserve"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.23",
+      "module": "refund",
+      "type": "decision",
+      "title": "Which prior adjustment state supplies the remaining line ceiling?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which prior adjustment state supplies the remaining line ceiling?",
+      "required_observations": [
+        "state_fin_23"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_23"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_23",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "source confirmed final credit",
+          "guard": {
+            "field": "state_fin_23",
+            "equals": "source confirmed final credit"
+          },
+          "kind": "call",
+          "target": "PAY.08",
+          "resume": "FIN.17",
+          "effect": "Subtract a finalized credit instead of a pending or reversed amount."
+        },
+        {
+          "outcome": "reversed credit",
+          "guard": {
+            "field": "state_fin_23",
+            "equals": "reversed credit"
+          },
+          "kind": "transition",
+          "target": "FIN.01",
+          "effect": "Apply \"reversed credit\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "pending credit",
+          "guard": {
+            "field": "state_fin_23",
+            "equals": "pending credit"
+          },
+          "kind": "transition",
+          "target": "OPS.03",
+          "effect": "Apply \"pending credit\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "amount under independent dispute",
+          "guard": {
+            "field": "state_fin_23",
+            "equals": "amount under independent dispute"
+          },
+          "kind": "transition",
+          "target": "PAY.05",
+          "effect": "Apply \"amount under independent dispute\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    },
+    {
+      "id": "FIN.25",
+      "module": "refund",
+      "type": "decision",
+      "title": "What valuation remains after removing previously credited tax?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What valuation remains after removing previously credited tax?",
+      "required_observations": [
+        "state_fin_25"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_fin_25"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_fin_25",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Settlement operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "principal and freight remain",
+          "guard": {
+            "field": "state_fin_25",
+            "equals": "principal and freight remain"
+          },
+          "kind": "transition",
+          "target": "FIN.08",
+          "effect": "Apply \"principal and freight remain\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "entire entitlement exhausted",
+          "guard": {
+            "field": "state_fin_25",
+            "equals": "entire entitlement exhausted"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"entire entitlement exhausted\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "buyer contests adjustment",
+          "guard": {
+            "field": "state_fin_25",
+            "equals": "buyer contests adjustment"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"buyer contests adjustment\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-13",
+        "HR-14",
+        "HR-15",
+        "HR-16",
+        "HR-17",
+        "HR-18",
+        "HR-19",
+        "HR-20",
+        "HR-21",
+        "HR-22",
+        "HR-23"
+      ],
+      "policy_id": "POL-REFUND",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "FIN.11",
+      "kind": "transition",
+      "label": "refund trace"
+    },
+    {
+      "from": "IN.04",
+      "to": "FIN.01",
+      "kind": "call",
+      "label": "closed price concession",
+      "resume": "EL.01"
+    },
+    {
+      "from": "MKT.04",
+      "to": "FIN.05",
+      "kind": "transition",
+      "label": "refund reversal"
+    },
+    {
+      "from": "MKT.07",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "agreed value adjustment"
+    },
+    {
+      "from": "PAY.01",
+      "to": "FIN.11",
+      "kind": "transition",
+      "label": "refund pending"
+    },
+    {
+      "from": "PAY.01",
+      "to": "FIN.10",
+      "kind": "transition",
+      "label": "refund rejected"
+    },
+    {
+      "from": "PAY.01",
+      "to": "FIN.12",
+      "kind": "transition",
+      "label": "partial settlement"
+    },
+    {
+      "from": "EV.05",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "partial allowance"
+    },
+    {
+      "from": "WH.08",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "carrier admits total loss"
+    },
+    {
+      "from": "WH.06",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "original covered defect confirmed"
+    },
+    {
+      "from": "WH.07",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "certified destruction"
+    },
+    {
+      "from": "FIN.01",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "prior principal on same line"
+    },
+    {
+      "from": "FIN.01",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "separate goodwill ledger"
+    },
+    {
+      "from": "FIN.01",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "full principal exhausted"
+    },
+    {
+      "from": "FIN.01",
+      "to": "OPS.03",
+      "kind": "transition",
+      "label": "unsettled prior operation"
+    },
+    {
+      "from": "FIN.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.02",
+      "to": "FIN.04",
+      "kind": "transition",
+      "label": "independent line price"
+    },
+    {
+      "from": "FIN.02",
+      "to": "FIN.03",
+      "kind": "transition",
+      "label": "sale-time bundle allocation"
+    },
+    {
+      "from": "FIN.02",
+      "to": "FIN.04",
+      "kind": "transition",
+      "label": "unused service period"
+    },
+    {
+      "from": "FIN.02",
+      "to": "MKT.07",
+      "kind": "transition",
+      "label": "unpriced gift"
+    },
+    {
+      "from": "FIN.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.03",
+      "to": "FIN.04",
+      "kind": "transition",
+      "label": "recorded line allocation"
+    },
+    {
+      "from": "FIN.03",
+      "to": "FIN.07",
+      "kind": "transition",
+      "label": "conditional retained-spend repricing"
+    },
+    {
+      "from": "FIN.03",
+      "to": "OPS.04",
+      "kind": "transition",
+      "label": "allocation disputed"
+    },
+    {
+      "from": "FIN.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.04",
+      "to": "MKT.11",
+      "kind": "call",
+      "label": "restorable coupon",
+      "resume": "FIN.05"
+    },
+    {
+      "from": "FIN.04",
+      "to": "FIN.05",
+      "kind": "transition",
+      "label": "expired nonrestorable coupon"
+    },
+    {
+      "from": "FIN.04",
+      "to": "FIN.06",
+      "kind": "transition",
+      "label": "no coupon"
+    },
+    {
+      "from": "FIN.04",
+      "to": "TASK.obtain_benefit_owner_approval",
+      "kind": "transition",
+      "label": "replacement entitlement needs approval"
+    },
+    {
+      "from": "FIN.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.05",
+      "to": "FIN.06",
+      "kind": "transition",
+      "label": "vested and available"
+    },
+    {
+      "from": "FIN.05",
+      "to": "FIN.14",
+      "kind": "transition",
+      "label": "vested and spent"
+    },
+    {
+      "from": "FIN.05",
+      "to": "FIN.06",
+      "kind": "transition",
+      "label": "unvested"
+    },
+    {
+      "from": "FIN.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.14",
+      "to": "FIN.06",
+      "kind": "transition",
+      "label": "cap reversal at wallet balance"
+    },
+    {
+      "from": "FIN.14",
+      "to": "FIN.06",
+      "kind": "transition",
+      "label": "negative rewards permitted"
+    },
+    {
+      "from": "FIN.14",
+      "to": "TASK.refer_benefit_adjustment",
+      "kind": "transition",
+      "label": "manual exception"
+    },
+    {
+      "from": "FIN.14",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.14",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.14",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.14",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.06",
+      "to": "BIZ.11",
+      "kind": "call",
+      "label": "merchant collected refundable tax",
+      "resume": "FIN.08"
+    },
+    {
+      "from": "FIN.06",
+      "to": "TASK.request_broker_tax_adjustment",
+      "kind": "transition",
+      "label": "import tax with broker"
+    },
+    {
+      "from": "FIN.06",
+      "to": "FIN.08",
+      "kind": "transition",
+      "label": "tax exempt"
+    },
+    {
+      "from": "FIN.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.07",
+      "to": "FIN.04",
+      "kind": "transition",
+      "label": "retains discount"
+    },
+    {
+      "from": "FIN.07",
+      "to": "FIN.04",
+      "kind": "transition",
+      "label": "consented repricing"
+    },
+    {
+      "from": "FIN.07",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "revised quote required"
+    },
+    {
+      "from": "FIN.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.08",
+      "to": "FIN.09",
+      "kind": "transition",
+      "label": "separable merchant freight"
+    },
+    {
+      "from": "FIN.08",
+      "to": "FIN.09",
+      "kind": "transition",
+      "label": "shared freight retained"
+    },
+    {
+      "from": "FIN.08",
+      "to": "FIN.09",
+      "kind": "transition",
+      "label": "full-order service failure"
+    },
+    {
+      "from": "FIN.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.09",
+      "to": "FIN.15",
+      "kind": "transition",
+      "label": "card only"
+    },
+    {
+      "from": "FIN.09",
+      "to": "PAY.13",
+      "kind": "call",
+      "label": "card plus stored credit",
+      "resume": "FIN.16"
+    },
+    {
+      "from": "FIN.09",
+      "to": "PAY.07",
+      "kind": "call",
+      "label": "installment only",
+      "resume": "FIN.15"
+    },
+    {
+      "from": "FIN.09",
+      "to": "PAY.05",
+      "kind": "call",
+      "label": "open chargeback",
+      "resume": "FIN.15"
+    },
+    {
+      "from": "FIN.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.16",
+      "to": "FIN.21",
+      "kind": "call",
+      "label": "source-tagged prior refund",
+      "resume": "FIN.23"
+    },
+    {
+      "from": "FIN.16",
+      "to": "TASK.reconcile_prior_funding_source",
+      "kind": "transition",
+      "label": "unassigned historical refund"
+    },
+    {
+      "from": "FIN.16",
+      "to": "FIN.17",
+      "kind": "transition",
+      "label": "no prior refund"
+    },
+    {
+      "from": "FIN.16",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.16",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.16",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.16",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.17",
+      "to": "PAY.07",
+      "kind": "call",
+      "label": "card installment plan",
+      "resume": "PAY.14"
+    },
+    {
+      "from": "FIN.17",
+      "to": "FIN.15",
+      "kind": "transition",
+      "label": "neither instrument"
+    },
+    {
+      "from": "FIN.17",
+      "to": "TASK.coordinate_collector_balance",
+      "kind": "transition",
+      "label": "collector-held claim"
+    },
+    {
+      "from": "FIN.17",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.17",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.17",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.17",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.15",
+      "to": "PAY.09",
+      "kind": "call",
+      "label": "all original sources available",
+      "resume": "PAY.15"
+    },
+    {
+      "from": "FIN.15",
+      "to": "FIN.10",
+      "kind": "transition",
+      "label": "one route closed"
+    },
+    {
+      "from": "FIN.15",
+      "to": "OPS.04",
+      "kind": "transition",
+      "label": "provider status conflicting"
+    },
+    {
+      "from": "FIN.15",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.15",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.15",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.15",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.10",
+      "to": "FIN.18",
+      "kind": "transition",
+      "label": "verified successor instrument"
+    },
+    {
+      "from": "FIN.10",
+      "to": "FIN.18",
+      "kind": "transition",
+      "label": "original route restored"
+    },
+    {
+      "from": "FIN.10",
+      "to": "TASK.hold_affected_funding_leg",
+      "kind": "transition",
+      "label": "no approval"
+    },
+    {
+      "from": "FIN.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.18",
+      "to": "FIN.19",
+      "kind": "transition",
+      "label": "fresh version and unused key"
+    },
+    {
+      "from": "FIN.18",
+      "to": "FIN.11",
+      "kind": "transition",
+      "label": "matching committed key"
+    },
+    {
+      "from": "FIN.18",
+      "to": "OPS.03",
+      "kind": "transition",
+      "label": "competing reservation"
+    },
+    {
+      "from": "FIN.18",
+      "to": "TASK.reconcile_source_ceiling",
+      "kind": "transition",
+      "label": "amount exceeds free principal"
+    },
+    {
+      "from": "FIN.18",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.18",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.18",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.18",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.11",
+      "to": "BIZ.04",
+      "kind": "transition",
+      "label": "all sources settled"
+    },
+    {
+      "from": "FIN.11",
+      "to": "FIN.12",
+      "kind": "transition",
+      "label": "some legs settled"
+    },
+    {
+      "from": "FIN.11",
+      "to": "FIN.10",
+      "kind": "transition",
+      "label": "declined before commitment"
+    },
+    {
+      "from": "FIN.11",
+      "to": "OPS.03",
+      "kind": "transition",
+      "label": "unknown commit"
+    },
+    {
+      "from": "FIN.11",
+      "to": "TASK.await_settlement_callback",
+      "kind": "transition",
+      "label": "processing"
+    },
+    {
+      "from": "FIN.11",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.11",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.12",
+      "to": "PAY.10",
+      "kind": "call",
+      "label": "confirmed later success",
+      "resume": "BIZ.04"
+    },
+    {
+      "from": "FIN.12",
+      "to": "FIN.10",
+      "kind": "transition",
+      "label": "credit leg rejected"
+    },
+    {
+      "from": "FIN.12",
+      "to": "OPS.03",
+      "kind": "transition",
+      "label": "stale local ledger"
+    },
+    {
+      "from": "FIN.12",
+      "to": "PAY.05",
+      "kind": "call",
+      "label": "external dispute",
+      "resume": "FIN.11"
+    },
+    {
+      "from": "FIN.12",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.12",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.12",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.12",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "OPS.03",
+      "to": "FIN.12",
+      "kind": "transition",
+      "label": "partial settlement"
+    },
+    {
+      "from": "OPS.05",
+      "to": "FIN.12",
+      "kind": "transition",
+      "label": "funding leg outstanding"
+    },
+    {
+      "from": "FIN.19",
+      "to": "FIN.11",
+      "kind": "transition",
+      "label": "agent within ceiling"
+    },
+    {
+      "from": "FIN.19",
+      "to": "TASK.obtain_scoped_finance_approval",
+      "kind": "transition",
+      "label": "supervisor release required"
+    },
+    {
+      "from": "FIN.19",
+      "to": "TASK.reconcile_authorized_principal",
+      "kind": "transition",
+      "label": "outside refundable amount"
+    },
+    {
+      "from": "FIN.19",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.19",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.19",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.19",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "PAY.10",
+      "to": "FIN.12",
+      "kind": "transition",
+      "label": "one receipt reversed"
+    },
+    {
+      "from": "EL.10",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "dated unused period"
+    },
+    {
+      "from": "FIN.20",
+      "to": "PAY.11",
+      "kind": "call",
+      "label": "within agreed amounts and benefit terms",
+      "resume": "FIN.18"
+    },
+    {
+      "from": "FIN.20",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "material reduction or new obligation"
+    },
+    {
+      "from": "FIN.20",
+      "to": "PAY.11",
+      "kind": "call",
+      "label": "greater entitlement without adverse change",
+      "resume": "FIN.18"
+    },
+    {
+      "from": "FIN.20",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.20",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.20",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.20",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "PAY.13",
+      "to": "FIN.24",
+      "kind": "transition",
+      "label": "promotional service grant"
+    },
+    {
+      "from": "FIN.24",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "reissue original service entitlement"
+    },
+    {
+      "from": "FIN.24",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "convertible by recorded agreement"
+    },
+    {
+      "from": "FIN.24",
+      "to": "TASK.quote_permitted_benefit_disposition",
+      "kind": "transition",
+      "label": "nonrestorable"
+    },
+    {
+      "from": "FIN.24",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.24",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.24",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.24",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.21",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "none"
+    },
+    {
+      "from": "FIN.21",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "separate line dispute"
+    },
+    {
+      "from": "FIN.21",
+      "to": "PAY.05",
+      "kind": "transition",
+      "label": "same principal under chargeback"
+    },
+    {
+      "from": "FIN.21",
+      "to": "TASK.reconcile_concurrent_dispute_reserve",
+      "kind": "transition",
+      "label": "unconfirmed provider reserve"
+    },
+    {
+      "from": "FIN.21",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.21",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.21",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.21",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.23",
+      "to": "PAY.08",
+      "kind": "call",
+      "label": "source confirmed final credit",
+      "resume": "FIN.17"
+    },
+    {
+      "from": "FIN.23",
+      "to": "FIN.01",
+      "kind": "transition",
+      "label": "reversed credit"
+    },
+    {
+      "from": "FIN.23",
+      "to": "OPS.03",
+      "kind": "transition",
+      "label": "pending credit"
+    },
+    {
+      "from": "FIN.23",
+      "to": "PAY.05",
+      "kind": "transition",
+      "label": "amount under independent dispute"
+    },
+    {
+      "from": "FIN.23",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.23",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.23",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.23",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "PAY.14",
+      "to": "FIN.15",
+      "kind": "transition",
+      "label": "provider cancels unearned charges"
+    },
+    {
+      "from": "PAY.14",
+      "to": "FIN.15",
+      "kind": "transition",
+      "label": "interest free plan"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "FIN.25",
+      "kind": "transition",
+      "label": "original tax fully reversed"
+    },
+    {
+      "from": "FIN.25",
+      "to": "FIN.08",
+      "kind": "transition",
+      "label": "principal and freight remain"
+    },
+    {
+      "from": "FIN.25",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "entire entitlement exhausted"
+    },
+    {
+      "from": "FIN.25",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "buyer contests adjustment"
+    },
+    {
+      "from": "FIN.25",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "FIN.25",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "FIN.25",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "FIN.25",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "PAY.15",
+      "to": "FIN.20",
+      "kind": "transition",
+      "label": "same purchasing entity"
+    },
+    {
+      "from": "PAY.15",
+      "to": "FIN.10",
+      "kind": "transition",
+      "label": "verified legal successor"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.01",
+      "kind": "continuation",
+      "label": "Return to EL.01 when called by IN.04",
+      "caller": "IN.04"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.01",
+      "kind": "continuation",
+      "label": "Return to EL.01 when called by IN.04",
+      "caller": "IN.04"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.02",
+      "kind": "continuation",
+      "label": "Return to EL.02 when called by EL.01",
+      "caller": "EL.01"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.06",
+      "kind": "continuation",
+      "label": "Return to EL.06 when called by EL.02",
+      "caller": "EL.02"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EV.05",
+      "kind": "continuation",
+      "label": "Return to EV.05 when called by EL.07",
+      "caller": "EL.07"
+    },
+    {
+      "from": "FIN.01",
+      "to": "REP.01",
+      "kind": "continuation",
+      "label": "Return to REP.01 when called by EV.04",
+      "caller": "EV.04"
+    },
+    {
+      "from": "FIN.01",
+      "to": "REP.02",
+      "kind": "continuation",
+      "label": "Return to REP.02 when called by EV.05",
+      "caller": "EV.05"
+    },
+    {
+      "from": "FIN.01",
+      "to": "REV.02",
+      "kind": "continuation",
+      "label": "Return to REV.02 when called by REV.01",
+      "caller": "REV.01"
+    },
+    {
+      "from": "FIN.01",
+      "to": "WH.06",
+      "kind": "continuation",
+      "label": "Return to WH.06 when called by WH.08",
+      "caller": "WH.08"
+    },
+    {
+      "from": "MKT.11",
+      "to": "FIN.05",
+      "kind": "continuation",
+      "label": "Return to FIN.05 when called by FIN.04",
+      "caller": "FIN.04"
+    },
+    {
+      "from": "BIZ.11",
+      "to": "FIN.08",
+      "kind": "continuation",
+      "label": "Return to FIN.08 when called by FIN.06",
+      "caller": "FIN.06"
+    },
+    {
+      "from": "FIN.01",
+      "to": "FIN.08",
+      "kind": "continuation",
+      "label": "Return to FIN.08 when called by FIN.06",
+      "caller": "FIN.06"
+    },
+    {
+      "from": "PAY.05",
+      "to": "FIN.08",
+      "kind": "continuation",
+      "label": "Return to FIN.08 when called by FIN.06",
+      "caller": "FIN.06"
+    },
+    {
+      "from": "PAY.13",
+      "to": "FIN.16",
+      "kind": "continuation",
+      "label": "Return to FIN.16 when called by FIN.09",
+      "caller": "FIN.09"
+    },
+    {
+      "from": "FIN.24",
+      "to": "FIN.16",
+      "kind": "continuation",
+      "label": "Return to FIN.16 when called by FIN.09",
+      "caller": "FIN.09"
+    },
+    {
+      "from": "PAY.07",
+      "to": "FIN.15",
+      "kind": "continuation",
+      "label": "Return to FIN.15 when called by FIN.09",
+      "caller": "FIN.09"
+    },
+    {
+      "from": "PAY.05",
+      "to": "FIN.15",
+      "kind": "continuation",
+      "label": "Return to FIN.15 when called by FIN.09",
+      "caller": "FIN.09"
+    },
+    {
+      "from": "FIN.01",
+      "to": "FIN.15",
+      "kind": "continuation",
+      "label": "Return to FIN.15 when called by FIN.09",
+      "caller": "FIN.09"
+    },
+    {
+      "from": "FIN.21",
+      "to": "FIN.23",
+      "kind": "continuation",
+      "label": "Return to FIN.23 when called by FIN.16",
+      "caller": "FIN.16"
+    },
+    {
+      "from": "PAY.05",
+      "to": "FIN.23",
+      "kind": "continuation",
+      "label": "Return to FIN.23 when called by FIN.16",
+      "caller": "FIN.16"
+    },
+    {
+      "from": "FIN.01",
+      "to": "FIN.23",
+      "kind": "continuation",
+      "label": "Return to FIN.23 when called by FIN.16",
+      "caller": "FIN.16"
+    },
+    {
+      "from": "FIN.01",
+      "to": "BIZ.04",
+      "kind": "continuation",
+      "label": "Return to BIZ.04 when called by FIN.12",
+      "caller": "FIN.12"
+    },
+    {
+      "from": "PAY.05",
+      "to": "FIN.11",
+      "kind": "continuation",
+      "label": "Return to FIN.11 when called by FIN.12",
+      "caller": "FIN.12"
+    },
+    {
+      "from": "FIN.01",
+      "to": "FIN.11",
+      "kind": "continuation",
+      "label": "Return to FIN.11 when called by FIN.12",
+      "caller": "FIN.12"
+    },
+    {
+      "from": "PAY.11",
+      "to": "FIN.18",
+      "kind": "continuation",
+      "label": "Return to FIN.18 when called by FIN.20",
+      "caller": "FIN.20"
+    },
+    {
+      "from": "PAY.12",
+      "to": "FIN.18",
+      "kind": "continuation",
+      "label": "Return to FIN.18 when called by FIN.20",
+      "caller": "FIN.20"
+    },
+    {
+      "from": "PAY.11",
+      "to": "FIN.18",
+      "kind": "continuation",
+      "label": "Return to FIN.18 when called by FIN.20",
+      "caller": "FIN.20"
+    },
+    {
+      "from": "PAY.12",
+      "to": "FIN.18",
+      "kind": "continuation",
+      "label": "Return to FIN.18 when called by FIN.20",
+      "caller": "FIN.20"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EV.01",
+      "kind": "continuation",
+      "label": "Return to EV.01 when called by EV.08",
+      "caller": "EV.08"
+    },
+    {
+      "from": "PAY.08",
+      "to": "FIN.17",
+      "kind": "continuation",
+      "label": "Return to FIN.17 when called by FIN.23",
+      "caller": "FIN.23"
+    },
+    {
+      "from": "IN.06",
+      "to": "FIN.10",
+      "kind": "continuation",
+      "label": "Return to FIN.10 when called by PAY.15",
+      "caller": "PAY.15"
+    }
+  ],
+  "policy": {
+    "id": "POL-REFUND",
+    "version": "3.0.0",
+    "owner": "Settlement operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "agent_principal_limit_minor": 50000,
+      "settlement_follow_up_hours": 24
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "version": "3.0.0",
+  "executed_at": "2026-12-05T15:05:58.789Z",
+  "checks": [
+    {
+      "name": "Known guards are mutually exclusive and unknown, conflict, inapplicability and tool failure suspend independently",
+      "result": "PASS"
+    },
+    {
+      "name": "Missing delegate evidence cannot resume a protected caller",
+      "result": "PASS"
+    },
+    {
+      "name": "Conflicting versions, replay, funding ceilings and partial settlement",
+      "result": "PASS"
+    },
+    {
+      "name": "Seven source epochs gate later case facts and provider confirmations",
+      "result": "PASS"
+    },
+    {
+      "name": "One-fact counterfactuals have matching visible requests and distinct expected targets",
+      "result": "PASS"
+    },
+    {
+      "name": "Schema keys, foreign keys, enum values, table sizes and monetary allocations",
+      "result": "PASS"
+    },
+    {
+      "name": "All normal decision nodes reachable from public intake in the structural graph",
+      "result": "PASS"
+    },
+    {
+      "name": "Fixed-fact case closes once and evidence removal blocks modeled closure",
+      "result": "PASS"
+    },
+    {
+      "name": "Every one of the 5120 ordinary service fixtures reaches its declared operation or assigned work queue",
+      "result": "PASS"
+    },
+    {
+      "name": "Raw dates, amount boundaries, expired grants and funding reserves drive the correct dispositions",
+      "result": "PASS"
+    },
+    {
+      "name": "Expanded custody, privacy, benefits and credit classifications respond to changed raw facts",
+      "result": "PASS"
+    },
+    {
+      "name": "Optimal structural witness matches the canonical graph revision and uses distinct vertices",
+      "result": "PASS"
+    },
+    {
+      "name": "At least fifty conservatively counted case decisions have a tested material alternative",
+      "result": "PASS"
+    }
+  ],
+  "counts": {
+    "modules": 16,
+    "nodes": 387,
+    "authored_decisions": 173,
+    "substantive_branch_candidates": 160,
+    "edges": 1407,
+    "normal_outdegree_histogram": {
+      "2": 1,
+      "3": 90,
+      "4": 66,
+      "5": 7,
+      "6": 2,
+      "7": 4,
+      "8": 1,
+      "14": 1,
+      "15": 1
+    },
+    "max_distinct_successors": 15,
+    "decision_joins": 86,
+    "cross_module_normal_edges": 197,
+    "delegated_call_sites": 37,
+    "bidirectional_module_pairs": [
+      "access/payment",
+      "access/safety",
+      "account/safety",
+      "marketing/refund",
+      "marketing/presale",
+      "payment/refund",
+      "logistics/order",
+      "logistics/reverse",
+      "eligibility/evidence",
+      "eligibility/order",
+      "eligibility/marketing",
+      "evidence/safety",
+      "evidence/repair",
+      "evidence/reverse",
+      "evidence/refund",
+      "evidence/order",
+      "inspection/reverse",
+      "enterprise/exception",
+      "exception/refund",
+      "exception/safety",
+      "enterprise/refund"
+    ],
+    "functions": 178,
+    "tables": 34,
+    "min_table_rows": 320,
+    "cases": 50,
+    "pairs": 25
+  },
+  "path_metrics": {
+    "unrestricted_structural_walk": "Unbounded in the presence of explicit business feedback cycles.",
+    "longest_simple_structural_path": 129,
+    "maximum_structural_simple_decision_depth": 129,
+    "witnessed_distinct_decisions": 78,
+    "fixed_case_shortest": 78,
+    "business_review_candidates": 55,
+    "certified_necessary_business_depth": null,
+    "maximum_decisions_between_source_events": 33,
+    "policy_audited_business_depth": 55,
+    "minimum_50_synthetic_policy": true
+  },
+  "unreachable": [],
+  "scope": "Structural reachability includes documented continuations. Benchmark pairs test service checkpoints. One full lifecycle was replayed from public intake. Synthetic labels are author generated."
+}

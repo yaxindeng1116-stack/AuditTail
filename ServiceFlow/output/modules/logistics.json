@@ -1,0 +1,2010 @@
+{
+  "version": "3.0.0",
+  "id": "logistics",
+  "entry": "LOG.01",
+  "owner": "Carrier operations",
+  "nodes": [
+    {
+      "id": "LOG.01",
+      "module": "logistics",
+      "type": "decision",
+      "title": "Which custody event is contested?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which custody event is contested?",
+      "required_observations": [
+        "state_log_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "not collected",
+          "guard": {
+            "field": "state_log_01",
+            "equals": "not collected"
+          },
+          "kind": "transition",
+          "target": "ORD.08",
+          "effect": "Apply \"not collected\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "in transit stall",
+          "guard": {
+            "field": "state_log_01",
+            "equals": "in transit stall"
+          },
+          "kind": "transition",
+          "target": "LOG.02",
+          "effect": "Apply \"in transit stall\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "customs hold",
+          "guard": {
+            "field": "state_log_01",
+            "equals": "customs hold"
+          },
+          "kind": "transition",
+          "target": "LOG.05",
+          "effect": "Apply \"customs hold\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "delivered but missing",
+          "guard": {
+            "field": "state_log_01",
+            "equals": "delivered but missing"
+          },
+          "kind": "transition",
+          "target": "LOG.03",
+          "effect": "Apply \"delivered but missing\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "damage",
+          "guard": {
+            "field": "state_log_01",
+            "equals": "damage"
+          },
+          "kind": "transition",
+          "target": "LOG.06",
+          "effect": "Apply \"damage\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "returned to sender",
+          "guard": {
+            "field": "state_log_01",
+            "equals": "returned to sender"
+          },
+          "kind": "transition",
+          "target": "LOG.07",
+          "effect": "Apply \"returned to sender\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.book_intercept",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "book intercept",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign book intercept to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "DONE.quote_updated_transit_window",
+      "module": "logistics",
+      "type": "outcome",
+      "title": "quote updated transit window",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote updated transit window",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.open_carrier_trace",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "open carrier trace",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign open carrier trace to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.02",
+      "module": "logistics",
+      "type": "decision",
+      "title": "What can the carrier still do with this parcel?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What can the carrier still do with this parcel?",
+      "required_observations": [
+        "state_log_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "intercept possible",
+          "guard": {
+            "field": "state_log_02",
+            "equals": "intercept possible"
+          },
+          "kind": "transition",
+          "target": "TASK.book_intercept",
+          "effect": "book intercept"
+        },
+        {
+          "outcome": "active movement",
+          "guard": {
+            "field": "state_log_02",
+            "equals": "active movement"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_updated_transit_window",
+          "effect": "quote updated transit window"
+        },
+        {
+          "outcome": "stalled beyond SLA",
+          "guard": {
+            "field": "state_log_02",
+            "equals": "stalled beyond SLA"
+          },
+          "kind": "transition",
+          "target": "TASK.open_carrier_trace",
+          "effect": "open carrier trace"
+        },
+        {
+          "outcome": "handed to last mile",
+          "guard": {
+            "field": "state_log_02",
+            "equals": "handed to last mile"
+          },
+          "kind": "transition",
+          "target": "LOG.03",
+          "effect": "Apply \"handed to last mile\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.provide_redacted_proxy_receipt",
+      "module": "logistics",
+      "type": "outcome",
+      "title": "provide redacted proxy receipt",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "provide redacted proxy receipt",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.trace_missing_parcel",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "trace missing parcel",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign trace missing parcel to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.03",
+      "module": "logistics",
+      "type": "decision",
+      "title": "Who took custody at the recorded delivery?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Who took custody at the recorded delivery?",
+      "required_observations": [
+        "state_log_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "authorized proxy",
+          "guard": {
+            "field": "state_log_03",
+            "equals": "authorized proxy"
+          },
+          "kind": "transition",
+          "target": "DONE.provide_redacted_proxy_receipt",
+          "effect": "provide redacted proxy receipt"
+        },
+        {
+          "outcome": "unrecognized person",
+          "guard": {
+            "field": "state_log_03",
+            "equals": "unrecognized person"
+          },
+          "kind": "transition",
+          "target": "LOG.04",
+          "effect": "Apply \"unrecognized person\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "locker",
+          "guard": {
+            "field": "state_log_03",
+            "equals": "locker"
+          },
+          "kind": "transition",
+          "target": "LOG.08",
+          "effect": "Apply \"locker\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no delivery evidence",
+          "guard": {
+            "field": "state_log_03",
+            "equals": "no delivery evidence"
+          },
+          "kind": "transition",
+          "target": "TASK.trace_missing_parcel",
+          "effect": "trace missing parcel"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.recover_misdelivered_parcel",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "recover misdelivered parcel",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign recover misdelivered parcel to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.request_redacted_carrier_evidence",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "request redacted carrier evidence",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request redacted carrier evidence to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.04",
+      "module": "logistics",
+      "type": "decision",
+      "title": "Where was the shipment left relative to the agreed location?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Where was the shipment left relative to the agreed location?",
+      "required_observations": [
+        "state_log_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "misdelivery",
+          "guard": {
+            "field": "state_log_04",
+            "equals": "misdelivery"
+          },
+          "kind": "transition",
+          "target": "TASK.recover_misdelivered_parcel",
+          "effect": "recover misdelivered parcel"
+        },
+        {
+          "outcome": "agreed location",
+          "guard": {
+            "field": "state_log_04",
+            "equals": "agreed location"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"agreed location\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "ambiguous location",
+          "guard": {
+            "field": "state_log_04",
+            "equals": "ambiguous location"
+          },
+          "kind": "transition",
+          "target": "TASK.request_redacted_carrier_evidence",
+          "effect": "request redacted carrier evidence"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.request_scoped_customs_declaration",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "request scoped customs declaration",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request scoped customs declaration to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.issue_duty_settlement_options",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "issue duty settlement options",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign issue duty settlement options to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.05",
+      "module": "logistics",
+      "type": "decision",
+      "title": "What blocks border release?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What blocks border release?",
+      "required_observations": [
+        "state_log_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "missing buyer declaration",
+          "guard": {
+            "field": "state_log_05",
+            "equals": "missing buyer declaration"
+          },
+          "kind": "transition",
+          "target": "TASK.request_scoped_customs_declaration",
+          "effect": "request scoped customs declaration"
+        },
+        {
+          "outcome": "restricted commodity",
+          "guard": {
+            "field": "state_log_05",
+            "equals": "restricted commodity"
+          },
+          "kind": "transition",
+          "target": "REV.02",
+          "effect": "Apply \"restricted commodity\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unpaid approved duties",
+          "guard": {
+            "field": "state_log_05",
+            "equals": "unpaid approved duties"
+          },
+          "kind": "transition",
+          "target": "TASK.issue_duty_settlement_options",
+          "effect": "issue duty settlement options"
+        },
+        {
+          "outcome": "cleared",
+          "guard": {
+            "field": "state_log_05",
+            "equals": "cleared"
+          },
+          "kind": "transition",
+          "target": "LOG.02",
+          "effect": "Apply \"cleared\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.open_documented_outbound_damage_claim",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "open documented outbound damage claim",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign open documented outbound damage claim to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.06",
+      "module": "logistics",
+      "type": "decision",
+      "title": "Which damage evidence can establish transit liability?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which damage evidence can establish transit liability?",
+      "required_observations": [
+        "state_log_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "carrier exception scan",
+          "guard": {
+            "field": "state_log_06",
+            "equals": "carrier exception scan"
+          },
+          "kind": "transition",
+          "target": "EL.01",
+          "effect": "Apply \"carrier exception scan\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "sealed parcel images",
+          "guard": {
+            "field": "state_log_06",
+            "equals": "sealed parcel images"
+          },
+          "kind": "transition",
+          "target": "TASK.open_documented_outbound_damage_claim",
+          "effect": "open documented outbound damage claim"
+        },
+        {
+          "outcome": "hazard present",
+          "guard": {
+            "field": "state_log_06",
+            "equals": "hazard present"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"hazard present\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_merchant_reshipment",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "arrange merchant reshipment",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange merchant reshipment to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.07",
+      "module": "logistics",
+      "type": "decision",
+      "title": "Why did the carrier return the parcel?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Why did the carrier return the parcel?",
+      "required_observations": [
+        "state_log_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "bad address",
+          "guard": {
+            "field": "state_log_07",
+            "equals": "bad address"
+          },
+          "kind": "transition",
+          "target": "ORD.04",
+          "effect": "Apply \"bad address\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "refused delivery",
+          "guard": {
+            "field": "state_log_07",
+            "equals": "refused delivery"
+          },
+          "kind": "transition",
+          "target": "EL.01",
+          "effect": "Apply \"refused delivery\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "carrier routing failure",
+          "guard": {
+            "field": "state_log_07",
+            "equals": "carrier routing failure"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_merchant_reshipment",
+          "effect": "arrange merchant reshipment"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.provide_scoped_collection_instructions",
+      "module": "logistics",
+      "type": "outcome",
+      "title": "provide scoped collection instructions",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "provide scoped collection instructions",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "LOG.08",
+      "module": "logistics",
+      "type": "decision",
+      "title": "What is the locker collection state?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What is the locker collection state?",
+      "required_observations": [
+        "state_log_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "available",
+          "guard": {
+            "field": "state_log_08",
+            "equals": "available"
+          },
+          "kind": "transition",
+          "target": "DONE.provide_scoped_collection_instructions",
+          "effect": "provide scoped collection instructions"
+        },
+        {
+          "outcome": "expired",
+          "guard": {
+            "field": "state_log_08",
+            "equals": "expired"
+          },
+          "kind": "transition",
+          "target": "LOG.07",
+          "effect": "Apply \"expired\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "opened without recipient",
+          "guard": {
+            "field": "state_log_08",
+            "equals": "opened without recipient"
+          },
+          "kind": "transition",
+          "target": "LOG.04",
+          "effect": "Apply \"opened without recipient\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_authorized_collection_point",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "arrange authorized collection point",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange authorized collection point to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.09",
+      "module": "logistics",
+      "type": "decision",
+      "title": "Which collection service can enter the return premises?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which collection service can enter the return premises?",
+      "required_observations": [
+        "state_log_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "commercial dock booking",
+          "guard": {
+            "field": "state_log_09",
+            "equals": "commercial dock booking"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Reserve the authorized commercial receiving dock slot."
+        },
+        {
+          "outcome": "residential window",
+          "guard": {
+            "field": "state_log_09",
+            "equals": "residential window"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Reserve the buyer-approved residential collection window."
+        },
+        {
+          "outcome": "restricted site without access",
+          "guard": {
+            "field": "state_log_09",
+            "equals": "restricted site without access"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_authorized_collection_point",
+          "effect": "arrange authorized collection point"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.warehouse_custody_investigation",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "warehouse custody investigation",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign warehouse custody investigation to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.carrier_investigation",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "carrier investigation",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign carrier investigation to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.10",
+      "module": "logistics",
+      "type": "decision",
+      "title": "What custody evidence controls the separate transit claim?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What custody evidence controls the separate transit claim?",
+      "required_observations": [
+        "state_log_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "exception at carrier transfer",
+          "guard": {
+            "field": "state_log_10",
+            "equals": "exception at carrier transfer"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Place the separate freight recovery with the carrier."
+        },
+        {
+          "outcome": "clean delivery later damage",
+          "guard": {
+            "field": "state_log_10",
+            "equals": "clean delivery later damage"
+          },
+          "kind": "transition",
+          "target": "TASK.warehouse_custody_investigation",
+          "effect": "warehouse custody investigation"
+        },
+        {
+          "outcome": "loss origin unresolved",
+          "guard": {
+            "field": "state_log_10",
+            "equals": "loss origin unresolved"
+          },
+          "kind": "transition",
+          "target": "TASK.carrier_investigation",
+          "effect": "carrier investigation"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.book_verified_pickup_point",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "book verified pickup point",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign book verified pickup point to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.request_merchant_redirect",
+      "module": "logistics",
+      "type": "work_item",
+      "title": "request merchant redirect",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request merchant redirect to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "LOG.11",
+      "module": "logistics",
+      "type": "decision",
+      "title": "Which redirect authority is recorded for the shipment?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which redirect authority is recorded for the shipment?",
+      "required_observations": [
+        "state_log_11"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_log_11"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_log_11",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Carrier operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "recipient pickup-point permission",
+          "guard": {
+            "field": "state_log_11",
+            "equals": "recipient pickup-point permission"
+          },
+          "kind": "transition",
+          "target": "TASK.book_verified_pickup_point",
+          "effect": "book verified pickup point"
+        },
+        {
+          "outcome": "shipper-only change",
+          "guard": {
+            "field": "state_log_11",
+            "equals": "shipper-only change"
+          },
+          "kind": "transition",
+          "target": "TASK.request_merchant_redirect",
+          "effect": "request merchant redirect"
+        },
+        {
+          "outcome": "customs label locked",
+          "guard": {
+            "field": "state_log_11",
+            "equals": "customs label locked"
+          },
+          "kind": "transition",
+          "target": "LOG.05",
+          "effect": "Apply \"customs label locked\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-27"
+      ],
+      "policy_id": "POL-LOGISTICS",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "LOG.01",
+      "kind": "transition",
+      "label": "parcel investigation"
+    },
+    {
+      "from": "CAT.04",
+      "to": "LOG.05",
+      "kind": "transition",
+      "label": "restricted lane"
+    },
+    {
+      "from": "ORD.03",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "already tendered"
+    },
+    {
+      "from": "ORD.04",
+      "to": "LOG.11",
+      "kind": "transition",
+      "label": "carrier reroute"
+    },
+    {
+      "from": "ORD.04",
+      "to": "LOG.05",
+      "kind": "transition",
+      "label": "cross-border change"
+    },
+    {
+      "from": "ORD.04",
+      "to": "LOG.04",
+      "kind": "transition",
+      "label": "already delivered"
+    },
+    {
+      "from": "ORD.08",
+      "to": "LOG.01",
+      "kind": "transition",
+      "label": "open shipment"
+    },
+    {
+      "from": "LOG.01",
+      "to": "ORD.08",
+      "kind": "transition",
+      "label": "not collected"
+    },
+    {
+      "from": "LOG.01",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "in transit stall"
+    },
+    {
+      "from": "LOG.01",
+      "to": "LOG.05",
+      "kind": "transition",
+      "label": "customs hold"
+    },
+    {
+      "from": "LOG.01",
+      "to": "LOG.03",
+      "kind": "transition",
+      "label": "delivered but missing"
+    },
+    {
+      "from": "LOG.01",
+      "to": "LOG.06",
+      "kind": "transition",
+      "label": "damage"
+    },
+    {
+      "from": "LOG.01",
+      "to": "LOG.07",
+      "kind": "transition",
+      "label": "returned to sender"
+    },
+    {
+      "from": "LOG.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.02",
+      "to": "TASK.book_intercept",
+      "kind": "transition",
+      "label": "intercept possible"
+    },
+    {
+      "from": "LOG.02",
+      "to": "DONE.quote_updated_transit_window",
+      "kind": "transition",
+      "label": "active movement"
+    },
+    {
+      "from": "LOG.02",
+      "to": "TASK.open_carrier_trace",
+      "kind": "transition",
+      "label": "stalled beyond SLA"
+    },
+    {
+      "from": "LOG.02",
+      "to": "LOG.03",
+      "kind": "transition",
+      "label": "handed to last mile"
+    },
+    {
+      "from": "LOG.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.03",
+      "to": "DONE.provide_redacted_proxy_receipt",
+      "kind": "transition",
+      "label": "authorized proxy"
+    },
+    {
+      "from": "LOG.03",
+      "to": "LOG.04",
+      "kind": "transition",
+      "label": "unrecognized person"
+    },
+    {
+      "from": "LOG.03",
+      "to": "LOG.08",
+      "kind": "transition",
+      "label": "locker"
+    },
+    {
+      "from": "LOG.03",
+      "to": "TASK.trace_missing_parcel",
+      "kind": "transition",
+      "label": "no delivery evidence"
+    },
+    {
+      "from": "LOG.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.04",
+      "to": "TASK.recover_misdelivered_parcel",
+      "kind": "transition",
+      "label": "misdelivery"
+    },
+    {
+      "from": "LOG.04",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "agreed location"
+    },
+    {
+      "from": "LOG.04",
+      "to": "TASK.request_redacted_carrier_evidence",
+      "kind": "transition",
+      "label": "ambiguous location"
+    },
+    {
+      "from": "LOG.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.05",
+      "to": "TASK.request_scoped_customs_declaration",
+      "kind": "transition",
+      "label": "missing buyer declaration"
+    },
+    {
+      "from": "LOG.05",
+      "to": "REV.02",
+      "kind": "transition",
+      "label": "restricted commodity"
+    },
+    {
+      "from": "LOG.05",
+      "to": "TASK.issue_duty_settlement_options",
+      "kind": "transition",
+      "label": "unpaid approved duties"
+    },
+    {
+      "from": "LOG.05",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "cleared"
+    },
+    {
+      "from": "LOG.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.06",
+      "to": "EL.01",
+      "kind": "transition",
+      "label": "carrier exception scan"
+    },
+    {
+      "from": "LOG.06",
+      "to": "TASK.open_documented_outbound_damage_claim",
+      "kind": "transition",
+      "label": "sealed parcel images"
+    },
+    {
+      "from": "LOG.06",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "hazard present"
+    },
+    {
+      "from": "LOG.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.07",
+      "to": "ORD.04",
+      "kind": "transition",
+      "label": "bad address"
+    },
+    {
+      "from": "LOG.07",
+      "to": "EL.01",
+      "kind": "transition",
+      "label": "refused delivery"
+    },
+    {
+      "from": "LOG.07",
+      "to": "TASK.arrange_merchant_reshipment",
+      "kind": "transition",
+      "label": "carrier routing failure"
+    },
+    {
+      "from": "LOG.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.08",
+      "to": "DONE.provide_scoped_collection_instructions",
+      "kind": "transition",
+      "label": "available"
+    },
+    {
+      "from": "LOG.08",
+      "to": "LOG.07",
+      "kind": "transition",
+      "label": "expired"
+    },
+    {
+      "from": "LOG.08",
+      "to": "LOG.04",
+      "kind": "transition",
+      "label": "opened without recipient"
+    },
+    {
+      "from": "LOG.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.04",
+      "to": "LOG.06",
+      "kind": "transition",
+      "label": "carrier damage"
+    },
+    {
+      "from": "REV.05",
+      "to": "LOG.09",
+      "kind": "call",
+      "label": "scheduled pickup",
+      "resume": "REV.06"
+    },
+    {
+      "from": "REV.06",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "lost in transit"
+    },
+    {
+      "from": "WH.05",
+      "to": "LOG.10",
+      "kind": "call",
+      "label": "documented reverse transit",
+      "resume": "WH.08"
+    },
+    {
+      "from": "LOG.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "commercial dock booking"
+    },
+    {
+      "from": "LOG.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "residential window"
+    },
+    {
+      "from": "LOG.09",
+      "to": "TASK.arrange_authorized_collection_point",
+      "kind": "transition",
+      "label": "restricted site without access"
+    },
+    {
+      "from": "LOG.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.10",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "exception at carrier transfer"
+    },
+    {
+      "from": "LOG.10",
+      "to": "TASK.warehouse_custody_investigation",
+      "kind": "transition",
+      "label": "clean delivery later damage"
+    },
+    {
+      "from": "LOG.10",
+      "to": "TASK.carrier_investigation",
+      "kind": "transition",
+      "label": "loss origin unresolved"
+    },
+    {
+      "from": "LOG.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.09",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "carton already sealed"
+    },
+    {
+      "from": "LOG.11",
+      "to": "TASK.book_verified_pickup_point",
+      "kind": "transition",
+      "label": "recipient pickup-point permission"
+    },
+    {
+      "from": "LOG.11",
+      "to": "TASK.request_merchant_redirect",
+      "kind": "transition",
+      "label": "shipper-only change"
+    },
+    {
+      "from": "LOG.11",
+      "to": "LOG.05",
+      "kind": "transition",
+      "label": "customs label locked"
+    },
+    {
+      "from": "LOG.11",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "LOG.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "LOG.11",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "LOG.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.07",
+      "to": "LOG.11",
+      "kind": "transition",
+      "label": "regional pool"
+    },
+    {
+      "from": "ORD.10",
+      "to": "LOG.01",
+      "kind": "transition",
+      "label": "separate parcel still moving"
+    },
+    {
+      "from": "ORD.10",
+      "to": "LOG.06",
+      "kind": "transition",
+      "label": "carrier seal broken"
+    },
+    {
+      "from": "LOG.09",
+      "to": "REV.06",
+      "kind": "continuation",
+      "label": "Return to REV.06 when called by REV.05",
+      "caller": "REV.05"
+    },
+    {
+      "from": "LOG.10",
+      "to": "WH.08",
+      "kind": "continuation",
+      "label": "Return to WH.08 when called by WH.05",
+      "caller": "WH.05"
+    }
+  ],
+  "policy": {
+    "id": "POL-LOGISTICS",
+    "version": "3.0.0",
+    "owner": "Carrier operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "domestic_scan_gap_hours": 48,
+      "cross_border_scan_gap_hours": 96
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

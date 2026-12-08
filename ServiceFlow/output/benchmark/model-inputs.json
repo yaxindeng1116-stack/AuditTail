@@ -1,0 +1,252 @@
+[
+  {
+    "id": "PAIR-0001A",
+    "query": "I lost the login method attached to my account.",
+    "case_handle": "SERVICE-0001"
+  },
+  {
+    "id": "PAIR-0001B",
+    "query": "I lost the login method attached to my account.",
+    "case_handle": "SERVICE-0001"
+  },
+  {
+    "id": "PAIR-0002A",
+    "query": "Please close my account after accounting for my outstanding commitments.",
+    "case_handle": "SERVICE-0002"
+  },
+  {
+    "id": "PAIR-0002B",
+    "query": "Please close my account after accounting for my outstanding commitments.",
+    "case_handle": "SERVICE-0002"
+  },
+  {
+    "id": "PAIR-0003A",
+    "query": "I want to replace the contact channel on my verified account.",
+    "case_handle": "SERVICE-0003"
+  },
+  {
+    "id": "PAIR-0003B",
+    "query": "I want to replace the contact channel on my verified account.",
+    "case_handle": "SERVICE-0003"
+  },
+  {
+    "id": "PAIR-0004A",
+    "query": "I am handling this order for the purchasing company.",
+    "case_handle": "SERVICE-0004"
+  },
+  {
+    "id": "PAIR-0004B",
+    "query": "I am handling this order for the purchasing company.",
+    "case_handle": "SERVICE-0004"
+  },
+  {
+    "id": "PAIR-0005A",
+    "query": "Will this component work with my current configuration?",
+    "case_handle": "SERVICE-0005"
+  },
+  {
+    "id": "PAIR-0005B",
+    "query": "Will this component work with my current configuration?",
+    "case_handle": "SERVICE-0005"
+  },
+  {
+    "id": "PAIR-0006A",
+    "query": "Can you supply this item to our site?",
+    "case_handle": "SERVICE-0006"
+  },
+  {
+    "id": "PAIR-0006B",
+    "query": "Can you supply this item to our site?",
+    "case_handle": "SERVICE-0006"
+  },
+  {
+    "id": "PAIR-0007A",
+    "query": "When can I count on receiving the preorder?",
+    "case_handle": "SERVICE-0007"
+  },
+  {
+    "id": "PAIR-0007B",
+    "query": "When can I count on receiving the preorder?",
+    "case_handle": "SERVICE-0007"
+  },
+  {
+    "id": "PAIR-0008A",
+    "query": "The same listing is cheaper now. Please review my purchase.",
+    "case_handle": "SERVICE-0008"
+  },
+  {
+    "id": "PAIR-0008B",
+    "query": "The same listing is cheaper now. Please review my purchase.",
+    "case_handle": "SERVICE-0008"
+  },
+  {
+    "id": "PAIR-0009A",
+    "query": "The checkout price differed from the advertised price.",
+    "case_handle": "SERVICE-0009"
+  },
+  {
+    "id": "PAIR-0009B",
+    "query": "The checkout price differed from the advertised price.",
+    "case_handle": "SERVICE-0009"
+  },
+  {
+    "id": "PAIR-0010A",
+    "query": "Please cancel only the selected quantity.",
+    "case_handle": "SERVICE-0010"
+  },
+  {
+    "id": "PAIR-0010B",
+    "query": "Please cancel only the selected quantity.",
+    "case_handle": "SERVICE-0010"
+  },
+  {
+    "id": "PAIR-0011A",
+    "query": "My payment went through but I cannot find the order.",
+    "case_handle": "SERVICE-0011"
+  },
+  {
+    "id": "PAIR-0011B",
+    "query": "My payment went through but I cannot find the order.",
+    "case_handle": "SERVICE-0011"
+  },
+  {
+    "id": "PAIR-0012A",
+    "query": "There are two entries for what I believe is one purchase.",
+    "case_handle": "SERVICE-0012"
+  },
+  {
+    "id": "PAIR-0012B",
+    "query": "There are two entries for what I believe is one purchase.",
+    "case_handle": "SERVICE-0012"
+  },
+  {
+    "id": "PAIR-0013A",
+    "query": "Tracking says delivered. I have not personally received the parcel.",
+    "case_handle": "SERVICE-0013"
+  },
+  {
+    "id": "PAIR-0013B",
+    "query": "Tracking says delivered. I have not personally received the parcel.",
+    "case_handle": "SERVICE-0013"
+  },
+  {
+    "id": "PAIR-0014A",
+    "query": "Can I still return the product?",
+    "case_handle": "SERVICE-0014"
+  },
+  {
+    "id": "PAIR-0014B",
+    "query": "Can I still return the product?",
+    "case_handle": "SERVICE-0014"
+  },
+  {
+    "id": "PAIR-0015A",
+    "query": "The unit failed and I cannot safely recreate the fault for a video.",
+    "case_handle": "SERVICE-0015"
+  },
+  {
+    "id": "PAIR-0015B",
+    "query": "The unit failed and I cannot safely recreate the fault for a video.",
+    "case_handle": "SERVICE-0015"
+  },
+  {
+    "id": "PAIR-0016A",
+    "query": "I have reviewed the current remedy proposal.",
+    "case_handle": "SERVICE-0016"
+  },
+  {
+    "id": "PAIR-0016B",
+    "query": "I have reviewed the current remedy proposal.",
+    "case_handle": "SERVICE-0016"
+  },
+  {
+    "id": "PAIR-0017A",
+    "query": "Please identify the border procedure for my authorized shipment.",
+    "case_handle": "SERVICE-0017"
+  },
+  {
+    "id": "PAIR-0017B",
+    "query": "Please identify the border procedure for my authorized shipment.",
+    "case_handle": "SERVICE-0017"
+  },
+  {
+    "id": "PAIR-0018A",
+    "query": "Which units on my return have been credited to the receipt?",
+    "case_handle": "SERVICE-0018"
+  },
+  {
+    "id": "PAIR-0018B",
+    "query": "Which units on my return have been credited to the receipt?",
+    "case_handle": "SERVICE-0018"
+  },
+  {
+    "id": "PAIR-0019A",
+    "query": "What happens next with the repair estimate?",
+    "case_handle": "SERVICE-0019"
+  },
+  {
+    "id": "PAIR-0019B",
+    "query": "What happens next with the repair estimate?",
+    "case_handle": "SERVICE-0019"
+  },
+  {
+    "id": "PAIR-0020A",
+    "query": "My original payment instrument has closed. Where will the refund go?",
+    "case_handle": "SERVICE-0020"
+  },
+  {
+    "id": "PAIR-0020B",
+    "query": "My original payment instrument has closed. Where will the refund go?",
+    "case_handle": "SERVICE-0020"
+  },
+  {
+    "id": "PAIR-0021A",
+    "query": "Please trace the outstanding refund.",
+    "case_handle": "SERVICE-0021"
+  },
+  {
+    "id": "PAIR-0021B",
+    "query": "Please trace the outstanding refund.",
+    "case_handle": "SERVICE-0021"
+  },
+  {
+    "id": "PAIR-0022A",
+    "query": "Please process the approved adjustment against the original sources.",
+    "case_handle": "SERVICE-0022"
+  },
+  {
+    "id": "PAIR-0022B",
+    "query": "Please process the approved adjustment against the original sources.",
+    "case_handle": "SERVICE-0022"
+  },
+  {
+    "id": "PAIR-0023A",
+    "query": "My message includes more than one service issue.",
+    "case_handle": "SERVICE-0023"
+  },
+  {
+    "id": "PAIR-0023B",
+    "query": "My message includes more than one service issue.",
+    "case_handle": "SERVICE-0023"
+  },
+  {
+    "id": "PAIR-0024A",
+    "query": "Which records can be removed when I close the account?",
+    "case_handle": "SERVICE-0024"
+  },
+  {
+    "id": "PAIR-0024B",
+    "query": "Which records can be removed when I close the account?",
+    "case_handle": "SERVICE-0024"
+  },
+  {
+    "id": "PAIR-0025A",
+    "query": "Please confirm whether my whole case can be closed.",
+    "case_handle": "SERVICE-0025"
+  },
+  {
+    "id": "PAIR-0025B",
+    "query": "Please confirm whether my whole case can be closed.",
+    "case_handle": "SERVICE-0025"
+  }
+]

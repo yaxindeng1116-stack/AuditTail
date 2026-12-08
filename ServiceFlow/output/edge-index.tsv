@@ -1,0 +1,1408 @@
+from	to	kind	label	resume
+IN.01	CAT.01	transition	catalog consultation	
+IN.01	ACC.01	transition	account operation	
+IN.01	MKT.01	transition	price or benefit	
+IN.01	ORD.01	transition	order amendment	
+IN.01	PAY.01	transition	payment incident	
+IN.01	LOG.01	transition	parcel investigation	
+IN.01	IN.02	transition	return or repair	
+IN.01	REV.01	transition	existing return shipment	
+IN.01	WH.01	transition	warehouse discrepancy	
+IN.01	FIN.11	transition	refund trace	
+IN.01	BIZ.04	transition	enterprise billing	
+IN.01	SAFE.01	transition	complaint or privacy	
+IN.01	OPS.01	transition	overdue case	
+IN.01	IN.05	transition	multiple commitments	
+IN.01	TASK.service_design_triage	transition	unclassified	
+IN.01	WAIT.evidence	exception	on_unknown	
+IN.01	WAIT.review	exception	on_conflict	
+IN.01	WAIT.reconcile	exception	on_tool_error	
+IN.01	WAIT.review	exception	on_not_applicable	
+IN.02	IN.04	transition	buyer	
+IN.02	IN.03	transition	gift recipient	
+IN.02	BIZ.01	call	enterprise delegate	IN.04
+IN.02	TASK.verify_account_possession	transition	unverified claimant	
+IN.02	IN.03	transition	delegated consumer	
+IN.02	WAIT.evidence	exception	on_unknown	
+IN.02	WAIT.review	exception	on_conflict	
+IN.02	WAIT.reconcile	exception	on_tool_error	
+IN.02	WAIT.review	exception	on_not_applicable	
+IN.03	DONE.disclose_scoped_status	transition	read only	
+IN.03	IN.06	call	return within quantity	IN.04
+IN.03	TASK.obtain_payer_mandate	transition	money to another recipient	
+IN.03	TASK.renew_scoped_mandate	transition	expired	
+IN.03	WAIT.evidence	exception	on_unknown	
+IN.03	WAIT.review	exception	on_conflict	
+IN.03	WAIT.reconcile	exception	on_tool_error	
+IN.03	WAIT.review	exception	on_not_applicable	
+IN.04	EL.01	transition	new claim	
+IN.04	FIN.01	call	closed price concession	EL.01
+IN.04	OPS.02	transition	existing active return	
+IN.04	PAY.05	call	overlapping dispute	EL.01
+IN.04	SAFE.03	transition	settled full remedy	
+IN.04	WAIT.evidence	exception	on_unknown	
+IN.04	WAIT.review	exception	on_conflict	
+IN.04	WAIT.reconcile	exception	on_tool_error	
+IN.04	WAIT.review	exception	on_not_applicable	
+IN.05	IN.04	transition	same entitlement	
+IN.05	TASK.open_separately_owned_child_cases	transition	independent obligations	
+IN.05	SAFE.02	transition	credible safety incident	
+IN.05	SAFE.03	transition	disputed prior decision	
+IN.05	WAIT.evidence	exception	on_unknown	
+IN.05	WAIT.review	exception	on_conflict	
+IN.05	WAIT.reconcile	exception	on_tool_error	
+IN.05	WAIT.review	exception	on_not_applicable	
+CAT.01	CAT.02	transition	technical fit	
+CAT.01	CAT.03	transition	stock	
+CAT.01	CAT.04	transition	destination	
+CAT.01	CAT.05	transition	preorder	
+CAT.01	CAT.06	transition	custom specification	
+CAT.01	CAT.07	transition	digital territory	
+CAT.01	MKT.06	transition	renewal price	
+CAT.01	WAIT.evidence	exception	on_unknown	
+CAT.01	WAIT.review	exception	on_conflict	
+CAT.01	WAIT.reconcile	exception	on_tool_error	
+CAT.01	WAIT.review	exception	on_not_applicable	
+CAT.02	DONE.confirm_documented_configuration	transition	exact match	
+CAT.02	CAT.08	transition	adapter required	
+CAT.02	DONE.present_supported_variants	transition	unsupported	
+CAT.02	TASK.merchant_engineering_review	transition	inconclusive	
+CAT.02	WAIT.evidence	exception	on_unknown	
+CAT.02	WAIT.review	exception	on_conflict	
+CAT.02	WAIT.reconcile	exception	on_tool_error	
+CAT.02	WAIT.review	exception	on_not_applicable	
+CAT.03	CAT.04	transition	available	
+CAT.03	TASK.quote_stock_transfer	transition	transferable	
+CAT.03	CAT.05	transition	reserved	
+CAT.03	DONE.offer_remaining_alternatives	transition	discontinued	
+CAT.03	WAIT.evidence	exception	on_unknown	
+CAT.03	WAIT.review	exception	on_conflict	
+CAT.03	WAIT.reconcile	exception	on_tool_error	
+CAT.03	WAIT.review	exception	on_not_applicable	
+CAT.04	DONE.quote_standard_window	transition	standard	
+CAT.04	CAT.06	transition	scheduled installation	
+CAT.04	LOG.05	transition	restricted lane	
+CAT.04	DONE.provide_eligible_pickup_sites	transition	outside network	
+CAT.04	WAIT.evidence	exception	on_unknown	
+CAT.04	WAIT.review	exception	on_conflict	
+CAT.04	WAIT.reconcile	exception	on_tool_error	
+CAT.04	WAIT.review	exception	on_not_applicable	
+CAT.05	DONE.quote_reserved_release_date	transition	firm allocation	
+CAT.05	DONE.quote_estimated_window	transition	estimated batch	
+CAT.05	TASK.register_availability_alert	transition	waitlist	
+CAT.05	WAIT.evidence	exception	on_unknown	
+CAT.05	WAIT.review	exception	on_conflict	
+CAT.05	WAIT.reconcile	exception	on_tool_error	
+CAT.05	WAIT.review	exception	on_not_applicable	
+CAT.06	DONE.quote_revision_and_lead_time	transition	approved option	
+CAT.06	TASK.obtain_merchant_specification	transition	bespoke fabrication	
+CAT.06	CAT.09	transition	installation service	
+CAT.06	WAIT.evidence	exception	on_unknown	
+CAT.06	WAIT.review	exception	on_conflict	
+CAT.06	WAIT.reconcile	exception	on_tool_error	
+CAT.06	WAIT.review	exception	on_not_applicable	
+CAT.07	DONE.quote_perpetual_terms	transition	permanent	
+CAT.07	MKT.06	transition	subscription	
+CAT.07	DONE.offer_region_eligible_license	transition	territory restricted	
+CAT.07	WAIT.evidence	exception	on_unknown	
+CAT.07	WAIT.review	exception	on_conflict	
+CAT.07	WAIT.reconcile	exception	on_tool_error	
+CAT.07	WAIT.review	exception	on_not_applicable	
+ACC.01	ACC.02	transition	sign in	
+ACC.01	ACC.03	transition	recover lost factor	
+ACC.01	ACC.04	transition	change binding	
+ACC.01	ACC.05	transition	close account	
+ACC.01	ACC.07	transition	transfer entitlement	
+ACC.01	SAFE.04	transition	suspected takeover	
+ACC.01	SAFE.05	transition	correct identity data	
+ACC.01	ACC.08	transition	new registration	
+ACC.01	WAIT.evidence	exception	on_unknown	
+ACC.01	WAIT.review	exception	on_conflict	
+ACC.01	WAIT.reconcile	exception	on_tool_error	
+ACC.01	WAIT.review	exception	on_not_applicable	
+ACC.02	TASK.refer_verified_organization_administrator	transition	enterprise federation	
+ACC.02	ACC.03	transition	local credential	
+ACC.02	ACC.08	transition	unregistered	
+ACC.02	SAFE.04	transition	disabled for risk	
+ACC.02	WAIT.evidence	exception	on_unknown	
+ACC.02	WAIT.review	exception	on_conflict	
+ACC.02	WAIT.reconcile	exception	on_tool_error	
+ACC.02	WAIT.review	exception	on_not_applicable	
+ACC.03	DONE.issue_scoped_reset_challenge	transition	enrolled factor	
+ACC.03	ACC.04	transition	trusted active session	
+ACC.03	OPS.02	transition	ongoing recovery	
+ACC.03	TASK.specialist_ownership_recovery	transition	lost channels	
+ACC.03	WAIT.evidence	exception	on_unknown	
+ACC.03	WAIT.review	exception	on_conflict	
+ACC.03	WAIT.reconcile	exception	on_tool_error	
+ACC.03	WAIT.review	exception	on_not_applicable	
+ACC.04	ACC.10	transition	verified step-up	
+ACC.04	TASK.defer_binding_until_hold_expires	transition	recent recovery hold	
+ACC.04	SAFE.04	transition	compromise signal	
+ACC.04	WAIT.evidence	exception	on_unknown	
+ACC.04	WAIT.review	exception	on_conflict	
+ACC.04	WAIT.reconcile	exception	on_tool_error	
+ACC.04	WAIT.review	exception	on_not_applicable	
+ACC.05	ORD.08	transition	open order	
+ACC.05	PAY.06	transition	outstanding funds	
+ACC.05	ACC.06	transition	sole enterprise owner	
+ACC.05	ACC.07	transition	active subscription	
+ACC.05	ACC.11	transition	clear	
+ACC.05	WAIT.evidence	exception	on_unknown	
+ACC.05	WAIT.review	exception	on_conflict	
+ACC.05	WAIT.reconcile	exception	on_tool_error	
+ACC.05	WAIT.review	exception	on_not_applicable	
+ACC.06	BIZ.01	call	verified successor	ACC.09
+ACC.06	TASK.request_organization_nomination	transition	no eligible successor	
+ACC.06	WAIT.evidence	exception	on_unknown	
+ACC.06	WAIT.review	exception	on_conflict	
+ACC.06	WAIT.reconcile	exception	on_tool_error	
+ACC.06	WAIT.review	exception	on_not_applicable	
+ACC.07	DONE.migrate_verified_entitlement	transition	transfer permitted	
+ACC.07	MKT.06	transition	cancel at renewal	
+ACC.07	DONE.retain_original_ownership	transition	nontransferable	
+ACC.07	WAIT.evidence	exception	on_unknown	
+ACC.07	WAIT.review	exception	on_conflict	
+ACC.07	WAIT.reconcile	exception	on_tool_error	
+ACC.07	WAIT.review	exception	on_not_applicable	
+ACC.08	DONE.create_verified_identity	transition	free	
+ACC.08	ACC.02	transition	already bound	
+ACC.08	TASK.request_enterprise_invitation	transition	reserved organization domain	
+ACC.08	WAIT.evidence	exception	on_unknown	
+ACC.08	WAIT.review	exception	on_conflict	
+ACC.08	WAIT.reconcile	exception	on_tool_error	
+ACC.08	WAIT.review	exception	on_not_applicable	
+ACC.09	ACC.05	transition	confirmed	
+ACC.09	OPS.03	transition	version conflict	
+ACC.09	TASK.await_successor_acceptance	transition	pending acceptance	
+ACC.09	WAIT.evidence	exception	on_unknown	
+ACC.09	WAIT.review	exception	on_conflict	
+ACC.09	WAIT.reconcile	exception	on_tool_error	
+ACC.09	WAIT.review	exception	on_not_applicable	
+MKT.01	MKT.02	transition	coupon	
+MKT.01	MKT.03	transition	offer combination	
+MKT.01	MKT.04	transition	points	
+MKT.01	MKT.05	transition	price protection	
+MKT.01	MKT.06	transition	renewal benefit	
+MKT.01	MKT.07	transition	gift	
+MKT.01	MKT.08	transition	advertised price	
+MKT.01	WAIT.evidence	exception	on_unknown	
+MKT.01	WAIT.review	exception	on_conflict	
+MKT.01	WAIT.reconcile	exception	on_tool_error	
+MKT.01	WAIT.review	exception	on_not_applicable	
+MKT.02	MKT.03	transition	eligible	
+MKT.02	DONE.explain_qualifying_spend	transition	threshold missed	
+MKT.02	DONE.explain_merchant_scope	transition	merchant excluded	
+MKT.02	OPS.02	transition	consumed elsewhere	
+MKT.02	WAIT.evidence	exception	on_unknown	
+MKT.02	WAIT.review	exception	on_conflict	
+MKT.02	WAIT.reconcile	exception	on_tool_error	
+MKT.02	WAIT.review	exception	on_not_applicable	
+MKT.03	DONE.quote_combined_discounts	transition	stackable	
+MKT.03	MKT.09	transition	exclusive	
+MKT.03	MKT.07	transition	bundle only	
+MKT.03	WAIT.evidence	exception	on_unknown	
+MKT.03	WAIT.review	exception	on_conflict	
+MKT.03	WAIT.reconcile	exception	on_tool_error	
+MKT.03	WAIT.review	exception	on_not_applicable	
+MKT.04	DONE.explain_dated_expiry	transition	expired	
+MKT.04	TASK.await_vesting	transition	unvested	
+MKT.04	TASK.reconcile_rewards_journal	transition	missing accrual	
+MKT.04	FIN.05	transition	refund reversal	
+MKT.04	WAIT.evidence	exception	on_unknown	
+MKT.04	WAIT.review	exception	on_conflict	
+MKT.04	WAIT.reconcile	exception	on_tool_error	
+MKT.04	WAIT.review	exception	on_not_applicable	
+MKT.05	TASK.authorize_price_protection_credit	transition	same SKU within window	
+MKT.05	DONE.explain_dated_protection_limit	transition	outside window	
+MKT.05	CAT.02	transition	different configuration	
+MKT.05	MKT.08	transition	archived quote disputed	
+MKT.05	WAIT.evidence	exception	on_unknown	
+MKT.05	WAIT.review	exception	on_conflict	
+MKT.05	WAIT.reconcile	exception	on_tool_error	
+MKT.05	WAIT.review	exception	on_not_applicable	
+MKT.06	DONE.disclose_renewal_price	transition	introductory rate expires	
+MKT.06	DONE.confirm_fixed_renewal_terms	transition	active fixed term	
+MKT.06	DONE.stop_future_renewal	transition	cancel at term	
+MKT.06	MKT.10	transition	already captured	
+MKT.06	WAIT.evidence	exception	on_unknown	
+MKT.06	WAIT.review	exception	on_conflict	
+MKT.06	WAIT.reconcile	exception	on_tool_error	
+MKT.06	WAIT.review	exception	on_not_applicable	
+MKT.07	DONE.retain_gift	transition	threshold retained	
+MKT.07	REV.01	transition	gift due back	
+MKT.07	FIN.02	transition	agreed value adjustment	
+MKT.07	WAIT.evidence	exception	on_unknown	
+MKT.07	WAIT.review	exception	on_conflict	
+MKT.07	WAIT.reconcile	exception	on_tool_error	
+MKT.07	WAIT.review	exception	on_not_applicable	
+MKT.08	TASK.correct_order_price	transition	price commitment verified	
+MKT.08	DONE.explain_effective_period	transition	different period	
+MKT.08	OPS.04	transition	conflicting archives	
+MKT.08	WAIT.evidence	exception	on_unknown	
+MKT.08	WAIT.review	exception	on_conflict	
+MKT.08	WAIT.reconcile	exception	on_tool_error	
+MKT.08	WAIT.review	exception	on_not_applicable	
+ORD.01	ORD.02	transition	failed placement	
+ORD.01	ORD.03	transition	partial cancellation	
+ORD.01	ORD.04	transition	change destination	
+ORD.01	ORD.05	transition	variant amendment	
+ORD.01	ORD.06	transition	presale balance	
+ORD.01	ORD.07	transition	short stock	
+ORD.01	ORD.08	transition	closure dependency	
+ORD.01	WAIT.evidence	exception	on_unknown	
+ORD.01	WAIT.review	exception	on_conflict	
+ORD.01	WAIT.reconcile	exception	on_tool_error	
+ORD.01	WAIT.review	exception	on_not_applicable	
+ORD.02	PAY.03	transition	capture without order	
+ORD.02	CAT.03	transition	reservation only	
+ORD.02	DONE.provide_verified_order_status	transition	order exists	
+ORD.02	DONE.offer_new_checkout	transition	no side effects	
+ORD.02	WAIT.evidence	exception	on_unknown	
+ORD.02	WAIT.review	exception	on_conflict	
+ORD.02	WAIT.reconcile	exception	on_tool_error	
+ORD.02	WAIT.review	exception	on_not_applicable	
+ORD.03	DONE.cancel_authorized_quantity	transition	unreleased	
+ORD.03	ORD.09	transition	split allocation	
+ORD.03	LOG.02	transition	already tendered	
+ORD.03	EL.05	transition	digital activation	
+ORD.03	WAIT.evidence	exception	on_unknown	
+ORD.03	WAIT.review	exception	on_conflict	
+ORD.03	WAIT.reconcile	exception	on_tool_error	
+ORD.03	WAIT.review	exception	on_not_applicable	
+ORD.04	DONE.update_verified_address	transition	before label lock	
+ORD.04	LOG.11	transition	carrier reroute	
+ORD.04	LOG.05	transition	cross-border change	
+ORD.04	LOG.04	transition	already delivered	
+ORD.04	WAIT.evidence	exception	on_unknown	
+ORD.04	WAIT.review	exception	on_conflict	
+ORD.04	WAIT.reconcile	exception	on_tool_error	
+ORD.04	WAIT.review	exception	on_not_applicable	
+ORD.05	DONE.swap_reserved_variant	transition	same price and stock	
+ORD.05	MKT.01	transition	different price	
+ORD.05	ORD.07	transition	unavailable	
+ORD.05	WAIT.evidence	exception	on_unknown	
+ORD.05	WAIT.review	exception	on_conflict	
+ORD.05	WAIT.reconcile	exception	on_tool_error	
+ORD.05	WAIT.review	exception	on_not_applicable	
+ORD.06	DONE.open_balance_checkout	transition	payable now	
+ORD.06	PAY.02	transition	already captured	
+ORD.06	CAT.05	transition	reservation expired	
+ORD.06	WAIT.evidence	exception	on_unknown	
+ORD.06	WAIT.review	exception	on_conflict	
+ORD.06	WAIT.reconcile	exception	on_tool_error	
+ORD.06	WAIT.review	exception	on_not_applicable	
+ORD.07	DONE.retain_dated_backorder	transition	revised date	
+ORD.07	ORD.05	transition	substitute	
+ORD.07	ORD.03	transition	cancel	
+ORD.07	TASK.await_buyer_selection	transition	undecided	
+ORD.07	WAIT.evidence	exception	on_unknown	
+ORD.07	WAIT.review	exception	on_conflict	
+ORD.07	WAIT.reconcile	exception	on_tool_error	
+ORD.07	WAIT.review	exception	on_not_applicable	
+ORD.08	ORD.03	transition	separate unshipped line	
+ORD.08	EL.04	transition	shared kit commitment	
+ORD.08	LOG.01	transition	open shipment	
+ORD.08	DONE.confirm_order_obligation_discharged	transition	settled order	
+ORD.08	WAIT.evidence	exception	on_unknown	
+ORD.08	WAIT.review	exception	on_conflict	
+ORD.08	WAIT.reconcile	exception	on_tool_error	
+ORD.08	WAIT.review	exception	on_not_applicable	
+PAY.01	PAY.02	transition	authorization open	
+PAY.01	DONE.release_expired_hold	transition	authorization expired	
+PAY.01	PAY.03	transition	capture posted	
+PAY.01	DONE.reconcile_reversal	transition	capture reversed	
+PAY.01	PAY.04	transition	duplicate captures	
+PAY.01	PAY.03	transition	orphan capture	
+PAY.01	PAY.05	transition	charge disputed	
+PAY.01	FIN.11	transition	refund pending	
+PAY.01	FIN.10	transition	refund rejected	
+PAY.01	PAY.07	transition	installment adjustment	
+PAY.01	PAY.06	transition	credit balance frozen	
+PAY.01	OPS.03	transition	processor timeout	
+PAY.01	SAFE.04	transition	unrecognized charge	
+PAY.01	FIN.12	transition	partial settlement	
+PAY.01	WAIT.evidence	exception	on_unknown	
+PAY.01	WAIT.review	exception	on_conflict	
+PAY.01	WAIT.reconcile	exception	on_tool_error	
+PAY.01	WAIT.review	exception	on_not_applicable	
+PAY.02	DONE.void_eligible_authorization	transition	uncaptured	
+PAY.02	PAY.03	transition	partial capture	
+PAY.02	PAY.04	transition	fully captured	
+PAY.02	WAIT.evidence	exception	on_unknown	
+PAY.02	WAIT.review	exception	on_conflict	
+PAY.02	WAIT.reconcile	exception	on_tool_error	
+PAY.02	WAIT.review	exception	on_not_applicable	
+PAY.03	DONE.reconcile_linked_payment	transition	matched open order	
+PAY.03	TASK.restore_order_link	transition	recoverable orphan	
+PAY.03	TASK.reverse_orphan_capture	transition	orphan without fulfillment	
+PAY.03	OPS.04	transition	conflicting references	
+PAY.03	WAIT.evidence	exception	on_unknown	
+PAY.03	WAIT.review	exception	on_conflict	
+PAY.03	WAIT.reconcile	exception	on_tool_error	
+PAY.03	WAIT.review	exception	on_not_applicable	
+PAY.04	TASK.recover_duplicate_principal	transition	two captures one obligation	
+PAY.04	DONE.explain_hold_release	transition	hold plus capture	
+PAY.04	DONE.show_redacted_allocations	transition	separate line obligations	
+PAY.04	WAIT.evidence	exception	on_unknown	
+PAY.04	WAIT.review	exception	on_conflict	
+PAY.04	WAIT.reconcile	exception	on_tool_error	
+PAY.04	WAIT.review	exception	on_not_applicable	
+PAY.05	RETURN	return	no active reserve	
+PAY.05	RETURN	return	partial unrelated reserve	
+PAY.05	TASK.coordinate_with_dispute_owner	transition	same principal reserved	
+PAY.05	OPS.04	transition	processor conflict	
+PAY.05	WAIT.evidence	exception	on_unknown	
+PAY.05	WAIT.review	exception	on_conflict	
+PAY.05	WAIT.reconcile	exception	on_tool_error	
+PAY.05	WAIT.review	exception	on_not_applicable	
+PAY.06	DONE.confirm_credit_availability	transition	active wallet	
+PAY.06	TASK.verify_successor_wallet	transition	closed wallet	
+PAY.06	TASK.refer_credit_instrument_owner	transition	restricted balance	
+PAY.06	WAIT.evidence	exception	on_unknown	
+PAY.06	WAIT.review	exception	on_conflict	
+PAY.06	WAIT.reconcile	exception	on_tool_error	
+PAY.06	WAIT.review	exception	on_not_applicable	
+PAY.07	RETURN	return	open installments	
+PAY.07	RETURN	return	plan paid off	
+PAY.07	TASK.obtain_installment_adjustment	transition	collector reconciliation	
+PAY.07	WAIT.evidence	exception	on_unknown	
+PAY.07	WAIT.review	exception	on_conflict	
+PAY.07	WAIT.reconcile	exception	on_tool_error	
+PAY.07	WAIT.review	exception	on_not_applicable	
+LOG.01	ORD.08	transition	not collected	
+LOG.01	LOG.02	transition	in transit stall	
+LOG.01	LOG.05	transition	customs hold	
+LOG.01	LOG.03	transition	delivered but missing	
+LOG.01	LOG.06	transition	damage	
+LOG.01	LOG.07	transition	returned to sender	
+LOG.01	WAIT.evidence	exception	on_unknown	
+LOG.01	WAIT.review	exception	on_conflict	
+LOG.01	WAIT.reconcile	exception	on_tool_error	
+LOG.01	WAIT.review	exception	on_not_applicable	
+LOG.02	TASK.book_intercept	transition	intercept possible	
+LOG.02	DONE.quote_updated_transit_window	transition	active movement	
+LOG.02	TASK.open_carrier_trace	transition	stalled beyond SLA	
+LOG.02	LOG.03	transition	handed to last mile	
+LOG.02	WAIT.evidence	exception	on_unknown	
+LOG.02	WAIT.review	exception	on_conflict	
+LOG.02	WAIT.reconcile	exception	on_tool_error	
+LOG.02	WAIT.review	exception	on_not_applicable	
+LOG.03	DONE.provide_redacted_proxy_receipt	transition	authorized proxy	
+LOG.03	LOG.04	transition	unrecognized person	
+LOG.03	LOG.08	transition	locker	
+LOG.03	TASK.trace_missing_parcel	transition	no delivery evidence	
+LOG.03	WAIT.evidence	exception	on_unknown	
+LOG.03	WAIT.review	exception	on_conflict	
+LOG.03	WAIT.reconcile	exception	on_tool_error	
+LOG.03	WAIT.review	exception	on_not_applicable	
+LOG.04	TASK.recover_misdelivered_parcel	transition	misdelivery	
+LOG.04	SAFE.03	transition	agreed location	
+LOG.04	TASK.request_redacted_carrier_evidence	transition	ambiguous location	
+LOG.04	WAIT.evidence	exception	on_unknown	
+LOG.04	WAIT.review	exception	on_conflict	
+LOG.04	WAIT.reconcile	exception	on_tool_error	
+LOG.04	WAIT.review	exception	on_not_applicable	
+LOG.05	TASK.request_scoped_customs_declaration	transition	missing buyer declaration	
+LOG.05	REV.02	transition	restricted commodity	
+LOG.05	TASK.issue_duty_settlement_options	transition	unpaid approved duties	
+LOG.05	LOG.02	transition	cleared	
+LOG.05	WAIT.evidence	exception	on_unknown	
+LOG.05	WAIT.review	exception	on_conflict	
+LOG.05	WAIT.reconcile	exception	on_tool_error	
+LOG.05	WAIT.review	exception	on_not_applicable	
+LOG.06	EL.01	transition	carrier exception scan	
+LOG.06	TASK.open_documented_outbound_damage_claim	transition	sealed parcel images	
+LOG.06	SAFE.02	transition	hazard present	
+LOG.06	WAIT.evidence	exception	on_unknown	
+LOG.06	WAIT.review	exception	on_conflict	
+LOG.06	WAIT.reconcile	exception	on_tool_error	
+LOG.06	WAIT.review	exception	on_not_applicable	
+LOG.07	ORD.04	transition	bad address	
+LOG.07	EL.01	transition	refused delivery	
+LOG.07	TASK.arrange_merchant_reshipment	transition	carrier routing failure	
+LOG.07	WAIT.evidence	exception	on_unknown	
+LOG.07	WAIT.review	exception	on_conflict	
+LOG.07	WAIT.reconcile	exception	on_tool_error	
+LOG.07	WAIT.review	exception	on_not_applicable	
+LOG.08	DONE.provide_scoped_collection_instructions	transition	available	
+LOG.08	LOG.07	transition	expired	
+LOG.08	LOG.04	transition	opened without recipient	
+LOG.08	WAIT.evidence	exception	on_unknown	
+LOG.08	WAIT.review	exception	on_conflict	
+LOG.08	WAIT.reconcile	exception	on_tool_error	
+LOG.08	WAIT.review	exception	on_not_applicable	
+EL.01	EL.02	transition	quality claim	
+EL.01	EV.01	transition	wrong item	
+EL.01	ORD.10	transition	missing quantity	
+EL.01	EL.03	transition	discretionary return	
+EL.01	EL.05	transition	digital access	
+EL.01	SAFE.02	transition	safety recall	
+EL.01	BIZ.02	call	service contract	EL.02
+EL.01	WAIT.evidence	exception	on_unknown	
+EL.01	WAIT.review	exception	on_conflict	
+EL.01	WAIT.reconcile	exception	on_tool_error	
+EL.01	WAIT.review	exception	on_not_applicable	
+EL.02	EL.04	transition	merchant quality period	
+EL.02	BIZ.02	call	extended enterprise warranty	EL.06
+EL.02	TASK.arrange_warranty_referral	transition	manufacturer only	
+EL.02	EL.07	transition	exception required	
+EL.02	WAIT.evidence	exception	on_unknown	
+EL.02	WAIT.review	exception	on_conflict	
+EL.02	WAIT.reconcile	exception	on_tool_error	
+EL.02	WAIT.review	exception	on_not_applicable	
+EL.03	EL.04	transition	inside window	
+EL.03	EL.02	transition	late with defect	
+EL.03	EL.07	transition	customized or sealed exception	
+EL.03	SAFE.03	transition	late without alternate grounds	
+EL.03	WAIT.evidence	exception	on_unknown	
+EL.03	WAIT.review	exception	on_conflict	
+EL.03	WAIT.reconcile	exception	on_tool_error	
+EL.03	WAIT.review	exception	on_not_applicable	
+EL.04	EV.01	transition	independently priced line	
+EL.04	EL.09	call	allocated component	EL.08
+EL.04	EV.05	transition	inseparable kit	
+EL.04	MKT.07	transition	promotional gift	
+EL.04	WAIT.evidence	exception	on_unknown	
+EL.04	WAIT.review	exception	on_conflict	
+EL.04	WAIT.reconcile	exception	on_tool_error	
+EL.04	WAIT.review	exception	on_not_applicable	
+EL.05	EV.05	transition	unused license	
+EL.05	EL.10	transition	partial service delivered	
+EL.05	TASK.restore_access_or_offer_remedy	transition	activation failed	
+EL.05	SAFE.03	transition	consumed and disputed	
+EL.05	WAIT.evidence	exception	on_unknown	
+EL.05	WAIT.review	exception	on_conflict	
+EL.05	WAIT.reconcile	exception	on_tool_error	
+EL.05	WAIT.review	exception	on_not_applicable	
+EL.06	EL.04	transition	merchant administered	
+EL.06	TASK.obtain_warranty_authorization	transition	third party warranty	
+EL.06	EV.04	transition	split liability	
+EL.06	WAIT.evidence	exception	on_unknown	
+EL.06	WAIT.review	exception	on_conflict	
+EL.06	WAIT.reconcile	exception	on_tool_error	
+EL.06	WAIT.review	exception	on_not_applicable	
+EL.07	EV.01	transition	verified fault	
+EL.07	BIZ.02	call	documented seller promise	EV.05
+EL.07	TASK.obtain_exception_owner_decision	transition	discretionary approval	
+EL.07	SAFE.03	transition	none	
+EL.07	WAIT.evidence	exception	on_unknown	
+EL.07	WAIT.review	exception	on_conflict	
+EL.07	WAIT.reconcile	exception	on_tool_error	
+EL.07	WAIT.review	exception	on_not_applicable	
+EL.08	EV.01	transition	independent residual warranty	
+EL.08	EV.05	transition	whole-kit warranty only	
+EL.08	EV.08	transition	linked accessory required	
+EL.08	WAIT.evidence	exception	on_unknown	
+EL.08	WAIT.review	exception	on_conflict	
+EL.08	WAIT.reconcile	exception	on_tool_error	
+EL.08	WAIT.review	exception	on_not_applicable	
+EV.01	EV.03	transition	sufficient verified record	
+EV.01	EV.02	transition	alternative diagnostics	
+EV.01	EV.05	transition	physical inspection needed	
+EV.01	SAFE.02	transition	unsafe to reproduce	
+EV.01	WAIT.evidence	exception	on_unknown	
+EV.01	WAIT.review	exception	on_conflict	
+EV.01	WAIT.reconcile	exception	on_tool_error	
+EV.01	WAIT.review	exception	on_not_applicable	
+EV.02	REP.06	call	serialized repair history	EV.03
+EV.02	TASK.request_serial_or_safe_inspection	transition	lot-level match only	
+EV.02	TASK.obtain_alternative_evidence	transition	unrelated model	
+EV.02	WAIT.evidence	exception	on_unknown	
+EV.02	WAIT.review	exception	on_conflict	
+EV.02	WAIT.reconcile	exception	on_tool_error	
+EV.02	WAIT.review	exception	on_not_applicable	
+EV.03	EV.04	transition	consistent	
+EV.03	TASK.independent_evidence_review	transition	material conflict	
+EV.03	EV.05	transition	limited observation	
+EV.03	WAIT.evidence	exception	on_unknown	
+EV.03	WAIT.review	exception	on_conflict	
+EV.03	WAIT.reconcile	exception	on_tool_error	
+EV.03	WAIT.review	exception	on_not_applicable	
+EV.04	EL.11	call	seller quality defect	REP.01
+EV.04	LOG.06	transition	carrier damage	
+EV.04	REP.03	transition	buyer-caused damage	
+EV.04	EV.05	transition	liability unresolved	
+EV.04	WAIT.evidence	exception	on_unknown	
+EV.04	WAIT.review	exception	on_conflict	
+EV.04	WAIT.reconcile	exception	on_tool_error	
+EV.04	WAIT.review	exception	on_not_applicable	
+EV.05	REV.01	transition	return for refund	
+EV.05	EV.07	call	exchange	REP.02
+EV.05	REP.03	transition	paid repair	
+EV.05	FIN.02	transition	partial allowance	
+EV.05	TASK.retain_unresolved_offer	transition	declined	
+EV.05	EV.06	transition	proposed change	
+EV.05	WAIT.evidence	exception	on_unknown	
+EV.05	WAIT.review	exception	on_conflict	
+EV.05	WAIT.reconcile	exception	on_tool_error	
+EV.05	WAIT.review	exception	on_not_applicable	
+EV.06	TASK.request_explicit_revised_consent	transition	price change	
+EV.06	ORD.07	transition	delivery date only	
+EV.06	REV.01	transition	same accepted terms	
+EV.06	WAIT.evidence	exception	on_unknown	
+EV.06	WAIT.review	exception	on_conflict	
+EV.06	WAIT.reconcile	exception	on_tool_error	
+EV.06	WAIT.review	exception	on_not_applicable	
+REV.01	REV.03	transition	domestic prepaid	
+REV.01	REV.10	call	cross-border merchant lane	REV.02
+REV.01	SAFE.02	transition	special handling	
+REV.01	WH.07	transition	local disposal only	
+REV.01	REV.07	transition	self-ship exception	
+REV.01	WAIT.evidence	exception	on_unknown	
+REV.01	WAIT.review	exception	on_conflict	
+REV.01	WAIT.reconcile	exception	on_tool_error	
+REV.01	WAIT.review	exception	on_not_applicable	
+REV.02	BIZ.03	call	returned goods relief	REV.08
+REV.02	REV.03	transition	ordinary import	
+REV.02	TASK.obtain_specialist_route	transition	restricted movement	
+REV.02	BIZ.03	call	missing importer authority	REV.08
+REV.02	WAIT.evidence	exception	on_unknown	
+REV.02	WAIT.review	exception	on_conflict	
+REV.02	WAIT.reconcile	exception	on_tool_error	
+REV.02	WAIT.review	exception	on_not_applicable	
+REV.08	REV.03	transition	original export reference	
+REV.08	REV.03	transition	broker-certified substitute	
+REV.08	TASK.hold_for_customs_broker	transition	unmatched export	
+REV.08	WAIT.evidence	exception	on_unknown	
+REV.08	WAIT.review	exception	on_conflict	
+REV.08	WAIT.reconcile	exception	on_tool_error	
+REV.08	WAIT.review	exception	on_not_applicable	
+REV.03	REV.09	call	original compliant packaging	REV.11
+REV.03	TASK.dispatch_return_packaging	transition	merchant supplies pack	
+REV.03	SAFE.02	transition	hazard classification	
+REV.03	REV.07	transition	oversize crate	
+REV.03	WAIT.evidence	exception	on_unknown	
+REV.03	WAIT.review	exception	on_conflict	
+REV.03	WAIT.reconcile	exception	on_tool_error	
+REV.03	WAIT.review	exception	on_not_applicable	
+REV.04	REV.05	transition	merchant pays carrier	
+REV.04	REV.07	transition	buyer prepaid reimbursable	
+REV.04	EV.06	transition	buyer pays disclosed fee	
+REV.04	EV.04	transition	disputed payer	
+REV.04	WAIT.evidence	exception	on_unknown	
+REV.04	WAIT.review	exception	on_conflict	
+REV.04	WAIT.reconcile	exception	on_tool_error	
+REV.04	WAIT.review	exception	on_not_applicable	
+REV.05	LOG.09	call	scheduled pickup	REV.06
+REV.05	REV.06	transition	approved dropoff	
+REV.05	REV.07	transition	pickup inaccessible	
+REV.05	WAIT.evidence	exception	on_unknown	
+REV.05	WAIT.review	exception	on_conflict	
+REV.05	WAIT.reconcile	exception	on_tool_error	
+REV.05	WAIT.review	exception	on_not_applicable	
+REV.06	WH.01	transition	verified acceptance	
+REV.06	TASK.rebook_agreed_pickup	transition	pickup missed	
+REV.06	REV.03	transition	rejected packaging	
+REV.06	LOG.02	transition	lost in transit	
+REV.06	WAIT.evidence	exception	on_unknown	
+REV.06	WAIT.review	exception	on_conflict	
+REV.06	WAIT.reconcile	exception	on_tool_error	
+REV.06	WAIT.review	exception	on_not_applicable	
+REV.07	REV.06	transition	capped self shipping	
+REV.07	REV.05	transition	special collection	
+REV.07	TASK.quote_permitted_alternatives	transition	unapproved carrier	
+REV.07	WAIT.evidence	exception	on_unknown	
+REV.07	WAIT.review	exception	on_conflict	
+REV.07	WAIT.reconcile	exception	on_tool_error	
+REV.07	WAIT.review	exception	on_not_applicable	
+WH.01	WH.09	call	authorization and item agree	WH.02
+WH.01	TASK.resolve_receipt_binding	transition	multiple open authorizations	
+WH.01	TASK.quarantine_unmatched_return	transition	unannounced parcel	
+WH.01	WAIT.evidence	exception	on_unknown	
+WH.01	WAIT.review	exception	on_conflict	
+WH.01	WAIT.reconcile	exception	on_tool_error	
+WH.01	WAIT.review	exception	on_not_applicable	
+WH.02	WH.03	transition	authorized quantity received	
+WH.02	TASK.split_accepted_and_outstanding_quantity	transition	partial receipt	
+WH.02	TASK.segregate_surplus_unit	transition	overage	
+WH.02	WAIT.evidence	exception	on_unknown	
+WH.02	WAIT.review	exception	on_conflict	
+WH.02	WAIT.reconcile	exception	on_tool_error	
+WH.02	WAIT.review	exception	on_not_applicable	
+WH.03	WH.04	transition	serialized unit matches	
+WH.03	REP.06	call	approved service replacement	WH.04
+WH.03	TASK.quarantine_identity_discrepancy	transition	wrong serial	
+WH.03	WH.05	transition	nonserialized lot	
+WH.03	WAIT.evidence	exception	on_unknown	
+WH.03	WAIT.review	exception	on_conflict	
+WH.03	WAIT.reconcile	exception	on_tool_error	
+WH.03	WAIT.review	exception	on_not_applicable	
+WH.04	WH.05	transition	required accessory received	
+WH.04	WH.05	transition	nonessential accessory absent	
+WH.04	TASK.request_proportionate_accessory_resolution	transition	required part missing	
+WH.04	WAIT.evidence	exception	on_unknown	
+WH.04	WAIT.review	exception	on_conflict	
+WH.04	WAIT.reconcile	exception	on_tool_error	
+WH.04	WAIT.review	exception	on_not_applicable	
+WH.05	LOG.10	call	documented reverse transit	WH.08
+WH.05	WH.06	transition	no new damage	
+WH.05	EV.03	transition	damage origin contested	
+WH.05	WAIT.evidence	exception	on_unknown	
+WH.05	WAIT.review	exception	on_conflict	
+WH.05	WAIT.reconcile	exception	on_tool_error	
+WH.05	WAIT.review	exception	on_not_applicable	
+WH.08	EV.09	call	distinct diagnosable defect	WH.06
+WH.08	TASK.arrange_independent_attribution	transition	masked defect	
+WH.08	FIN.02	transition	carrier admits total loss	
+WH.08	WAIT.evidence	exception	on_unknown	
+WH.08	WAIT.review	exception	on_conflict	
+WH.08	WAIT.reconcile	exception	on_tool_error	
+WH.08	WAIT.review	exception	on_not_applicable	
+WH.06	FIN.02	transition	original covered defect confirmed	
+WH.06	REP.03	transition	repairable under chosen plan	
+WH.06	SAFE.03	transition	no fault found	
+WH.06	EV.05	transition	different covered fault	
+WH.06	WAIT.evidence	exception	on_unknown	
+WH.06	WAIT.review	exception	on_conflict	
+WH.06	WAIT.reconcile	exception	on_tool_error	
+WH.06	WAIT.review	exception	on_not_applicable	
+WH.07	FIN.02	transition	certified destruction	
+WH.07	REV.05	transition	controlled collection	
+WH.07	TASK.obtain_controlled_disposition_approval	transition	insufficient authority	
+WH.07	WAIT.evidence	exception	on_unknown	
+WH.07	WAIT.review	exception	on_conflict	
+WH.07	WAIT.reconcile	exception	on_tool_error	
+WH.07	WAIT.review	exception	on_not_applicable	
+REP.01	REP.05	transition	recurring covered failure	
+REP.01	EV.05	transition	first covered failure	
+REP.01	OPS.02	transition	open repair job	
+REP.01	REP.03	transition	noncovered work	
+REP.01	WAIT.evidence	exception	on_unknown	
+REP.01	WAIT.review	exception	on_conflict	
+REP.01	WAIT.reconcile	exception	on_tool_error	
+REP.01	WAIT.review	exception	on_not_applicable	
+REP.05	EV.05	transition	refund or replacement	
+REP.05	TASK.arrange_specialist_assessment	transition	mandatory specialist evaluation	
+REP.05	REP.02	transition	upgrade only	
+REP.05	WAIT.evidence	exception	on_unknown	
+REP.05	WAIT.review	exception	on_conflict	
+REP.05	WAIT.reconcile	exception	on_tool_error	
+REP.05	WAIT.review	exception	on_not_applicable	
+REP.02	REP.07	transition	same specification	
+REP.02	EV.06	transition	alternate configuration	
+REP.02	EV.05	transition	no stock	
+REP.02	OPS.03	transition	conditional stock conflict	
+REP.02	WAIT.evidence	exception	on_unknown	
+REP.02	WAIT.review	exception	on_conflict	
+REP.02	WAIT.reconcile	exception	on_tool_error	
+REP.02	WAIT.review	exception	on_not_applicable	
+REP.03	REP.04	transition	covered repair	
+REP.03	REP.08	transition	accepted paid quote	
+REP.03	TASK.issue_repair_estimate	transition	quote required	
+REP.03	EV.05	transition	buyer declines	
+REP.03	WAIT.evidence	exception	on_unknown	
+REP.03	WAIT.review	exception	on_conflict	
+REP.03	WAIT.reconcile	exception	on_tool_error	
+REP.03	WAIT.review	exception	on_not_applicable	
+REP.04	TASK.arrange_protected_repair_intake	transition	data-bearing	
+REP.04	TASK.release_authorized_repair	transition	ordinary hardware	
+REP.04	SAFE.02	transition	unsafe handling	
+REP.04	WAIT.evidence	exception	on_unknown	
+REP.04	WAIT.review	exception	on_conflict	
+REP.04	WAIT.reconcile	exception	on_tool_error	
+REP.04	WAIT.review	exception	on_not_applicable	
+REP.06	RETURN	return	merchant replacement certificate	
+REP.06	RETURN	return	serial alias in warranty registry	
+REP.06	TASK.review_serial_provenance	transition	no trusted link	
+REP.06	WAIT.evidence	exception	on_unknown	
+REP.06	WAIT.review	exception	on_conflict	
+REP.06	WAIT.reconcile	exception	on_tool_error	
+REP.06	WAIT.review	exception	on_not_applicable	
+FIN.01	RETURN	return	prior principal on same line	
+FIN.01	RETURN	return	separate goodwill ledger	
+FIN.01	SAFE.03	transition	full principal exhausted	
+FIN.01	OPS.03	transition	unsettled prior operation	
+FIN.01	WAIT.evidence	exception	on_unknown	
+FIN.01	WAIT.review	exception	on_conflict	
+FIN.01	WAIT.reconcile	exception	on_tool_error	
+FIN.01	WAIT.review	exception	on_not_applicable	
+FIN.02	FIN.04	transition	independent line price	
+FIN.02	FIN.03	transition	sale-time bundle allocation	
+FIN.02	FIN.04	transition	unused service period	
+FIN.02	MKT.07	transition	unpriced gift	
+FIN.02	WAIT.evidence	exception	on_unknown	
+FIN.02	WAIT.review	exception	on_conflict	
+FIN.02	WAIT.reconcile	exception	on_tool_error	
+FIN.02	WAIT.review	exception	on_not_applicable	
+FIN.03	FIN.04	transition	recorded line allocation	
+FIN.03	FIN.07	transition	conditional retained-spend repricing	
+FIN.03	OPS.04	transition	allocation disputed	
+FIN.03	WAIT.evidence	exception	on_unknown	
+FIN.03	WAIT.review	exception	on_conflict	
+FIN.03	WAIT.reconcile	exception	on_tool_error	
+FIN.03	WAIT.review	exception	on_not_applicable	
+FIN.04	MKT.11	call	restorable coupon	FIN.05
+FIN.04	FIN.05	transition	expired nonrestorable coupon	
+FIN.04	FIN.06	transition	no coupon	
+FIN.04	TASK.obtain_benefit_owner_approval	transition	replacement entitlement needs approval	
+FIN.04	WAIT.evidence	exception	on_unknown	
+FIN.04	WAIT.review	exception	on_conflict	
+FIN.04	WAIT.reconcile	exception	on_tool_error	
+FIN.04	WAIT.review	exception	on_not_applicable	
+FIN.05	FIN.06	transition	vested and available	
+FIN.05	FIN.14	transition	vested and spent	
+FIN.05	FIN.06	transition	unvested	
+FIN.05	WAIT.evidence	exception	on_unknown	
+FIN.05	WAIT.review	exception	on_conflict	
+FIN.05	WAIT.reconcile	exception	on_tool_error	
+FIN.05	WAIT.review	exception	on_not_applicable	
+FIN.14	FIN.06	transition	cap reversal at wallet balance	
+FIN.14	FIN.06	transition	negative rewards permitted	
+FIN.14	TASK.refer_benefit_adjustment	transition	manual exception	
+FIN.14	WAIT.evidence	exception	on_unknown	
+FIN.14	WAIT.review	exception	on_conflict	
+FIN.14	WAIT.reconcile	exception	on_tool_error	
+FIN.14	WAIT.review	exception	on_not_applicable	
+FIN.06	BIZ.11	call	merchant collected refundable tax	FIN.08
+FIN.06	TASK.request_broker_tax_adjustment	transition	import tax with broker	
+FIN.06	FIN.08	transition	tax exempt	
+FIN.06	WAIT.evidence	exception	on_unknown	
+FIN.06	WAIT.review	exception	on_conflict	
+FIN.06	WAIT.reconcile	exception	on_tool_error	
+FIN.06	WAIT.review	exception	on_not_applicable	
+FIN.07	FIN.04	transition	retains discount	
+FIN.07	FIN.04	transition	consented repricing	
+FIN.07	EV.06	transition	revised quote required	
+FIN.07	WAIT.evidence	exception	on_unknown	
+FIN.07	WAIT.review	exception	on_conflict	
+FIN.07	WAIT.reconcile	exception	on_tool_error	
+FIN.07	WAIT.review	exception	on_not_applicable	
+FIN.08	FIN.09	transition	separable merchant freight	
+FIN.08	FIN.09	transition	shared freight retained	
+FIN.08	FIN.09	transition	full-order service failure	
+FIN.08	WAIT.evidence	exception	on_unknown	
+FIN.08	WAIT.review	exception	on_conflict	
+FIN.08	WAIT.reconcile	exception	on_tool_error	
+FIN.08	WAIT.review	exception	on_not_applicable	
+FIN.09	FIN.15	transition	card only	
+FIN.09	PAY.13	call	card plus stored credit	FIN.16
+FIN.09	PAY.07	call	installment only	FIN.15
+FIN.09	PAY.05	call	open chargeback	FIN.15
+FIN.09	WAIT.evidence	exception	on_unknown	
+FIN.09	WAIT.review	exception	on_conflict	
+FIN.09	WAIT.reconcile	exception	on_tool_error	
+FIN.09	WAIT.review	exception	on_not_applicable	
+FIN.16	FIN.21	call	source-tagged prior refund	FIN.23
+FIN.16	TASK.reconcile_prior_funding_source	transition	unassigned historical refund	
+FIN.16	FIN.17	transition	no prior refund	
+FIN.16	WAIT.evidence	exception	on_unknown	
+FIN.16	WAIT.review	exception	on_conflict	
+FIN.16	WAIT.reconcile	exception	on_tool_error	
+FIN.16	WAIT.review	exception	on_not_applicable	
+FIN.17	PAY.07	call	card installment plan	PAY.14
+FIN.17	FIN.15	transition	neither instrument	
+FIN.17	TASK.coordinate_collector_balance	transition	collector-held claim	
+FIN.17	WAIT.evidence	exception	on_unknown	
+FIN.17	WAIT.review	exception	on_conflict	
+FIN.17	WAIT.reconcile	exception	on_tool_error	
+FIN.17	WAIT.review	exception	on_not_applicable	
+FIN.15	PAY.09	call	all original sources available	PAY.15
+FIN.15	FIN.10	transition	one route closed	
+FIN.15	OPS.04	transition	provider status conflicting	
+FIN.15	WAIT.evidence	exception	on_unknown	
+FIN.15	WAIT.review	exception	on_conflict	
+FIN.15	WAIT.reconcile	exception	on_tool_error	
+FIN.15	WAIT.review	exception	on_not_applicable	
+FIN.10	FIN.18	transition	verified successor instrument	
+FIN.10	FIN.18	transition	original route restored	
+FIN.10	TASK.hold_affected_funding_leg	transition	no approval	
+FIN.10	WAIT.evidence	exception	on_unknown	
+FIN.10	WAIT.review	exception	on_conflict	
+FIN.10	WAIT.reconcile	exception	on_tool_error	
+FIN.10	WAIT.review	exception	on_not_applicable	
+FIN.18	FIN.19	transition	fresh version and unused key	
+FIN.18	FIN.11	transition	matching committed key	
+FIN.18	OPS.03	transition	competing reservation	
+FIN.18	TASK.reconcile_source_ceiling	transition	amount exceeds free principal	
+FIN.18	WAIT.evidence	exception	on_unknown	
+FIN.18	WAIT.review	exception	on_conflict	
+FIN.18	WAIT.reconcile	exception	on_tool_error	
+FIN.18	WAIT.review	exception	on_not_applicable	
+FIN.11	BIZ.04	transition	all sources settled	
+FIN.11	FIN.12	transition	some legs settled	
+FIN.11	FIN.10	transition	declined before commitment	
+FIN.11	OPS.03	transition	unknown commit	
+FIN.11	TASK.await_settlement_callback	transition	processing	
+FIN.11	WAIT.evidence	exception	on_unknown	
+FIN.11	WAIT.review	exception	on_conflict	
+FIN.11	WAIT.reconcile	exception	on_tool_error	
+FIN.11	WAIT.review	exception	on_not_applicable	
+FIN.12	PAY.10	call	confirmed later success	BIZ.04
+FIN.12	FIN.10	transition	credit leg rejected	
+FIN.12	OPS.03	transition	stale local ledger	
+FIN.12	PAY.05	call	external dispute	FIN.11
+FIN.12	WAIT.evidence	exception	on_unknown	
+FIN.12	WAIT.review	exception	on_conflict	
+FIN.12	WAIT.reconcile	exception	on_tool_error	
+FIN.12	WAIT.review	exception	on_not_applicable	
+BIZ.01	BIZ.09	transition	scoped purchasing mandate	
+BIZ.01	DONE.show_scoped_purchase_status	transition	read-only mandate	
+BIZ.01	TASK.obtain_named_approver	transition	dual approval outstanding	
+BIZ.01	TASK.restore_authorized_representation	transition	revoked	
+BIZ.01	WAIT.evidence	exception	on_unknown	
+BIZ.01	WAIT.review	exception	on_conflict	
+BIZ.01	WAIT.reconcile	exception	on_tool_error	
+BIZ.01	WAIT.review	exception	on_not_applicable	
+BIZ.02	RETURN	return	extended quality remedy	
+BIZ.02	RETURN	return	ordinary terms	
+BIZ.02	OPS.04	transition	conflicting amendments	
+BIZ.02	TASK.verify_purchasing_entity	transition	contract belongs to another buyer	
+BIZ.02	WAIT.evidence	exception	on_unknown	
+BIZ.02	WAIT.review	exception	on_conflict	
+BIZ.02	WAIT.reconcile	exception	on_tool_error	
+BIZ.02	WAIT.review	exception	on_not_applicable	
+BIZ.03	RETURN	return	registered merchant broker	
+BIZ.03	RETURN	return	enterprise consignee mandate	
+BIZ.03	TASK.resolve_importer_responsibility	transition	no authorized importer	
+BIZ.03	WAIT.evidence	exception	on_unknown	
+BIZ.03	WAIT.review	exception	on_conflict	
+BIZ.03	WAIT.reconcile	exception	on_tool_error	
+BIZ.03	WAIT.review	exception	on_not_applicable	
+BIZ.04	BIZ.05	transition	final enterprise invoice	
+BIZ.04	OPS.05	transition	unissued invoice	
+BIZ.04	OPS.05	transition	consumer receipt only	
+BIZ.04	BIZ.07	transition	billing request without refund	
+BIZ.04	WAIT.evidence	exception	on_unknown	
+BIZ.04	WAIT.review	exception	on_conflict	
+BIZ.04	WAIT.reconcile	exception	on_tool_error	
+BIZ.04	WAIT.review	exception	on_not_applicable	
+BIZ.05	BIZ.10	call	partial taxable line	BIZ.06
+BIZ.05	OPS.05	transition	entire invoice	
+BIZ.05	TASK.split_by_billing_entity	transition	multi-entity invoice	
+BIZ.05	WAIT.evidence	exception	on_unknown	
+BIZ.05	WAIT.review	exception	on_conflict	
+BIZ.05	WAIT.reconcile	exception	on_tool_error	
+BIZ.05	WAIT.review	exception	on_not_applicable	
+BIZ.06	OPS.05	transition	original period open	
+BIZ.06	OPS.05	transition	closed period current adjustment	
+BIZ.06	TASK.obtain_finance_posting_decision	transition	posting dispute	
+BIZ.06	WAIT.evidence	exception	on_unknown	
+BIZ.06	WAIT.review	exception	on_conflict	
+BIZ.06	WAIT.reconcile	exception	on_tool_error	
+BIZ.06	WAIT.review	exception	on_not_applicable	
+BIZ.07	DONE.update_verified_billing_draft	transition	draft correction	
+BIZ.07	TASK.authorize_invoice_correction	transition	final recipient error	
+BIZ.07	BIZ.08	transition	copy request	
+BIZ.07	WAIT.evidence	exception	on_unknown	
+BIZ.07	WAIT.review	exception	on_conflict	
+BIZ.07	WAIT.reconcile	exception	on_tool_error	
+BIZ.07	WAIT.review	exception	on_not_applicable	
+BIZ.08	DONE.provide_verified_invoice	transition	full billing scope	
+BIZ.08	DONE.provide_redacted_billing_summary	transition	restricted procurement scope	
+BIZ.08	TASK.request_billing_delegation	transition	no billing scope	
+BIZ.08	WAIT.evidence	exception	on_unknown	
+BIZ.08	WAIT.review	exception	on_conflict	
+BIZ.08	WAIT.reconcile	exception	on_tool_error	
+BIZ.08	WAIT.review	exception	on_not_applicable	
+SAFE.01	SAFE.02	transition	product danger	
+SAFE.01	SAFE.03	transition	appeal	
+SAFE.01	SAFE.04	transition	takeover	
+SAFE.01	SAFE.05	transition	personal data	
+SAFE.01	SAFE.06	transition	review coercion	
+SAFE.01	WAIT.evidence	exception	on_unknown	
+SAFE.01	WAIT.review	exception	on_conflict	
+SAFE.01	WAIT.reconcile	exception	on_tool_error	
+SAFE.01	WAIT.review	exception	on_not_applicable	
+SAFE.02	TASK.issue_safe_isolation_guidance	transition	unsafe product	
+SAFE.02	TASK.urgent_specialist_case	transition	injury report	
+SAFE.02	TASK.arrange_controlled_collection	transition	restricted transit	
+SAFE.02	EV.01	transition	no active hazard	
+SAFE.02	WAIT.evidence	exception	on_unknown	
+SAFE.02	WAIT.review	exception	on_conflict	
+SAFE.02	WAIT.reconcile	exception	on_tool_error	
+SAFE.02	WAIT.review	exception	on_not_applicable	
+SAFE.03	EV.01	transition	new evidence	
+SAFE.03	TASK.independent_appeal_reviewer	transition	final adverse decision	
+SAFE.03	SAFE.06	transition	service conduct	
+SAFE.03	DONE.explain_recorded_decision	transition	clarification only	
+SAFE.03	WAIT.evidence	exception	on_unknown	
+SAFE.03	WAIT.review	exception	on_conflict	
+SAFE.03	WAIT.reconcile	exception	on_tool_error	
+SAFE.03	WAIT.review	exception	on_not_applicable	
+SAFE.04	TASK.revoke_affected_sessions	transition	active session	
+SAFE.04	TASK.open_payment_protection_dispute	transition	unrecognized capture	
+SAFE.04	ACC.03	transition	lost factor	
+SAFE.04	TASK.review_reported_signal	transition	no supporting evidence	
+SAFE.04	WAIT.evidence	exception	on_unknown	
+SAFE.04	WAIT.review	exception	on_conflict	
+SAFE.04	WAIT.reconcile	exception	on_tool_error	
+SAFE.04	WAIT.review	exception	on_not_applicable	
+SAFE.05	SAFE.07	transition	access export	
+SAFE.05	SAFE.09	transition	verified correction	
+SAFE.05	SAFE.08	transition	deletion	
+SAFE.05	IN.03	transition	scope unresolved	
+SAFE.05	WAIT.evidence	exception	on_unknown	
+SAFE.05	WAIT.review	exception	on_conflict	
+SAFE.05	WAIT.reconcile	exception	on_tool_error	
+SAFE.05	WAIT.review	exception	on_not_applicable	
+SAFE.06	TASK.separate_remedy_and_investigate	transition	review suppression	
+SAFE.06	TASK.assign_supervisor	transition	agent conduct	
+SAFE.06	OPS.01	transition	timeliness	
+SAFE.06	WAIT.evidence	exception	on_unknown	
+SAFE.06	WAIT.review	exception	on_conflict	
+SAFE.06	WAIT.reconcile	exception	on_tool_error	
+SAFE.06	WAIT.review	exception	on_not_applicable	
+SAFE.07	DONE.deliver_redacted_export	transition	third-party data	
+SAFE.07	BIZ.08	transition	restricted enterprise records	
+SAFE.07	DONE.deliver_scoped_export	transition	no protected overlap	
+SAFE.07	WAIT.evidence	exception	on_unknown	
+SAFE.07	WAIT.review	exception	on_conflict	
+SAFE.07	WAIT.reconcile	exception	on_tool_error	
+SAFE.07	WAIT.review	exception	on_not_applicable	
+SAFE.08	TASK.restrict_retained_data_and_schedule_deletion	transition	financial retention	
+SAFE.08	ACC.05	transition	open obligation	
+SAFE.08	SAFE.10	transition	none	
+SAFE.08	WAIT.evidence	exception	on_unknown	
+SAFE.08	WAIT.review	exception	on_conflict	
+SAFE.08	WAIT.reconcile	exception	on_tool_error	
+SAFE.08	WAIT.review	exception	on_not_applicable	
+OPS.01	OPS.02	transition	external event	
+OPS.01	OPS.03	transition	undetermined commit	
+OPS.01	OPS.04	transition	policy owner	
+OPS.01	TASK.assign_accountable_queue	transition	unassigned work	
+OPS.01	WAIT.evidence	exception	on_unknown	
+OPS.01	WAIT.review	exception	on_conflict	
+OPS.01	WAIT.reconcile	exception	on_tool_error	
+OPS.01	WAIT.review	exception	on_not_applicable	
+OPS.02	TASK.attach_request_to_active_owner	transition	owner still active	
+OPS.02	OPS.06	transition	callback overdue	
+OPS.02	DONE.provide_existing_operation_receipt	transition	receipt available	
+OPS.02	WAIT.evidence	exception	on_unknown	
+OPS.02	WAIT.review	exception	on_conflict	
+OPS.02	WAIT.reconcile	exception	on_tool_error	
+OPS.02	WAIT.review	exception	on_not_applicable	
+OPS.03	DONE.recover_existing_receipt	transition	matching committed receipt	
+OPS.03	TASK.replan_with_current_version	transition	definitely absent	
+OPS.03	FIN.12	transition	partial settlement	
+OPS.03	TASK.await_authoritative_reconciliation	transition	still unknown	
+OPS.03	WAIT.evidence	exception	on_unknown	
+OPS.03	WAIT.review	exception	on_conflict	
+OPS.03	WAIT.reconcile	exception	on_tool_error	
+OPS.03	WAIT.review	exception	on_not_applicable	
+OPS.04	OPS.07	transition	merchant commitment	
+OPS.04	TASK.payments_reconciliation	transition	processor evidence	
+OPS.04	SAFE.05	transition	privacy boundary	
+OPS.04	TASK.enterprise_contract_owner	transition	contract amendment	
+OPS.04	WAIT.evidence	exception	on_unknown	
+OPS.04	WAIT.review	exception	on_conflict	
+OPS.04	WAIT.reconcile	exception	on_tool_error	
+OPS.04	WAIT.review	exception	on_not_applicable	
+OPS.05	DONE.close_confirmed_case	transition	all required receipts confirmed	
+OPS.05	BIZ.05	transition	credit note outstanding	
+OPS.05	FIN.12	transition	funding leg outstanding	
+OPS.05	SAFE.03	transition	open appeal	
+OPS.05	TASK.close_eligible_child_only	transition	unrelated child open	
+OPS.05	WAIT.evidence	exception	on_unknown	
+OPS.05	WAIT.review	exception	on_conflict	
+OPS.05	WAIT.reconcile	exception	on_tool_error	
+OPS.05	WAIT.review	exception	on_not_applicable	
+IN.06	RETURN	return	original payer only	
+IN.06	RETURN	return	approved corporate instrument	
+IN.06	TASK.obtain_payer_instruction	transition	collection only	
+IN.06	WAIT.evidence	exception	on_unknown	
+IN.06	WAIT.review	exception	on_conflict	
+IN.06	WAIT.reconcile	exception	on_tool_error	
+IN.06	WAIT.review	exception	on_not_applicable	
+BIZ.09	RETURN	return	line-level purchase authority	
+BIZ.09	TASK.request_procurement_countersignature	transition	master agreement with countersignature	
+BIZ.09	TASK.obtain_purchasing_approval	transition	custody authority only	
+BIZ.09	WAIT.evidence	exception	on_unknown	
+BIZ.09	WAIT.review	exception	on_conflict	
+BIZ.09	WAIT.reconcile	exception	on_tool_error	
+BIZ.09	WAIT.review	exception	on_not_applicable	
+EL.09	RETURN	return	serialized removable module	
+EL.09	TASK.reconstruct_eligible_quantity	transition	pooled consumable	
+EL.09	TASK.route_to_lessor	transition	leased component	
+EL.09	WAIT.evidence	exception	on_unknown	
+EL.09	WAIT.review	exception	on_conflict	
+EL.09	WAIT.reconcile	exception	on_tool_error	
+EL.09	WAIT.review	exception	on_not_applicable	
+REV.09	RETURN	return	within basic cover	
+REV.09	RETURN	return	merchant blanket cover	
+REV.09	TASK.book_insured_collection	transition	separate insured service required	
+REV.09	WAIT.evidence	exception	on_unknown	
+REV.09	WAIT.review	exception	on_conflict	
+REV.09	WAIT.reconcile	exception	on_tool_error	
+REV.09	WAIT.review	exception	on_not_applicable	
+LOG.09	RETURN	return	commercial dock booking	
+LOG.09	RETURN	return	residential window	
+LOG.09	TASK.arrange_authorized_collection_point	transition	restricted site without access	
+LOG.09	WAIT.evidence	exception	on_unknown	
+LOG.09	WAIT.review	exception	on_conflict	
+LOG.09	WAIT.reconcile	exception	on_tool_error	
+LOG.09	WAIT.review	exception	on_not_applicable	
+LOG.10	RETURN	return	exception at carrier transfer	
+LOG.10	TASK.warehouse_custody_investigation	transition	clean delivery later damage	
+LOG.10	TASK.carrier_investigation	transition	loss origin unresolved	
+LOG.10	WAIT.evidence	exception	on_unknown	
+LOG.10	WAIT.review	exception	on_conflict	
+LOG.10	WAIT.reconcile	exception	on_tool_error	
+LOG.10	WAIT.review	exception	on_not_applicable	
+PAY.08	RETURN	return	reverse specific original line shares	
+PAY.08	RETURN	return	restore stored value first	
+PAY.08	TASK.reconstruct_capture_allocation	transition	missing split ledger	
+PAY.08	WAIT.evidence	exception	on_unknown	
+PAY.08	WAIT.review	exception	on_conflict	
+PAY.08	WAIT.reconcile	exception	on_tool_error	
+PAY.08	WAIT.review	exception	on_not_applicable	
+PAY.09	RETURN	return	same currency on sale and capture	
+PAY.09	RETURN	return	locked capture exchange rate	
+PAY.09	TASK.reconcile_settlement_currency	transition	unverified exchange basis	
+PAY.09	WAIT.evidence	exception	on_unknown	
+PAY.09	WAIT.review	exception	on_conflict	
+PAY.09	WAIT.reconcile	exception	on_tool_error	
+PAY.09	WAIT.review	exception	on_not_applicable	
+FIN.19	FIN.11	transition	agent within ceiling	
+FIN.19	TASK.obtain_scoped_finance_approval	transition	supervisor release required	
+FIN.19	TASK.reconcile_authorized_principal	transition	outside refundable amount	
+FIN.19	WAIT.evidence	exception	on_unknown	
+FIN.19	WAIT.review	exception	on_conflict	
+FIN.19	WAIT.reconcile	exception	on_tool_error	
+FIN.19	WAIT.review	exception	on_not_applicable	
+PAY.10	RETURN	return	reconciled by source and currency	
+PAY.10	FIN.12	transition	one receipt reversed	
+PAY.10	TASK.reconcile_duplicate_settlement	transition	duplicate processor receipt	
+PAY.10	WAIT.evidence	exception	on_unknown	
+PAY.10	WAIT.review	exception	on_conflict	
+PAY.10	WAIT.reconcile	exception	on_tool_error	
+PAY.10	WAIT.review	exception	on_not_applicable	
+BIZ.10	RETURN	return	single original tax jurisdiction	
+BIZ.10	RETURN	return	two allocable jurisdictions	
+BIZ.10	TASK.refer_invoice_tax_allocation	transition	unmatched tax registration	
+BIZ.10	WAIT.evidence	exception	on_unknown	
+BIZ.10	WAIT.review	exception	on_conflict	
+BIZ.10	WAIT.reconcile	exception	on_tool_error	
+BIZ.10	WAIT.review	exception	on_not_applicable	
+CAT.08	CAT.03	transition	certified in catalog	
+CAT.08	DONE.confirm_bundled_compatibility	transition	included with selected variant	
+CAT.08	DONE.offer_electrically_compatible_variant	transition	unsupported voltage	
+CAT.08	WAIT.evidence	exception	on_unknown	
+CAT.08	WAIT.review	exception	on_conflict	
+CAT.08	WAIT.reconcile	exception	on_tool_error	
+CAT.08	WAIT.review	exception	on_not_applicable	
+CAT.09	DONE.quote_installed_service	transition	site ready	
+CAT.09	TASK.book_site_survey	transition	survey required	
+CAT.09	CAT.04	transition	unsupported location	
+CAT.09	WAIT.evidence	exception	on_unknown	
+CAT.09	WAIT.review	exception	on_conflict	
+CAT.09	WAIT.reconcile	exception	on_tool_error	
+CAT.09	WAIT.review	exception	on_not_applicable	
+ACC.10	DONE.replace_verified_binding	transition	unbound	
+ACC.10	DONE.confirm_existing_binding	transition	same verified account	
+ACC.10	TASK.resolve_binding_ownership	transition	different active account	
+ACC.10	WAIT.evidence	exception	on_unknown	
+ACC.10	WAIT.review	exception	on_conflict	
+ACC.10	WAIT.reconcile	exception	on_tool_error	
+ACC.10	WAIT.review	exception	on_not_applicable	
+ACC.11	ACC.06	transition	organization ownership	
+ACC.11	ACC.07	transition	family subscription	
+ACC.11	DONE.close_verified_account	transition	no dependencies	
+ACC.11	WAIT.evidence	exception	on_unknown	
+ACC.11	WAIT.review	exception	on_conflict	
+ACC.11	WAIT.reconcile	exception	on_tool_error	
+ACC.11	WAIT.review	exception	on_not_applicable	
+MKT.09	DONE.quote_highest_saving	transition	highest immediate saving	
+MKT.09	DONE.preserve_points_and_apply_other_offer	transition	buyer retains points	
+MKT.09	TASK.request_offer_selection	transition	buyer undecided	
+MKT.09	WAIT.evidence	exception	on_unknown	
+MKT.09	WAIT.review	exception	on_conflict	
+MKT.09	WAIT.reconcile	exception	on_tool_error	
+MKT.09	WAIT.review	exception	on_not_applicable	
+MKT.10	EL.05	transition	future unstarted period	
+MKT.10	EL.10	transition	active service period	
+MKT.10	PAY.04	transition	duplicate period	
+MKT.10	WAIT.evidence	exception	on_unknown	
+MKT.10	WAIT.review	exception	on_conflict	
+MKT.10	WAIT.reconcile	exception	on_tool_error	
+MKT.10	WAIT.review	exception	on_not_applicable	
+ORD.09	DONE.cancel_unreleased_pick_units	transition	independent pick unit	
+ORD.09	TASK.request_warehouse_repack	transition	shared carton before seal	
+ORD.09	LOG.02	transition	carton already sealed	
+ORD.09	WAIT.evidence	exception	on_unknown	
+ORD.09	WAIT.review	exception	on_conflict	
+ORD.09	WAIT.reconcile	exception	on_tool_error	
+ORD.09	WAIT.review	exception	on_not_applicable	
+LOG.11	TASK.book_verified_pickup_point	transition	recipient pickup-point permission	
+LOG.11	TASK.request_merchant_redirect	transition	shipper-only change	
+LOG.11	LOG.05	transition	customs label locked	
+LOG.11	WAIT.evidence	exception	on_unknown	
+LOG.11	WAIT.review	exception	on_conflict	
+LOG.11	WAIT.reconcile	exception	on_tool_error	
+LOG.11	WAIT.review	exception	on_not_applicable	
+EL.10	FIN.02	transition	dated unused period	
+EL.10	ACC.07	transition	consumed seat with transferable balance	
+EL.10	SAFE.03	transition	indivisible license	
+EL.10	WAIT.evidence	exception	on_unknown	
+EL.10	WAIT.review	exception	on_conflict	
+EL.10	WAIT.reconcile	exception	on_tool_error	
+EL.10	WAIT.review	exception	on_not_applicable	
+EV.07	RETURN	return	same specification at original price	
+EV.07	RETURN	return	explicitly accepted substitute	
+EV.07	EV.06	transition	unapproved surcharge	
+EV.07	WAIT.evidence	exception	on_unknown	
+EV.07	WAIT.review	exception	on_conflict	
+EV.07	WAIT.reconcile	exception	on_tool_error	
+EV.07	WAIT.review	exception	on_not_applicable	
+REP.07	TASK.reserve_service_unit	transition	saleable service stock	
+REP.07	EV.05	transition	quarantined batch	
+REP.07	LOG.11	transition	regional pool	
+REP.07	WAIT.evidence	exception	on_unknown	
+REP.07	WAIT.review	exception	on_conflict	
+REP.07	WAIT.reconcile	exception	on_tool_error	
+REP.07	WAIT.review	exception	on_not_applicable	
+REP.08	REP.04	transition	unchanged scope	
+REP.08	TASK.issue_revised_estimate	transition	higher cost	
+REP.08	EV.05	transition	uneconomic repair	
+REP.08	WAIT.evidence	exception	on_unknown	
+REP.08	WAIT.review	exception	on_conflict	
+REP.08	WAIT.reconcile	exception	on_tool_error	
+REP.08	WAIT.review	exception	on_not_applicable	
+SAFE.09	DONE.correct_supported_personal_data	transition	verified customer profile	
+SAFE.09	BIZ.07	transition	invoice identity	
+SAFE.09	TASK.refer_enterprise_directory_owner	transition	enterprise directory	
+SAFE.09	WAIT.evidence	exception	on_unknown	
+SAFE.09	WAIT.review	exception	on_conflict	
+SAFE.09	WAIT.reconcile	exception	on_tool_error	
+SAFE.09	WAIT.review	exception	on_not_applicable	
+SAFE.10	DONE.erase_eligible_account_data	transition	single-user account	
+SAFE.10	TASK.separate_subject_records	transition	shared account	
+SAFE.10	ACC.07	transition	linked pseudonymous entitlement	
+SAFE.10	WAIT.evidence	exception	on_unknown	
+SAFE.10	WAIT.review	exception	on_conflict	
+SAFE.10	WAIT.reconcile	exception	on_tool_error	
+SAFE.10	WAIT.review	exception	on_not_applicable	
+OPS.06	TASK.escalate_carrier_trace	transition	alternate carrier desk	
+OPS.06	TASK.escalate_settlement_trace	transition	finance settlement owner	
+OPS.06	TASK.schedule_consented_follow_up	transition	customer confirmation pending	
+OPS.06	WAIT.evidence	exception	on_unknown	
+OPS.06	WAIT.review	exception	on_conflict	
+OPS.06	WAIT.reconcile	exception	on_tool_error	
+OPS.06	WAIT.review	exception	on_not_applicable	
+OPS.07	DONE.apply_documented_sale_time_promise	transition	sale-time promise	
+OPS.07	DONE.apply_accepted_amendment	transition	later accepted amendment	
+OPS.07	TASK.assign_independent_policy_review	transition	irreconcilable evidence	
+OPS.07	WAIT.evidence	exception	on_unknown	
+OPS.07	WAIT.review	exception	on_conflict	
+OPS.07	WAIT.reconcile	exception	on_tool_error	
+OPS.07	WAIT.review	exception	on_not_applicable	
+FIN.20	PAY.11	call	within agreed amounts and benefit terms	FIN.18
+FIN.20	EV.06	transition	material reduction or new obligation	
+FIN.20	PAY.11	call	greater entitlement without adverse change	FIN.18
+FIN.20	WAIT.evidence	exception	on_unknown	
+FIN.20	WAIT.review	exception	on_conflict	
+FIN.20	WAIT.reconcile	exception	on_tool_error	
+FIN.20	WAIT.review	exception	on_not_applicable	
+PAY.11	RETURN	return	unreleased merchant proceeds	
+PAY.11	RETURN	return	funded merchant reserve	
+PAY.11	PAY.12	transition	protected purchase with merchant shortfall	
+PAY.11	TASK.assign_merchant_funding_recovery	transition	unprotected shortfall	
+PAY.11	WAIT.evidence	exception	on_unknown	
+PAY.11	WAIT.review	exception	on_conflict	
+PAY.11	WAIT.reconcile	exception	on_tool_error	
+PAY.11	WAIT.review	exception	on_not_applicable	
+PAY.12	RETURN	return	transaction service advance within remaining cover	
+PAY.12	TASK.request_guarantee_authorization	transition	insurer must authorize first	
+PAY.12	TASK.assign_unfunded_remedy_resolution	transition	guarantee exhausted	
+PAY.12	WAIT.evidence	exception	on_unknown	
+PAY.12	WAIT.review	exception	on_conflict	
+PAY.12	WAIT.reconcile	exception	on_tool_error	
+PAY.12	WAIT.review	exception	on_not_applicable	
+ORD.10	LOG.01	transition	separate parcel still moving	
+ORD.10	EV.05	transition	warehouse short pick	
+ORD.10	LOG.06	transition	carrier seal broken	
+ORD.10	TASK.reconcile_pick_and_carrier_weights	transition	inventory and delivery disagree	
+ORD.10	WAIT.evidence	exception	on_unknown	
+ORD.10	WAIT.review	exception	on_conflict	
+ORD.10	WAIT.reconcile	exception	on_tool_error	
+ORD.10	WAIT.review	exception	on_not_applicable	
+EV.08	EV.01	transition	include accessory in authorized parcel	
+EV.08	BIZ.02	call	customer retains it under contract	EV.01
+EV.08	EV.06	transition	customer disputes condition	
+EV.08	WAIT.evidence	exception	on_unknown	
+EV.08	WAIT.review	exception	on_conflict	
+EV.08	WAIT.reconcile	exception	on_tool_error	
+EV.08	WAIT.review	exception	on_not_applicable	
+EL.11	RETURN	return	authorized firmware only	
+EL.11	RETURN	return	unapproved modification causally unrelated	
+EL.11	EV.10	transition	modification could explain the failure	
+EL.11	RETURN	return	no intervening work	
+EL.11	WAIT.evidence	exception	on_unknown	
+EL.11	WAIT.review	exception	on_conflict	
+EL.11	WAIT.reconcile	exception	on_tool_error	
+EL.11	WAIT.review	exception	on_not_applicable	
+EV.10	RETURN	return	independent diagnostic excludes causation	
+EV.10	REP.03	transition	modification caused claimed fault	
+EV.10	TASK.independent_technical_attribution	transition	attribution unresolved	
+EV.10	WAIT.evidence	exception	on_unknown	
+EV.10	WAIT.review	exception	on_conflict	
+EV.10	WAIT.reconcile	exception	on_tool_error	
+EV.10	WAIT.review	exception	on_not_applicable	
+REV.10	RETURN	return	cell installed in equipment	
+REV.10	TASK.arrange_approved_battery_packaging	transition	loose spare cell	
+REV.10	SAFE.02	transition	damaged or swollen cell	
+REV.10	RETURN	return	no battery	
+REV.10	WAIT.evidence	exception	on_unknown	
+REV.10	WAIT.review	exception	on_conflict	
+REV.10	WAIT.reconcile	exception	on_tool_error	
+REV.10	WAIT.review	exception	on_not_applicable	
+REV.11	REV.04	transition	dry electronic module	
+REV.11	TASK.arrange_decontamination_before_collection	transition	safe removable residue	
+REV.11	SAFE.02	transition	unknown industrial residue	
+REV.11	WAIT.evidence	exception	on_unknown	
+REV.11	WAIT.review	exception	on_conflict	
+REV.11	WAIT.reconcile	exception	on_tool_error	
+REV.11	WAIT.review	exception	on_not_applicable	
+WH.09	RETURN	return	encrypted logs and isolated service partition	
+WH.09	TASK.arrange_evidence_preserving_erasure	transition	customer requests witnessed erasure	
+WH.09	TASK.obtain_protected_inspection_mandate	transition	unencrypted personal data without consent	
+WH.09	RETURN	return	no stored customer data	
+WH.09	WAIT.evidence	exception	on_unknown	
+WH.09	WAIT.review	exception	on_conflict	
+WH.09	WAIT.reconcile	exception	on_tool_error	
+WH.09	WAIT.review	exception	on_not_applicable	
+EV.09	RETURN	return	non destructive isolated bench test	
+EV.09	RETURN	return	destructive test within written authorization	
+EV.09	TASK.obtain_specific_inspection_permission	transition	destructive test outside authorization	
+EV.09	SAFE.02	transition	unsafe energized test	
+EV.09	WAIT.evidence	exception	on_unknown	
+EV.09	WAIT.review	exception	on_conflict	
+EV.09	WAIT.reconcile	exception	on_tool_error	
+EV.09	WAIT.review	exception	on_not_applicable	
+PAY.13	RETURN	return	purchased stored value	
+PAY.13	RETURN	return	earlier cash refund held in credit	
+PAY.13	FIN.24	transition	promotional service grant	
+PAY.13	TASK.reconstruct_credit_origin	transition	mixed provenance	
+PAY.13	WAIT.evidence	exception	on_unknown	
+PAY.13	WAIT.review	exception	on_conflict	
+PAY.13	WAIT.reconcile	exception	on_tool_error	
+PAY.13	WAIT.review	exception	on_not_applicable	
+FIN.24	RETURN	return	reissue original service entitlement	
+FIN.24	RETURN	return	convertible by recorded agreement	
+FIN.24	TASK.quote_permitted_benefit_disposition	transition	nonrestorable	
+FIN.24	WAIT.evidence	exception	on_unknown	
+FIN.24	WAIT.review	exception	on_conflict	
+FIN.24	WAIT.reconcile	exception	on_tool_error	
+FIN.24	WAIT.review	exception	on_not_applicable	
+FIN.21	RETURN	return	none	
+FIN.21	RETURN	return	separate line dispute	
+FIN.21	PAY.05	transition	same principal under chargeback	
+FIN.21	TASK.reconcile_concurrent_dispute_reserve	transition	unconfirmed provider reserve	
+FIN.21	WAIT.evidence	exception	on_unknown	
+FIN.21	WAIT.review	exception	on_conflict	
+FIN.21	WAIT.reconcile	exception	on_tool_error	
+FIN.21	WAIT.review	exception	on_not_applicable	
+FIN.23	PAY.08	call	source confirmed final credit	FIN.17
+FIN.23	FIN.01	transition	reversed credit	
+FIN.23	OPS.03	transition	pending credit	
+FIN.23	PAY.05	transition	amount under independent dispute	
+FIN.23	WAIT.evidence	exception	on_unknown	
+FIN.23	WAIT.review	exception	on_conflict	
+FIN.23	WAIT.reconcile	exception	on_tool_error	
+FIN.23	WAIT.review	exception	on_not_applicable	
+PAY.14	FIN.15	transition	provider cancels unearned charges	
+PAY.14	TASK.quote_separate_finance_charge_remedy	transition	charges remain and merchant promised reimbursement	
+PAY.14	TASK.reconcile_installment_charges	transition	provider schedule unresolved	
+PAY.14	FIN.15	transition	interest free plan	
+PAY.14	WAIT.evidence	exception	on_unknown	
+PAY.14	WAIT.review	exception	on_conflict	
+PAY.14	WAIT.reconcile	exception	on_tool_error	
+PAY.14	WAIT.review	exception	on_not_applicable	
+MKT.11	RETURN	return	restore with minimum remaining validity	
+MKT.11	RETURN	return	original expiry still sufficient	
+MKT.11	TASK.obtain_equivalent_benefit_remedy	transition	merchant no longer accepts coupon	
+MKT.11	RETURN	return	buyer chooses permitted points equivalent	
+MKT.11	WAIT.evidence	exception	on_unknown	
+MKT.11	WAIT.review	exception	on_conflict	
+MKT.11	WAIT.reconcile	exception	on_tool_error	
+MKT.11	WAIT.review	exception	on_not_applicable	
+BIZ.11	RETURN	return	no prior tax credit	
+BIZ.11	TASK.reconcile_residual_tax_ceiling	transition	partial prior tax credit	
+BIZ.11	FIN.25	transition	original tax fully reversed	
+BIZ.11	TASK.reconcile_issued_tax_documents	transition	conflicting tax credit	
+BIZ.11	WAIT.evidence	exception	on_unknown	
+BIZ.11	WAIT.review	exception	on_conflict	
+BIZ.11	WAIT.reconcile	exception	on_tool_error	
+BIZ.11	WAIT.review	exception	on_not_applicable	
+FIN.25	FIN.08	transition	principal and freight remain	
+FIN.25	SAFE.03	transition	entire entitlement exhausted	
+FIN.25	EV.06	transition	buyer contests adjustment	
+FIN.25	WAIT.evidence	exception	on_unknown	
+FIN.25	WAIT.review	exception	on_conflict	
+FIN.25	WAIT.reconcile	exception	on_tool_error	
+FIN.25	WAIT.review	exception	on_not_applicable	
+PAY.15	FIN.20	transition	same purchasing entity	
+PAY.15	FIN.10	transition	verified legal successor	
+PAY.15	IN.06	call	gift recipient owns separate wallet	FIN.10
+PAY.15	TASK.resolve_stored_value_recipient	transition	instrument ownership disputed	
+PAY.15	WAIT.evidence	exception	on_unknown	
+PAY.15	WAIT.review	exception	on_conflict	
+PAY.15	WAIT.reconcile	exception	on_tool_error	
+PAY.15	WAIT.review	exception	on_not_applicable	
+BIZ.09	IN.04	continuation	Return to IN.04 when called by IN.02	
+IN.06	IN.04	continuation	Return to IN.04 when called by IN.03	
+FIN.01	EL.01	continuation	Return to EL.01 when called by IN.04	
+PAY.05	EL.01	continuation	Return to EL.01 when called by IN.04	
+PAY.05	EL.01	continuation	Return to EL.01 when called by IN.04	
+FIN.01	EL.01	continuation	Return to EL.01 when called by IN.04	
+BIZ.09	ACC.09	continuation	Return to ACC.09 when called by ACC.06	
+BIZ.02	EL.02	continuation	Return to EL.02 when called by EL.01	
+FIN.01	EL.02	continuation	Return to EL.02 when called by EL.01	
+PAY.05	EL.02	continuation	Return to EL.02 when called by EL.01	
+BIZ.02	EL.06	continuation	Return to EL.06 when called by EL.02	
+FIN.01	EL.06	continuation	Return to EL.06 when called by EL.02	
+PAY.05	EL.06	continuation	Return to EL.06 when called by EL.02	
+EL.09	EL.08	continuation	Return to EL.08 when called by EL.04	
+BIZ.02	EV.05	continuation	Return to EV.05 when called by EL.07	
+FIN.01	EV.05	continuation	Return to EV.05 when called by EL.07	
+PAY.05	EV.05	continuation	Return to EV.05 when called by EL.07	
+REP.06	EV.03	continuation	Return to EV.03 when called by EV.02	
+EL.11	REP.01	continuation	Return to REP.01 when called by EV.04	
+EV.10	REP.01	continuation	Return to REP.01 when called by EV.04	
+FIN.01	REP.01	continuation	Return to REP.01 when called by EV.04	
+PAY.05	REP.01	continuation	Return to REP.01 when called by EV.04	
+EV.07	REP.02	continuation	Return to REP.02 when called by EV.05	
+FIN.01	REP.02	continuation	Return to REP.02 when called by EV.05	
+PAY.05	REP.02	continuation	Return to REP.02 when called by EV.05	
+REV.10	REV.02	continuation	Return to REV.02 when called by REV.01	
+FIN.01	REV.02	continuation	Return to REV.02 when called by REV.01	
+PAY.05	REV.02	continuation	Return to REV.02 when called by REV.01	
+BIZ.03	REV.08	continuation	Return to REV.08 when called by REV.02	
+BIZ.03	REV.08	continuation	Return to REV.08 when called by REV.02	
+REV.09	REV.11	continuation	Return to REV.11 when called by REV.03	
+LOG.09	REV.06	continuation	Return to REV.06 when called by REV.05	
+WH.09	WH.02	continuation	Return to WH.02 when called by WH.01	
+REP.06	WH.04	continuation	Return to WH.04 when called by WH.03	
+LOG.10	WH.08	continuation	Return to WH.08 when called by WH.05	
+EV.09	WH.06	continuation	Return to WH.06 when called by WH.08	
+FIN.01	WH.06	continuation	Return to WH.06 when called by WH.08	
+PAY.05	WH.06	continuation	Return to WH.06 when called by WH.08	
+MKT.11	FIN.05	continuation	Return to FIN.05 when called by FIN.04	
+BIZ.11	FIN.08	continuation	Return to FIN.08 when called by FIN.06	
+FIN.01	FIN.08	continuation	Return to FIN.08 when called by FIN.06	
+PAY.05	FIN.08	continuation	Return to FIN.08 when called by FIN.06	
+PAY.13	FIN.16	continuation	Return to FIN.16 when called by FIN.09	
+FIN.24	FIN.16	continuation	Return to FIN.16 when called by FIN.09	
+PAY.07	FIN.15	continuation	Return to FIN.15 when called by FIN.09	
+PAY.05	FIN.15	continuation	Return to FIN.15 when called by FIN.09	
+FIN.01	FIN.15	continuation	Return to FIN.15 when called by FIN.09	
+FIN.21	FIN.23	continuation	Return to FIN.23 when called by FIN.16	
+PAY.05	FIN.23	continuation	Return to FIN.23 when called by FIN.16	
+FIN.01	FIN.23	continuation	Return to FIN.23 when called by FIN.16	
+PAY.07	PAY.14	continuation	Return to PAY.14 when called by FIN.17	
+PAY.09	PAY.15	continuation	Return to PAY.15 when called by FIN.15	
+PAY.10	BIZ.04	continuation	Return to BIZ.04 when called by FIN.12	
+FIN.01	BIZ.04	continuation	Return to BIZ.04 when called by FIN.12	
+PAY.05	BIZ.04	continuation	Return to BIZ.04 when called by FIN.12	
+PAY.05	FIN.11	continuation	Return to FIN.11 when called by FIN.12	
+FIN.01	FIN.11	continuation	Return to FIN.11 when called by FIN.12	
+BIZ.10	BIZ.06	continuation	Return to BIZ.06 when called by BIZ.05	
+PAY.11	FIN.18	continuation	Return to FIN.18 when called by FIN.20	
+PAY.12	FIN.18	continuation	Return to FIN.18 when called by FIN.20	
+PAY.11	FIN.18	continuation	Return to FIN.18 when called by FIN.20	
+PAY.12	FIN.18	continuation	Return to FIN.18 when called by FIN.20	
+BIZ.02	EV.01	continuation	Return to EV.01 when called by EV.08	
+FIN.01	EV.01	continuation	Return to EV.01 when called by EV.08	
+PAY.05	EV.01	continuation	Return to EV.01 when called by EV.08	
+PAY.08	FIN.17	continuation	Return to FIN.17 when called by FIN.23	
+IN.06	FIN.10	continuation	Return to FIN.10 when called by PAY.15	

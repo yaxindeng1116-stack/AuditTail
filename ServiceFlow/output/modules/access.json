@@ -1,0 +1,1265 @@
+{
+  "version": "3.0.0",
+  "id": "access",
+  "entry": "IN.01",
+  "owner": "Transaction service",
+  "nodes": [
+    {
+      "id": "TASK.service_design_triage",
+      "module": "access",
+      "type": "work_item",
+      "title": "service design triage",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign service design triage to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "IN.01",
+      "module": "access",
+      "type": "decision",
+      "title": "Which service record owns the requested outcome?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which service record owns the requested outcome?",
+      "required_observations": [
+        "state_in_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_in_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_in_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "catalog consultation",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "catalog consultation"
+          },
+          "kind": "transition",
+          "target": "CAT.01",
+          "effect": "Apply \"catalog consultation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "account operation",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "account operation"
+          },
+          "kind": "transition",
+          "target": "ACC.01",
+          "effect": "Apply \"account operation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "price or benefit",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "price or benefit"
+          },
+          "kind": "transition",
+          "target": "MKT.01",
+          "effect": "Apply \"price or benefit\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "order amendment",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "order amendment"
+          },
+          "kind": "transition",
+          "target": "ORD.01",
+          "effect": "Apply \"order amendment\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "payment incident",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "payment incident"
+          },
+          "kind": "transition",
+          "target": "PAY.01",
+          "effect": "Apply \"payment incident\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "parcel investigation",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "parcel investigation"
+          },
+          "kind": "transition",
+          "target": "LOG.01",
+          "effect": "Apply \"parcel investigation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "return or repair",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "return or repair"
+          },
+          "kind": "transition",
+          "target": "IN.02",
+          "effect": "Identify the return workflow."
+        },
+        {
+          "outcome": "existing return shipment",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "existing return shipment"
+          },
+          "kind": "transition",
+          "target": "REV.01",
+          "effect": "Apply \"existing return shipment\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "warehouse discrepancy",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "warehouse discrepancy"
+          },
+          "kind": "transition",
+          "target": "WH.01",
+          "effect": "Apply \"warehouse discrepancy\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "refund trace",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "refund trace"
+          },
+          "kind": "transition",
+          "target": "FIN.11",
+          "effect": "Apply \"refund trace\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "enterprise billing",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "enterprise billing"
+          },
+          "kind": "transition",
+          "target": "BIZ.04",
+          "effect": "Apply \"enterprise billing\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "complaint or privacy",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "complaint or privacy"
+          },
+          "kind": "transition",
+          "target": "SAFE.01",
+          "effect": "Apply \"complaint or privacy\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "overdue case",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "overdue case"
+          },
+          "kind": "transition",
+          "target": "OPS.01",
+          "effect": "Apply \"overdue case\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "multiple commitments",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "multiple commitments"
+          },
+          "kind": "transition",
+          "target": "IN.05",
+          "effect": "Apply \"multiple commitments\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unclassified",
+          "guard": {
+            "field": "state_in_01",
+            "equals": "unclassified"
+          },
+          "kind": "transition",
+          "target": "TASK.service_design_triage",
+          "effect": "service design triage"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.verify_account_possession",
+      "module": "access",
+      "type": "work_item",
+      "title": "verify account possession",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign verify account possession to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "IN.02",
+      "module": "access",
+      "type": "decision",
+      "title": "Who is exercising the return right for this line?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Who is exercising the return right for this line?",
+      "required_observations": [
+        "state_in_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_in_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_in_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "buyer",
+          "guard": {
+            "field": "state_in_02",
+            "equals": "buyer"
+          },
+          "kind": "transition",
+          "target": "IN.04",
+          "effect": "Apply \"buyer\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "gift recipient",
+          "guard": {
+            "field": "state_in_02",
+            "equals": "gift recipient"
+          },
+          "kind": "transition",
+          "target": "IN.03",
+          "effect": "Limit disclosure to delivery and documented gift-return rights."
+        },
+        {
+          "outcome": "enterprise delegate",
+          "guard": {
+            "field": "state_in_02",
+            "equals": "enterprise delegate"
+          },
+          "kind": "call",
+          "target": "BIZ.01",
+          "resume": "IN.04",
+          "effect": "Determine whose grant may authorize a return."
+        },
+        {
+          "outcome": "unverified claimant",
+          "guard": {
+            "field": "state_in_02",
+            "equals": "unverified claimant"
+          },
+          "kind": "transition",
+          "target": "TASK.verify_account_possession",
+          "effect": "verify account possession"
+        },
+        {
+          "outcome": "delegated consumer",
+          "guard": {
+            "field": "state_in_02",
+            "equals": "delegated consumer"
+          },
+          "kind": "transition",
+          "target": "IN.03",
+          "effect": "Read the principal's grant and restrict action to its scope."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.disclose_scoped_status",
+      "module": "access",
+      "type": "outcome",
+      "title": "disclose scoped status",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "disclose scoped status",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.obtain_payer_mandate",
+      "module": "access",
+      "type": "work_item",
+      "title": "obtain payer mandate",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain payer mandate to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.renew_scoped_mandate",
+      "module": "access",
+      "type": "work_item",
+      "title": "renew scoped mandate",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign renew scoped mandate to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "IN.03",
+      "module": "access",
+      "type": "decision",
+      "title": "What does the delegation allow for this line?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What does the delegation allow for this line?",
+      "required_observations": [
+        "state_in_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_in_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_in_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "read only",
+          "guard": {
+            "field": "state_in_03",
+            "equals": "read only"
+          },
+          "kind": "transition",
+          "target": "DONE.disclose_scoped_status",
+          "effect": "disclose scoped status"
+        },
+        {
+          "outcome": "return within quantity",
+          "guard": {
+            "field": "state_in_03",
+            "equals": "return within quantity"
+          },
+          "kind": "call",
+          "target": "IN.06",
+          "resume": "IN.04",
+          "effect": "Apply \"return within quantity\" as the basis for delegation and subsequent resumption"
+        },
+        {
+          "outcome": "money to another recipient",
+          "guard": {
+            "field": "state_in_03",
+            "equals": "money to another recipient"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_payer_mandate",
+          "effect": "obtain payer mandate"
+        },
+        {
+          "outcome": "expired",
+          "guard": {
+            "field": "state_in_03",
+            "equals": "expired"
+          },
+          "kind": "transition",
+          "target": "TASK.renew_scoped_mandate",
+          "effect": "renew scoped mandate"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": null
+    },
+    {
+      "id": "IN.04",
+      "module": "access",
+      "type": "decision",
+      "title": "Which case currently controls the affected entitlement?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which case currently controls the affected entitlement?",
+      "required_observations": [
+        "state_in_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_in_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_in_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "new claim",
+          "guard": {
+            "field": "state_in_04",
+            "equals": "new claim"
+          },
+          "kind": "transition",
+          "target": "EL.01",
+          "effect": "Apply \"new claim\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "closed price concession",
+          "guard": {
+            "field": "state_in_04",
+            "equals": "closed price concession"
+          },
+          "kind": "call",
+          "target": "FIN.01",
+          "resume": "EL.01",
+          "effect": "Reopen entitlement accounting instead of creating a competing full claim."
+        },
+        {
+          "outcome": "existing active return",
+          "guard": {
+            "field": "state_in_04",
+            "equals": "existing active return"
+          },
+          "kind": "transition",
+          "target": "OPS.02",
+          "effect": "Apply \"existing active return\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "overlapping dispute",
+          "guard": {
+            "field": "state_in_04",
+            "equals": "overlapping dispute"
+          },
+          "kind": "call",
+          "target": "PAY.05",
+          "resume": "EL.01",
+          "effect": "Apply \"overlapping dispute\" as the basis for delegation and subsequent resumption"
+        },
+        {
+          "outcome": "settled full remedy",
+          "guard": {
+            "field": "state_in_04",
+            "equals": "settled full remedy"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"settled full remedy\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.open_separately_owned_child_cases",
+      "module": "access",
+      "type": "work_item",
+      "title": "open separately owned child cases",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign open separately owned child cases to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "IN.05",
+      "module": "access",
+      "type": "decision",
+      "title": "How do the requested outcomes depend on one another?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How do the requested outcomes depend on one another?",
+      "required_observations": [
+        "state_in_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_in_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_in_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "same entitlement",
+          "guard": {
+            "field": "state_in_05",
+            "equals": "same entitlement"
+          },
+          "kind": "transition",
+          "target": "IN.04",
+          "effect": "Apply \"same entitlement\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "independent obligations",
+          "guard": {
+            "field": "state_in_05",
+            "equals": "independent obligations"
+          },
+          "kind": "transition",
+          "target": "TASK.open_separately_owned_child_cases",
+          "effect": "open separately owned child cases"
+        },
+        {
+          "outcome": "credible safety incident",
+          "guard": {
+            "field": "state_in_05",
+            "equals": "credible safety incident"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"credible safety incident\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "disputed prior decision",
+          "guard": {
+            "field": "state_in_05",
+            "equals": "disputed prior decision"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"disputed prior decision\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_payer_instruction",
+      "module": "access",
+      "type": "work_item",
+      "title": "obtain payer instruction",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain payer instruction to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "IN.06",
+      "module": "access",
+      "type": "decision",
+      "title": "Which financial rights accompany the delegate's return mandate?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which financial rights accompany the delegate's return mandate?",
+      "required_observations": [
+        "state_in_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_in_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_in_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Transaction service",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "original payer only",
+          "guard": {
+            "field": "state_in_06",
+            "equals": "original payer only"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Pin the funding destination to the original payer."
+        },
+        {
+          "outcome": "approved corporate instrument",
+          "guard": {
+            "field": "state_in_06",
+            "equals": "approved corporate instrument"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Carry the approved corporate destination and its authorizing reference."
+        },
+        {
+          "outcome": "collection only",
+          "guard": {
+            "field": "state_in_06",
+            "equals": "collection only"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_payer_instruction",
+          "effect": "obtain payer instruction"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-02",
+        "HR-04"
+      ],
+      "policy_id": "POL-ACCESS",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "CAT.01",
+      "kind": "transition",
+      "label": "catalog consultation"
+    },
+    {
+      "from": "IN.01",
+      "to": "ACC.01",
+      "kind": "transition",
+      "label": "account operation"
+    },
+    {
+      "from": "IN.01",
+      "to": "MKT.01",
+      "kind": "transition",
+      "label": "price or benefit"
+    },
+    {
+      "from": "IN.01",
+      "to": "ORD.01",
+      "kind": "transition",
+      "label": "order amendment"
+    },
+    {
+      "from": "IN.01",
+      "to": "PAY.01",
+      "kind": "transition",
+      "label": "payment incident"
+    },
+    {
+      "from": "IN.01",
+      "to": "LOG.01",
+      "kind": "transition",
+      "label": "parcel investigation"
+    },
+    {
+      "from": "IN.01",
+      "to": "IN.02",
+      "kind": "transition",
+      "label": "return or repair"
+    },
+    {
+      "from": "IN.01",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "existing return shipment"
+    },
+    {
+      "from": "IN.01",
+      "to": "WH.01",
+      "kind": "transition",
+      "label": "warehouse discrepancy"
+    },
+    {
+      "from": "IN.01",
+      "to": "FIN.11",
+      "kind": "transition",
+      "label": "refund trace"
+    },
+    {
+      "from": "IN.01",
+      "to": "BIZ.04",
+      "kind": "transition",
+      "label": "enterprise billing"
+    },
+    {
+      "from": "IN.01",
+      "to": "SAFE.01",
+      "kind": "transition",
+      "label": "complaint or privacy"
+    },
+    {
+      "from": "IN.01",
+      "to": "OPS.01",
+      "kind": "transition",
+      "label": "overdue case"
+    },
+    {
+      "from": "IN.01",
+      "to": "IN.05",
+      "kind": "transition",
+      "label": "multiple commitments"
+    },
+    {
+      "from": "IN.01",
+      "to": "TASK.service_design_triage",
+      "kind": "transition",
+      "label": "unclassified"
+    },
+    {
+      "from": "IN.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "IN.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "IN.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "IN.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "IN.02",
+      "to": "IN.04",
+      "kind": "transition",
+      "label": "buyer"
+    },
+    {
+      "from": "IN.02",
+      "to": "IN.03",
+      "kind": "transition",
+      "label": "gift recipient"
+    },
+    {
+      "from": "IN.02",
+      "to": "BIZ.01",
+      "kind": "call",
+      "label": "enterprise delegate",
+      "resume": "IN.04"
+    },
+    {
+      "from": "IN.02",
+      "to": "TASK.verify_account_possession",
+      "kind": "transition",
+      "label": "unverified claimant"
+    },
+    {
+      "from": "IN.02",
+      "to": "IN.03",
+      "kind": "transition",
+      "label": "delegated consumer"
+    },
+    {
+      "from": "IN.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "IN.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "IN.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "IN.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "IN.03",
+      "to": "DONE.disclose_scoped_status",
+      "kind": "transition",
+      "label": "read only"
+    },
+    {
+      "from": "IN.03",
+      "to": "IN.06",
+      "kind": "call",
+      "label": "return within quantity",
+      "resume": "IN.04"
+    },
+    {
+      "from": "IN.03",
+      "to": "TASK.obtain_payer_mandate",
+      "kind": "transition",
+      "label": "money to another recipient"
+    },
+    {
+      "from": "IN.03",
+      "to": "TASK.renew_scoped_mandate",
+      "kind": "transition",
+      "label": "expired"
+    },
+    {
+      "from": "IN.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "IN.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "IN.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "IN.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "IN.04",
+      "to": "EL.01",
+      "kind": "transition",
+      "label": "new claim"
+    },
+    {
+      "from": "IN.04",
+      "to": "FIN.01",
+      "kind": "call",
+      "label": "closed price concession",
+      "resume": "EL.01"
+    },
+    {
+      "from": "IN.04",
+      "to": "OPS.02",
+      "kind": "transition",
+      "label": "existing active return"
+    },
+    {
+      "from": "IN.04",
+      "to": "PAY.05",
+      "kind": "call",
+      "label": "overlapping dispute",
+      "resume": "EL.01"
+    },
+    {
+      "from": "IN.04",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "settled full remedy"
+    },
+    {
+      "from": "IN.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "IN.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "IN.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "IN.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "IN.05",
+      "to": "IN.04",
+      "kind": "transition",
+      "label": "same entitlement"
+    },
+    {
+      "from": "IN.05",
+      "to": "TASK.open_separately_owned_child_cases",
+      "kind": "transition",
+      "label": "independent obligations"
+    },
+    {
+      "from": "IN.05",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "credible safety incident"
+    },
+    {
+      "from": "IN.05",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "disputed prior decision"
+    },
+    {
+      "from": "IN.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "IN.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "IN.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "IN.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "IN.03",
+      "kind": "transition",
+      "label": "scope unresolved"
+    },
+    {
+      "from": "IN.06",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "original payer only"
+    },
+    {
+      "from": "IN.06",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "approved corporate instrument"
+    },
+    {
+      "from": "IN.06",
+      "to": "TASK.obtain_payer_instruction",
+      "kind": "transition",
+      "label": "collection only"
+    },
+    {
+      "from": "IN.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "IN.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "IN.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "IN.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "PAY.15",
+      "to": "IN.06",
+      "kind": "call",
+      "label": "gift recipient owns separate wallet",
+      "resume": "FIN.10"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "IN.04",
+      "kind": "continuation",
+      "label": "Return to IN.04 when called by IN.02",
+      "caller": "IN.02"
+    },
+    {
+      "from": "IN.06",
+      "to": "IN.04",
+      "kind": "continuation",
+      "label": "Return to IN.04 when called by IN.03",
+      "caller": "IN.03"
+    },
+    {
+      "from": "IN.06",
+      "to": "FIN.10",
+      "kind": "continuation",
+      "label": "Return to FIN.10 when called by PAY.15",
+      "caller": "PAY.15"
+    }
+  ],
+  "policy": {
+    "id": "POL-ACCESS",
+    "version": "3.0.0",
+    "owner": "Transaction service",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "grant_hours": 24
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

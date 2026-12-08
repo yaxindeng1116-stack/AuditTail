@@ -1,0 +1,4188 @@
+[
+  {
+    "id": "IN.01",
+    "normal_outcomes": 15,
+    "next_nodes": 15,
+    "substantive_candidate": false,
+    "business_question": "Which service record owns the requested outcome?",
+    "routes": [
+      {
+        "value": "catalog consultation",
+        "next": "CAT.01"
+      },
+      {
+        "value": "account operation",
+        "next": "ACC.01"
+      },
+      {
+        "value": "price or benefit",
+        "next": "MKT.01"
+      },
+      {
+        "value": "order amendment",
+        "next": "ORD.01"
+      },
+      {
+        "value": "payment incident",
+        "next": "PAY.01"
+      },
+      {
+        "value": "parcel investigation",
+        "next": "LOG.01"
+      },
+      {
+        "value": "return or repair",
+        "next": "IN.02"
+      },
+      {
+        "value": "existing return shipment",
+        "next": "REV.01"
+      },
+      {
+        "value": "warehouse discrepancy",
+        "next": "WH.01"
+      },
+      {
+        "value": "refund trace",
+        "next": "FIN.11"
+      },
+      {
+        "value": "enterprise billing",
+        "next": "BIZ.04"
+      },
+      {
+        "value": "complaint or privacy",
+        "next": "SAFE.01"
+      },
+      {
+        "value": "overdue case",
+        "next": "OPS.01"
+      },
+      {
+        "value": "multiple commitments",
+        "next": "IN.05"
+      },
+      {
+        "value": "unclassified",
+        "next": "TASK.service_design_triage"
+      }
+    ]
+  },
+  {
+    "id": "IN.02",
+    "normal_outcomes": 5,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Who is exercising the return right for this line?",
+    "routes": [
+      {
+        "value": "buyer",
+        "next": "IN.04"
+      },
+      {
+        "value": "gift recipient",
+        "next": "IN.03"
+      },
+      {
+        "value": "enterprise delegate",
+        "next": "BIZ.01",
+        "after": "IN.04"
+      },
+      {
+        "value": "unverified claimant",
+        "next": "TASK.verify_account_possession"
+      },
+      {
+        "value": "delegated consumer",
+        "next": "IN.03"
+      }
+    ]
+  },
+  {
+    "id": "IN.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What does the delegation allow for this line?",
+    "routes": [
+      {
+        "value": "read only",
+        "next": "DONE.disclose_scoped_status"
+      },
+      {
+        "value": "return within quantity",
+        "next": "IN.06",
+        "after": "IN.04"
+      },
+      {
+        "value": "money to another recipient",
+        "next": "TASK.obtain_payer_mandate"
+      },
+      {
+        "value": "expired",
+        "next": "TASK.renew_scoped_mandate"
+      }
+    ]
+  },
+  {
+    "id": "IN.04",
+    "normal_outcomes": 5,
+    "next_nodes": 5,
+    "substantive_candidate": true,
+    "business_question": "Which case currently controls the affected entitlement?",
+    "routes": [
+      {
+        "value": "new claim",
+        "next": "EL.01"
+      },
+      {
+        "value": "closed price concession",
+        "next": "FIN.01",
+        "after": "EL.01"
+      },
+      {
+        "value": "existing active return",
+        "next": "OPS.02"
+      },
+      {
+        "value": "overlapping dispute",
+        "next": "PAY.05",
+        "after": "EL.01"
+      },
+      {
+        "value": "settled full remedy",
+        "next": "SAFE.03"
+      }
+    ]
+  },
+  {
+    "id": "IN.05",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": false,
+    "business_question": "How do the requested outcomes depend on one another?",
+    "routes": [
+      {
+        "value": "same entitlement",
+        "next": "IN.04"
+      },
+      {
+        "value": "independent obligations",
+        "next": "TASK.open_separately_owned_child_cases"
+      },
+      {
+        "value": "credible safety incident",
+        "next": "SAFE.02"
+      },
+      {
+        "value": "disputed prior decision",
+        "next": "SAFE.03"
+      }
+    ]
+  },
+  {
+    "id": "CAT.01",
+    "normal_outcomes": 7,
+    "next_nodes": 7,
+    "substantive_candidate": false,
+    "business_question": "Which promise must be established before purchase?",
+    "routes": [
+      {
+        "value": "technical fit",
+        "next": "CAT.02"
+      },
+      {
+        "value": "stock",
+        "next": "CAT.03"
+      },
+      {
+        "value": "destination",
+        "next": "CAT.04"
+      },
+      {
+        "value": "preorder",
+        "next": "CAT.05"
+      },
+      {
+        "value": "custom specification",
+        "next": "CAT.06"
+      },
+      {
+        "value": "digital territory",
+        "next": "CAT.07"
+      },
+      {
+        "value": "renewal price",
+        "next": "MKT.06"
+      }
+    ]
+  },
+  {
+    "id": "CAT.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What does the compatibility matrix establish?",
+    "routes": [
+      {
+        "value": "exact match",
+        "next": "DONE.confirm_documented_configuration"
+      },
+      {
+        "value": "adapter required",
+        "next": "CAT.08"
+      },
+      {
+        "value": "unsupported",
+        "next": "DONE.present_supported_variants"
+      },
+      {
+        "value": "inconclusive",
+        "next": "TASK.merchant_engineering_review"
+      }
+    ]
+  },
+  {
+    "id": "CAT.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which inventory pool can serve the destination?",
+    "routes": [
+      {
+        "value": "available",
+        "next": "CAT.04"
+      },
+      {
+        "value": "transferable",
+        "next": "TASK.quote_stock_transfer"
+      },
+      {
+        "value": "reserved",
+        "next": "CAT.05"
+      },
+      {
+        "value": "discontinued",
+        "next": "DONE.offer_remaining_alternatives"
+      }
+    ]
+  },
+  {
+    "id": "CAT.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What delivery service covers the requested site?",
+    "routes": [
+      {
+        "value": "standard",
+        "next": "DONE.quote_standard_window"
+      },
+      {
+        "value": "scheduled installation",
+        "next": "CAT.06"
+      },
+      {
+        "value": "restricted lane",
+        "next": "LOG.05"
+      },
+      {
+        "value": "outside network",
+        "next": "DONE.provide_eligible_pickup_sites"
+      }
+    ]
+  },
+  {
+    "id": "CAT.05",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What commitment is attached to the release allocation?",
+    "routes": [
+      {
+        "value": "firm allocation",
+        "next": "DONE.quote_reserved_release_date"
+      },
+      {
+        "value": "estimated batch",
+        "next": "DONE.quote_estimated_window"
+      },
+      {
+        "value": "waitlist",
+        "next": "TASK.register_availability_alert"
+      }
+    ]
+  },
+  {
+    "id": "CAT.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which component of the request changes the merchant promise?",
+    "routes": [
+      {
+        "value": "approved option",
+        "next": "DONE.quote_revision_and_lead_time"
+      },
+      {
+        "value": "bespoke fabrication",
+        "next": "TASK.obtain_merchant_specification"
+      },
+      {
+        "value": "installation service",
+        "next": "CAT.09"
+      }
+    ]
+  },
+  {
+    "id": "CAT.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What license can be activated in the requested region?",
+    "routes": [
+      {
+        "value": "permanent",
+        "next": "DONE.quote_perpetual_terms"
+      },
+      {
+        "value": "subscription",
+        "next": "MKT.06"
+      },
+      {
+        "value": "territory restricted",
+        "next": "DONE.offer_region_eligible_license"
+      }
+    ]
+  },
+  {
+    "id": "ACC.01",
+    "normal_outcomes": 8,
+    "next_nodes": 8,
+    "substantive_candidate": false,
+    "business_question": "Which identity lifecycle operation is being requested?",
+    "routes": [
+      {
+        "value": "sign in",
+        "next": "ACC.02"
+      },
+      {
+        "value": "recover lost factor",
+        "next": "ACC.03"
+      },
+      {
+        "value": "change binding",
+        "next": "ACC.04"
+      },
+      {
+        "value": "close account",
+        "next": "ACC.05"
+      },
+      {
+        "value": "transfer entitlement",
+        "next": "ACC.07"
+      },
+      {
+        "value": "suspected takeover",
+        "next": "SAFE.04"
+      },
+      {
+        "value": "correct identity data",
+        "next": "SAFE.05"
+      },
+      {
+        "value": "new registration",
+        "next": "ACC.08"
+      }
+    ]
+  },
+  {
+    "id": "ACC.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which authority controls sign-in for the identifier?",
+    "routes": [
+      {
+        "value": "enterprise federation",
+        "next": "TASK.refer_verified_organization_administrator"
+      },
+      {
+        "value": "local credential",
+        "next": "ACC.03"
+      },
+      {
+        "value": "unregistered",
+        "next": "ACC.08"
+      },
+      {
+        "value": "disabled for risk",
+        "next": "SAFE.04"
+      }
+    ]
+  },
+  {
+    "id": "ACC.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which recovery evidence is available now?",
+    "routes": [
+      {
+        "value": "enrolled factor",
+        "next": "DONE.issue_scoped_reset_challenge"
+      },
+      {
+        "value": "trusted active session",
+        "next": "ACC.04"
+      },
+      {
+        "value": "ongoing recovery",
+        "next": "OPS.02"
+      },
+      {
+        "value": "lost channels",
+        "next": "TASK.specialist_ownership_recovery"
+      }
+    ]
+  },
+  {
+    "id": "ACC.04",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What governs the requested factor replacement?",
+    "routes": [
+      {
+        "value": "verified step-up",
+        "next": "ACC.10"
+      },
+      {
+        "value": "recent recovery hold",
+        "next": "TASK.defer_binding_until_hold_expires"
+      },
+      {
+        "value": "compromise signal",
+        "next": "SAFE.04"
+      }
+    ]
+  },
+  {
+    "id": "ACC.05",
+    "normal_outcomes": 5,
+    "next_nodes": 5,
+    "substantive_candidate": true,
+    "business_question": "What obligation survives closure?",
+    "routes": [
+      {
+        "value": "open order",
+        "next": "ORD.08"
+      },
+      {
+        "value": "outstanding funds",
+        "next": "PAY.06"
+      },
+      {
+        "value": "sole enterprise owner",
+        "next": "ACC.06"
+      },
+      {
+        "value": "active subscription",
+        "next": "ACC.07"
+      },
+      {
+        "value": "clear",
+        "next": "ACC.11"
+      }
+    ]
+  },
+  {
+    "id": "ACC.06",
+    "normal_outcomes": 2,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "Who can assume the enterprise owner role?",
+    "routes": [
+      {
+        "value": "verified successor",
+        "next": "BIZ.01",
+        "after": "ACC.09"
+      },
+      {
+        "value": "no eligible successor",
+        "next": "TASK.request_organization_nomination"
+      }
+    ]
+  },
+  {
+    "id": "ACC.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What may happen to the active service entitlement?",
+    "routes": [
+      {
+        "value": "transfer permitted",
+        "next": "DONE.migrate_verified_entitlement"
+      },
+      {
+        "value": "cancel at renewal",
+        "next": "MKT.06"
+      },
+      {
+        "value": "nontransferable",
+        "next": "DONE.retain_original_ownership"
+      }
+    ]
+  },
+  {
+    "id": "ACC.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What is the status of this registration identifier?",
+    "routes": [
+      {
+        "value": "free",
+        "next": "DONE.create_verified_identity"
+      },
+      {
+        "value": "already bound",
+        "next": "ACC.02"
+      },
+      {
+        "value": "reserved organization domain",
+        "next": "TASK.request_enterprise_invitation"
+      }
+    ]
+  },
+  {
+    "id": "ACC.09",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Did the ownership transfer commit?",
+    "routes": [
+      {
+        "value": "confirmed",
+        "next": "ACC.05"
+      },
+      {
+        "value": "version conflict",
+        "next": "OPS.03"
+      },
+      {
+        "value": "pending acceptance",
+        "next": "TASK.await_successor_acceptance"
+      }
+    ]
+  },
+  {
+    "id": "MKT.01",
+    "normal_outcomes": 7,
+    "next_nodes": 7,
+    "substantive_candidate": false,
+    "business_question": "Which pricing mechanism is under dispute?",
+    "routes": [
+      {
+        "value": "coupon",
+        "next": "MKT.02"
+      },
+      {
+        "value": "offer combination",
+        "next": "MKT.03"
+      },
+      {
+        "value": "points",
+        "next": "MKT.04"
+      },
+      {
+        "value": "price protection",
+        "next": "MKT.05"
+      },
+      {
+        "value": "renewal benefit",
+        "next": "MKT.06"
+      },
+      {
+        "value": "gift",
+        "next": "MKT.07"
+      },
+      {
+        "value": "advertised price",
+        "next": "MKT.08"
+      }
+    ]
+  },
+  {
+    "id": "MKT.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "How did the coupon qualify at checkout?",
+    "routes": [
+      {
+        "value": "eligible",
+        "next": "MKT.03"
+      },
+      {
+        "value": "threshold missed",
+        "next": "DONE.explain_qualifying_spend"
+      },
+      {
+        "value": "merchant excluded",
+        "next": "DONE.explain_merchant_scope"
+      },
+      {
+        "value": "consumed elsewhere",
+        "next": "OPS.02"
+      }
+    ]
+  },
+  {
+    "id": "MKT.03",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which combination is permitted by the recorded offer terms?",
+    "routes": [
+      {
+        "value": "stackable",
+        "next": "DONE.quote_combined_discounts"
+      },
+      {
+        "value": "exclusive",
+        "next": "MKT.09"
+      },
+      {
+        "value": "bundle only",
+        "next": "MKT.07"
+      }
+    ]
+  },
+  {
+    "id": "MKT.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What kind of points entry is contested?",
+    "routes": [
+      {
+        "value": "expired",
+        "next": "DONE.explain_dated_expiry"
+      },
+      {
+        "value": "unvested",
+        "next": "TASK.await_vesting"
+      },
+      {
+        "value": "missing accrual",
+        "next": "TASK.reconcile_rewards_journal"
+      },
+      {
+        "value": "refund reversal",
+        "next": "FIN.05"
+      }
+    ]
+  },
+  {
+    "id": "MKT.05",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "How does the comparison offer differ?",
+    "routes": [
+      {
+        "value": "same SKU within window",
+        "next": "TASK.authorize_price_protection_credit"
+      },
+      {
+        "value": "outside window",
+        "next": "DONE.explain_dated_protection_limit"
+      },
+      {
+        "value": "different configuration",
+        "next": "CAT.02"
+      },
+      {
+        "value": "archived quote disputed",
+        "next": "MKT.08"
+      }
+    ]
+  },
+  {
+    "id": "MKT.06",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "How will the next subscription charge be determined?",
+    "routes": [
+      {
+        "value": "introductory rate expires",
+        "next": "DONE.disclose_renewal_price"
+      },
+      {
+        "value": "active fixed term",
+        "next": "DONE.confirm_fixed_renewal_terms"
+      },
+      {
+        "value": "cancel at term",
+        "next": "DONE.stop_future_renewal"
+      },
+      {
+        "value": "already captured",
+        "next": "MKT.10"
+      }
+    ]
+  },
+  {
+    "id": "MKT.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How does retained spend affect the attached gift right?",
+    "routes": [
+      {
+        "value": "threshold retained",
+        "next": "DONE.retain_gift"
+      },
+      {
+        "value": "gift due back",
+        "next": "REV.01"
+      },
+      {
+        "value": "agreed value adjustment",
+        "next": "FIN.02"
+      }
+    ]
+  },
+  {
+    "id": "MKT.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What does the sale-time listing establish?",
+    "routes": [
+      {
+        "value": "price commitment verified",
+        "next": "TASK.correct_order_price"
+      },
+      {
+        "value": "different period",
+        "next": "DONE.explain_effective_period"
+      },
+      {
+        "value": "conflicting archives",
+        "next": "OPS.04"
+      }
+    ]
+  },
+  {
+    "id": "ORD.01",
+    "normal_outcomes": 7,
+    "next_nodes": 7,
+    "substantive_candidate": false,
+    "business_question": "Which order event requires intervention?",
+    "routes": [
+      {
+        "value": "failed placement",
+        "next": "ORD.02"
+      },
+      {
+        "value": "partial cancellation",
+        "next": "ORD.03"
+      },
+      {
+        "value": "change destination",
+        "next": "ORD.04"
+      },
+      {
+        "value": "variant amendment",
+        "next": "ORD.05"
+      },
+      {
+        "value": "presale balance",
+        "next": "ORD.06"
+      },
+      {
+        "value": "short stock",
+        "next": "ORD.07"
+      },
+      {
+        "value": "closure dependency",
+        "next": "ORD.08"
+      }
+    ]
+  },
+  {
+    "id": "ORD.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What survived the interrupted checkout?",
+    "routes": [
+      {
+        "value": "capture without order",
+        "next": "PAY.03"
+      },
+      {
+        "value": "reservation only",
+        "next": "CAT.03"
+      },
+      {
+        "value": "order exists",
+        "next": "DONE.provide_verified_order_status"
+      },
+      {
+        "value": "no side effects",
+        "next": "DONE.offer_new_checkout"
+      }
+    ]
+  },
+  {
+    "id": "ORD.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Where is the requested quantity in warehouse release?",
+    "routes": [
+      {
+        "value": "unreleased",
+        "next": "DONE.cancel_authorized_quantity"
+      },
+      {
+        "value": "split allocation",
+        "next": "ORD.09"
+      },
+      {
+        "value": "already tendered",
+        "next": "LOG.02"
+      },
+      {
+        "value": "digital activation",
+        "next": "EL.05"
+      }
+    ]
+  },
+  {
+    "id": "ORD.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which routing change is still possible?",
+    "routes": [
+      {
+        "value": "before label lock",
+        "next": "DONE.update_verified_address"
+      },
+      {
+        "value": "carrier reroute",
+        "next": "LOG.11"
+      },
+      {
+        "value": "cross-border change",
+        "next": "LOG.05"
+      },
+      {
+        "value": "already delivered",
+        "next": "LOG.04"
+      }
+    ]
+  },
+  {
+    "id": "ORD.05",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Can the proposed variant use the original reservation?",
+    "routes": [
+      {
+        "value": "same price and stock",
+        "next": "DONE.swap_reserved_variant"
+      },
+      {
+        "value": "different price",
+        "next": "MKT.01"
+      },
+      {
+        "value": "unavailable",
+        "next": "ORD.07"
+      }
+    ]
+  },
+  {
+    "id": "ORD.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What is the balance collection status?",
+    "routes": [
+      {
+        "value": "payable now",
+        "next": "DONE.open_balance_checkout"
+      },
+      {
+        "value": "already captured",
+        "next": "PAY.02"
+      },
+      {
+        "value": "reservation expired",
+        "next": "CAT.05"
+      }
+    ]
+  },
+  {
+    "id": "ORD.07",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which supply alternative did the buyer accept?",
+    "routes": [
+      {
+        "value": "revised date",
+        "next": "DONE.retain_dated_backorder"
+      },
+      {
+        "value": "substitute",
+        "next": "ORD.05"
+      },
+      {
+        "value": "cancel",
+        "next": "ORD.03"
+      },
+      {
+        "value": "undecided",
+        "next": "TASK.await_buyer_selection"
+      }
+    ]
+  },
+  {
+    "id": "ORD.08",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What can be released independently?",
+    "routes": [
+      {
+        "value": "separate unshipped line",
+        "next": "ORD.03"
+      },
+      {
+        "value": "shared kit commitment",
+        "next": "EL.04"
+      },
+      {
+        "value": "open shipment",
+        "next": "LOG.01"
+      },
+      {
+        "value": "settled order",
+        "next": "DONE.confirm_order_obligation_discharged"
+      }
+    ]
+  },
+  {
+    "id": "PAY.01",
+    "normal_outcomes": 14,
+    "next_nodes": 13,
+    "substantive_candidate": false,
+    "business_question": "Which authoritative payment event is being reconciled?",
+    "routes": [
+      {
+        "value": "authorization open",
+        "next": "PAY.02"
+      },
+      {
+        "value": "authorization expired",
+        "next": "DONE.release_expired_hold"
+      },
+      {
+        "value": "capture posted",
+        "next": "PAY.03"
+      },
+      {
+        "value": "capture reversed",
+        "next": "DONE.reconcile_reversal"
+      },
+      {
+        "value": "duplicate captures",
+        "next": "PAY.04"
+      },
+      {
+        "value": "orphan capture",
+        "next": "PAY.03"
+      },
+      {
+        "value": "charge disputed",
+        "next": "PAY.05"
+      },
+      {
+        "value": "refund pending",
+        "next": "FIN.11"
+      },
+      {
+        "value": "refund rejected",
+        "next": "FIN.10"
+      },
+      {
+        "value": "installment adjustment",
+        "next": "PAY.07"
+      },
+      {
+        "value": "credit balance frozen",
+        "next": "PAY.06"
+      },
+      {
+        "value": "processor timeout",
+        "next": "OPS.03"
+      },
+      {
+        "value": "unrecognized charge",
+        "next": "SAFE.04"
+      },
+      {
+        "value": "partial settlement",
+        "next": "FIN.12"
+      }
+    ]
+  },
+  {
+    "id": "PAY.02",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What amount is still capturable?",
+    "routes": [
+      {
+        "value": "uncaptured",
+        "next": "DONE.void_eligible_authorization"
+      },
+      {
+        "value": "partial capture",
+        "next": "PAY.03"
+      },
+      {
+        "value": "fully captured",
+        "next": "PAY.04"
+      }
+    ]
+  },
+  {
+    "id": "PAY.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "How does the capture bind to the sales record?",
+    "routes": [
+      {
+        "value": "matched open order",
+        "next": "DONE.reconcile_linked_payment"
+      },
+      {
+        "value": "recoverable orphan",
+        "next": "TASK.restore_order_link"
+      },
+      {
+        "value": "orphan without fulfillment",
+        "next": "TASK.reverse_orphan_capture"
+      },
+      {
+        "value": "conflicting references",
+        "next": "OPS.04"
+      }
+    ]
+  },
+  {
+    "id": "PAY.04",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which postings represent separate economic charges?",
+    "routes": [
+      {
+        "value": "two captures one obligation",
+        "next": "TASK.recover_duplicate_principal"
+      },
+      {
+        "value": "hold plus capture",
+        "next": "DONE.explain_hold_release"
+      },
+      {
+        "value": "separate line obligations",
+        "next": "DONE.show_redacted_allocations"
+      }
+    ]
+  },
+  {
+    "id": "PAY.05",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which portion of the remedy is reserved by the external dispute?",
+    "routes": [
+      {
+        "value": "no active reserve",
+        "next": "RETURN"
+      },
+      {
+        "value": "partial unrelated reserve",
+        "next": "RETURN"
+      },
+      {
+        "value": "same principal reserved",
+        "next": "TASK.coordinate_with_dispute_owner"
+      },
+      {
+        "value": "processor conflict",
+        "next": "OPS.04"
+      }
+    ]
+  },
+  {
+    "id": "PAY.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What restriction applies to the original credit instrument?",
+    "routes": [
+      {
+        "value": "active wallet",
+        "next": "DONE.confirm_credit_availability"
+      },
+      {
+        "value": "closed wallet",
+        "next": "TASK.verify_successor_wallet"
+      },
+      {
+        "value": "restricted balance",
+        "next": "TASK.refer_credit_instrument_owner"
+      }
+    ]
+  },
+  {
+    "id": "PAY.07",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "How must a refund affect the installment plan?",
+    "routes": [
+      {
+        "value": "open installments",
+        "next": "RETURN"
+      },
+      {
+        "value": "plan paid off",
+        "next": "RETURN"
+      },
+      {
+        "value": "collector reconciliation",
+        "next": "TASK.obtain_installment_adjustment"
+      }
+    ]
+  },
+  {
+    "id": "LOG.01",
+    "normal_outcomes": 6,
+    "next_nodes": 6,
+    "substantive_candidate": false,
+    "business_question": "Which custody event is contested?",
+    "routes": [
+      {
+        "value": "not collected",
+        "next": "ORD.08"
+      },
+      {
+        "value": "in transit stall",
+        "next": "LOG.02"
+      },
+      {
+        "value": "customs hold",
+        "next": "LOG.05"
+      },
+      {
+        "value": "delivered but missing",
+        "next": "LOG.03"
+      },
+      {
+        "value": "damage",
+        "next": "LOG.06"
+      },
+      {
+        "value": "returned to sender",
+        "next": "LOG.07"
+      }
+    ]
+  },
+  {
+    "id": "LOG.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What can the carrier still do with this parcel?",
+    "routes": [
+      {
+        "value": "intercept possible",
+        "next": "TASK.book_intercept"
+      },
+      {
+        "value": "active movement",
+        "next": "DONE.quote_updated_transit_window"
+      },
+      {
+        "value": "stalled beyond SLA",
+        "next": "TASK.open_carrier_trace"
+      },
+      {
+        "value": "handed to last mile",
+        "next": "LOG.03"
+      }
+    ]
+  },
+  {
+    "id": "LOG.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Who took custody at the recorded delivery?",
+    "routes": [
+      {
+        "value": "authorized proxy",
+        "next": "DONE.provide_redacted_proxy_receipt"
+      },
+      {
+        "value": "unrecognized person",
+        "next": "LOG.04"
+      },
+      {
+        "value": "locker",
+        "next": "LOG.08"
+      },
+      {
+        "value": "no delivery evidence",
+        "next": "TASK.trace_missing_parcel"
+      }
+    ]
+  },
+  {
+    "id": "LOG.04",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Where was the shipment left relative to the agreed location?",
+    "routes": [
+      {
+        "value": "misdelivery",
+        "next": "TASK.recover_misdelivered_parcel"
+      },
+      {
+        "value": "agreed location",
+        "next": "SAFE.03"
+      },
+      {
+        "value": "ambiguous location",
+        "next": "TASK.request_redacted_carrier_evidence"
+      }
+    ]
+  },
+  {
+    "id": "LOG.05",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What blocks border release?",
+    "routes": [
+      {
+        "value": "missing buyer declaration",
+        "next": "TASK.request_scoped_customs_declaration"
+      },
+      {
+        "value": "restricted commodity",
+        "next": "REV.02"
+      },
+      {
+        "value": "unpaid approved duties",
+        "next": "TASK.issue_duty_settlement_options"
+      },
+      {
+        "value": "cleared",
+        "next": "LOG.02"
+      }
+    ]
+  },
+  {
+    "id": "LOG.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which damage evidence can establish transit liability?",
+    "routes": [
+      {
+        "value": "carrier exception scan",
+        "next": "EL.01"
+      },
+      {
+        "value": "sealed parcel images",
+        "next": "TASK.open_documented_outbound_damage_claim"
+      },
+      {
+        "value": "hazard present",
+        "next": "SAFE.02"
+      }
+    ]
+  },
+  {
+    "id": "LOG.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Why did the carrier return the parcel?",
+    "routes": [
+      {
+        "value": "bad address",
+        "next": "ORD.04"
+      },
+      {
+        "value": "refused delivery",
+        "next": "EL.01"
+      },
+      {
+        "value": "carrier routing failure",
+        "next": "TASK.arrange_merchant_reshipment"
+      }
+    ]
+  },
+  {
+    "id": "LOG.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What is the locker collection state?",
+    "routes": [
+      {
+        "value": "available",
+        "next": "DONE.provide_scoped_collection_instructions"
+      },
+      {
+        "value": "expired",
+        "next": "LOG.07"
+      },
+      {
+        "value": "opened without recipient",
+        "next": "LOG.04"
+      }
+    ]
+  },
+  {
+    "id": "EL.01",
+    "normal_outcomes": 7,
+    "next_nodes": 7,
+    "substantive_candidate": false,
+    "business_question": "Which entitlement covers the reported failure?",
+    "routes": [
+      {
+        "value": "quality claim",
+        "next": "EL.02"
+      },
+      {
+        "value": "wrong item",
+        "next": "EV.01"
+      },
+      {
+        "value": "missing quantity",
+        "next": "ORD.10"
+      },
+      {
+        "value": "discretionary return",
+        "next": "EL.03"
+      },
+      {
+        "value": "digital access",
+        "next": "EL.05"
+      },
+      {
+        "value": "safety recall",
+        "next": "SAFE.02"
+      },
+      {
+        "value": "service contract",
+        "next": "BIZ.02",
+        "after": "EL.02"
+      }
+    ]
+  },
+  {
+    "id": "EL.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which recorded coverage period governs this unit?",
+    "routes": [
+      {
+        "value": "merchant quality period",
+        "next": "EL.04"
+      },
+      {
+        "value": "extended enterprise warranty",
+        "next": "BIZ.02",
+        "after": "EL.06"
+      },
+      {
+        "value": "manufacturer only",
+        "next": "TASK.arrange_warranty_referral"
+      },
+      {
+        "value": "exception required",
+        "next": "EL.07"
+      }
+    ]
+  },
+  {
+    "id": "EL.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What is the discretionary return position?",
+    "routes": [
+      {
+        "value": "inside window",
+        "next": "EL.04"
+      },
+      {
+        "value": "late with defect",
+        "next": "EL.02"
+      },
+      {
+        "value": "customized or sealed exception",
+        "next": "EL.07"
+      },
+      {
+        "value": "late without alternate grounds",
+        "next": "SAFE.03"
+      }
+    ]
+  },
+  {
+    "id": "EL.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "How can the affected item be separated from its sales bundle?",
+    "routes": [
+      {
+        "value": "independently priced line",
+        "next": "EV.01"
+      },
+      {
+        "value": "allocated component",
+        "next": "EL.09",
+        "after": "EL.08"
+      },
+      {
+        "value": "inseparable kit",
+        "next": "EV.05"
+      },
+      {
+        "value": "promotional gift",
+        "next": "MKT.07"
+      }
+    ]
+  },
+  {
+    "id": "EL.05",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What digital performance has occurred?",
+    "routes": [
+      {
+        "value": "unused license",
+        "next": "EV.05"
+      },
+      {
+        "value": "partial service delivered",
+        "next": "EL.10"
+      },
+      {
+        "value": "activation failed",
+        "next": "TASK.restore_access_or_offer_remedy"
+      },
+      {
+        "value": "consumed and disputed",
+        "next": "SAFE.03"
+      }
+    ]
+  },
+  {
+    "id": "EL.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which party must fund the covered service under the contract?",
+    "routes": [
+      {
+        "value": "merchant administered",
+        "next": "EL.04"
+      },
+      {
+        "value": "third party warranty",
+        "next": "TASK.obtain_warranty_authorization"
+      },
+      {
+        "value": "split liability",
+        "next": "EV.04"
+      }
+    ]
+  },
+  {
+    "id": "EL.07",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which alternate ground supports an exception?",
+    "routes": [
+      {
+        "value": "verified fault",
+        "next": "EV.01"
+      },
+      {
+        "value": "documented seller promise",
+        "next": "BIZ.02",
+        "after": "EV.05"
+      },
+      {
+        "value": "discretionary approval",
+        "next": "TASK.obtain_exception_owner_decision"
+      },
+      {
+        "value": "none",
+        "next": "SAFE.03"
+      }
+    ]
+  },
+  {
+    "id": "EL.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which right remains with the retained kit components?",
+    "routes": [
+      {
+        "value": "independent residual warranty",
+        "next": "EV.01"
+      },
+      {
+        "value": "whole-kit warranty only",
+        "next": "EV.05"
+      },
+      {
+        "value": "linked accessory required",
+        "next": "EV.08"
+      }
+    ]
+  },
+  {
+    "id": "EV.01",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which evidence can establish the reported condition safely?",
+    "routes": [
+      {
+        "value": "sufficient verified record",
+        "next": "EV.03"
+      },
+      {
+        "value": "alternative diagnostics",
+        "next": "EV.02"
+      },
+      {
+        "value": "physical inspection needed",
+        "next": "EV.05"
+      },
+      {
+        "value": "unsafe to reproduce",
+        "next": "SAFE.02"
+      }
+    ]
+  },
+  {
+    "id": "EV.02",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How does the diagnostic record identify the affected unit?",
+    "routes": [
+      {
+        "value": "serialized repair history",
+        "next": "REP.06",
+        "after": "EV.03"
+      },
+      {
+        "value": "lot-level match only",
+        "next": "TASK.request_serial_or_safe_inspection"
+      },
+      {
+        "value": "unrelated model",
+        "next": "TASK.obtain_alternative_evidence"
+      }
+    ]
+  },
+  {
+    "id": "EV.03",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How do the independent condition records agree?",
+    "routes": [
+      {
+        "value": "consistent",
+        "next": "EV.04"
+      },
+      {
+        "value": "material conflict",
+        "next": "TASK.independent_evidence_review"
+      },
+      {
+        "value": "limited observation",
+        "next": "EV.05"
+      }
+    ]
+  },
+  {
+    "id": "EV.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What responsibility follows from the available evidence?",
+    "routes": [
+      {
+        "value": "seller quality defect",
+        "next": "EL.11",
+        "after": "REP.01"
+      },
+      {
+        "value": "carrier damage",
+        "next": "LOG.06"
+      },
+      {
+        "value": "buyer-caused damage",
+        "next": "REP.03"
+      },
+      {
+        "value": "liability unresolved",
+        "next": "EV.05"
+      }
+    ]
+  },
+  {
+    "id": "EV.05",
+    "normal_outcomes": 6,
+    "next_nodes": 6,
+    "substantive_candidate": true,
+    "business_question": "Which remedy has the authorized buyer selected?",
+    "routes": [
+      {
+        "value": "return for refund",
+        "next": "REV.01"
+      },
+      {
+        "value": "exchange",
+        "next": "EV.07",
+        "after": "REP.02"
+      },
+      {
+        "value": "paid repair",
+        "next": "REP.03"
+      },
+      {
+        "value": "partial allowance",
+        "next": "FIN.02"
+      },
+      {
+        "value": "declined",
+        "next": "TASK.retain_unresolved_offer"
+      },
+      {
+        "value": "proposed change",
+        "next": "EV.06"
+      }
+    ]
+  },
+  {
+    "id": "EV.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Does the revised offer preserve the previously accepted obligations?",
+    "routes": [
+      {
+        "value": "price change",
+        "next": "TASK.request_explicit_revised_consent"
+      },
+      {
+        "value": "delivery date only",
+        "next": "ORD.07"
+      },
+      {
+        "value": "same accepted terms",
+        "next": "REV.01"
+      }
+    ]
+  },
+  {
+    "id": "REV.01",
+    "normal_outcomes": 5,
+    "next_nodes": 5,
+    "substantive_candidate": true,
+    "business_question": "Which reverse network can carry the authorized unit?",
+    "routes": [
+      {
+        "value": "domestic prepaid",
+        "next": "REV.03"
+      },
+      {
+        "value": "cross-border merchant lane",
+        "next": "REV.10",
+        "after": "REV.02"
+      },
+      {
+        "value": "special handling",
+        "next": "SAFE.02"
+      },
+      {
+        "value": "local disposal only",
+        "next": "WH.07"
+      },
+      {
+        "value": "self-ship exception",
+        "next": "REV.07"
+      }
+    ]
+  },
+  {
+    "id": "REV.02",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What border treatment applies to the returning commodity?",
+    "routes": [
+      {
+        "value": "returned goods relief",
+        "next": "BIZ.03",
+        "after": "REV.08"
+      },
+      {
+        "value": "ordinary import",
+        "next": "REV.03"
+      },
+      {
+        "value": "restricted movement",
+        "next": "TASK.obtain_specialist_route"
+      },
+      {
+        "value": "missing importer authority",
+        "next": "BIZ.03",
+        "after": "REV.08"
+      }
+    ]
+  },
+  {
+    "id": "REV.08",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What establishes eligibility for reimport relief?",
+    "routes": [
+      {
+        "value": "original export reference",
+        "next": "REV.03"
+      },
+      {
+        "value": "broker-certified substitute",
+        "next": "REV.03"
+      },
+      {
+        "value": "unmatched export",
+        "next": "TASK.hold_for_customs_broker"
+      }
+    ]
+  },
+  {
+    "id": "REV.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What packaging is suitable for the selected carrier lane?",
+    "routes": [
+      {
+        "value": "original compliant packaging",
+        "next": "REV.09",
+        "after": "REV.11"
+      },
+      {
+        "value": "merchant supplies pack",
+        "next": "TASK.dispatch_return_packaging"
+      },
+      {
+        "value": "hazard classification",
+        "next": "SAFE.02"
+      },
+      {
+        "value": "oversize crate",
+        "next": "REV.07"
+      }
+    ]
+  },
+  {
+    "id": "REV.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Who bears approved reverse freight under the accepted cause?",
+    "routes": [
+      {
+        "value": "merchant pays carrier",
+        "next": "REV.05"
+      },
+      {
+        "value": "buyer prepaid reimbursable",
+        "next": "REV.07"
+      },
+      {
+        "value": "buyer pays disclosed fee",
+        "next": "EV.06"
+      },
+      {
+        "value": "disputed payer",
+        "next": "EV.04"
+      }
+    ]
+  },
+  {
+    "id": "REV.05",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How will custody transfer at the return origin?",
+    "routes": [
+      {
+        "value": "scheduled pickup",
+        "next": "LOG.09",
+        "after": "REV.06"
+      },
+      {
+        "value": "approved dropoff",
+        "next": "REV.06"
+      },
+      {
+        "value": "pickup inaccessible",
+        "next": "REV.07"
+      }
+    ]
+  },
+  {
+    "id": "REV.06",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which carrier event now controls the return?",
+    "routes": [
+      {
+        "value": "verified acceptance",
+        "next": "WH.01"
+      },
+      {
+        "value": "pickup missed",
+        "next": "TASK.rebook_agreed_pickup"
+      },
+      {
+        "value": "rejected packaging",
+        "next": "REV.03"
+      },
+      {
+        "value": "lost in transit",
+        "next": "LOG.02"
+      }
+    ]
+  },
+  {
+    "id": "REV.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What alternative handoff can the program fund?",
+    "routes": [
+      {
+        "value": "capped self shipping",
+        "next": "REV.06"
+      },
+      {
+        "value": "special collection",
+        "next": "REV.05"
+      },
+      {
+        "value": "unapproved carrier",
+        "next": "TASK.quote_permitted_alternatives"
+      }
+    ]
+  },
+  {
+    "id": "WH.01",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How is the received parcel matched to a return authorization?",
+    "routes": [
+      {
+        "value": "authorization and item agree",
+        "next": "WH.09",
+        "after": "WH.02"
+      },
+      {
+        "value": "multiple open authorizations",
+        "next": "TASK.resolve_receipt_binding"
+      },
+      {
+        "value": "unannounced parcel",
+        "next": "TASK.quarantine_unmatched_return"
+      }
+    ]
+  },
+  {
+    "id": "WH.02",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What quantity can the receipt discharge?",
+    "routes": [
+      {
+        "value": "authorized quantity received",
+        "next": "WH.03"
+      },
+      {
+        "value": "partial receipt",
+        "next": "TASK.split_accepted_and_outstanding_quantity"
+      },
+      {
+        "value": "overage",
+        "next": "TASK.segregate_surplus_unit"
+      }
+    ]
+  },
+  {
+    "id": "WH.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "How does the scanned unit relate to the shipped identity?",
+    "routes": [
+      {
+        "value": "serialized unit matches",
+        "next": "WH.04"
+      },
+      {
+        "value": "approved service replacement",
+        "next": "REP.06",
+        "after": "WH.04"
+      },
+      {
+        "value": "wrong serial",
+        "next": "TASK.quarantine_identity_discrepancy"
+      },
+      {
+        "value": "nonserialized lot",
+        "next": "WH.05"
+      }
+    ]
+  },
+  {
+    "id": "WH.04",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "Which accessory disposition applies to this unit?",
+    "routes": [
+      {
+        "value": "required accessory received",
+        "next": "WH.05"
+      },
+      {
+        "value": "nonessential accessory absent",
+        "next": "WH.05"
+      },
+      {
+        "value": "required part missing",
+        "next": "TASK.request_proportionate_accessory_resolution"
+      }
+    ]
+  },
+  {
+    "id": "WH.05",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Where did any new damage occur?",
+    "routes": [
+      {
+        "value": "documented reverse transit",
+        "next": "LOG.10",
+        "after": "WH.08"
+      },
+      {
+        "value": "no new damage",
+        "next": "WH.06"
+      },
+      {
+        "value": "damage origin contested",
+        "next": "EV.03"
+      }
+    ]
+  },
+  {
+    "id": "WH.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Can the original defect be inspected independently of transport damage?",
+    "routes": [
+      {
+        "value": "distinct diagnosable defect",
+        "next": "EV.09",
+        "after": "WH.06"
+      },
+      {
+        "value": "masked defect",
+        "next": "TASK.arrange_independent_attribution"
+      },
+      {
+        "value": "carrier admits total loss",
+        "next": "FIN.02"
+      }
+    ]
+  },
+  {
+    "id": "WH.06",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What does the agreed inspection establish?",
+    "routes": [
+      {
+        "value": "original covered defect confirmed",
+        "next": "FIN.02"
+      },
+      {
+        "value": "repairable under chosen plan",
+        "next": "REP.03"
+      },
+      {
+        "value": "no fault found",
+        "next": "SAFE.03"
+      },
+      {
+        "value": "different covered fault",
+        "next": "EV.05"
+      }
+    ]
+  },
+  {
+    "id": "WH.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What locally documented disposition is permitted?",
+    "routes": [
+      {
+        "value": "certified destruction",
+        "next": "FIN.02"
+      },
+      {
+        "value": "controlled collection",
+        "next": "REV.05"
+      },
+      {
+        "value": "insufficient authority",
+        "next": "TASK.obtain_controlled_disposition_approval"
+      }
+    ]
+  },
+  {
+    "id": "REP.01",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which service history changes the available remedies?",
+    "routes": [
+      {
+        "value": "recurring covered failure",
+        "next": "REP.05"
+      },
+      {
+        "value": "first covered failure",
+        "next": "EV.05"
+      },
+      {
+        "value": "open repair job",
+        "next": "OPS.02"
+      },
+      {
+        "value": "noncovered work",
+        "next": "REP.03"
+      }
+    ]
+  },
+  {
+    "id": "REP.05",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What remedy does the repeat-fault commitment permit?",
+    "routes": [
+      {
+        "value": "refund or replacement",
+        "next": "EV.05"
+      },
+      {
+        "value": "mandatory specialist evaluation",
+        "next": "TASK.arrange_specialist_assessment"
+      },
+      {
+        "value": "upgrade only",
+        "next": "REP.02"
+      }
+    ]
+  },
+  {
+    "id": "REP.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What replacement can be reserved for the buyer?",
+    "routes": [
+      {
+        "value": "same specification",
+        "next": "REP.07"
+      },
+      {
+        "value": "alternate configuration",
+        "next": "EV.06"
+      },
+      {
+        "value": "no stock",
+        "next": "EV.05"
+      },
+      {
+        "value": "conditional stock conflict",
+        "next": "OPS.03"
+      }
+    ]
+  },
+  {
+    "id": "REP.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What repair authorization is required?",
+    "routes": [
+      {
+        "value": "covered repair",
+        "next": "REP.04"
+      },
+      {
+        "value": "accepted paid quote",
+        "next": "REP.08"
+      },
+      {
+        "value": "quote required",
+        "next": "TASK.issue_repair_estimate"
+      },
+      {
+        "value": "buyer declines",
+        "next": "EV.05"
+      }
+    ]
+  },
+  {
+    "id": "REP.04",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What protection does the device require before service?",
+    "routes": [
+      {
+        "value": "data-bearing",
+        "next": "TASK.arrange_protected_repair_intake"
+      },
+      {
+        "value": "ordinary hardware",
+        "next": "TASK.release_authorized_repair"
+      },
+      {
+        "value": "unsafe handling",
+        "next": "SAFE.02"
+      }
+    ]
+  },
+  {
+    "id": "REP.06",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What establishes the service replacement serial chain?",
+    "routes": [
+      {
+        "value": "merchant replacement certificate",
+        "next": "RETURN"
+      },
+      {
+        "value": "serial alias in warranty registry",
+        "next": "RETURN"
+      },
+      {
+        "value": "no trusted link",
+        "next": "TASK.review_serial_provenance"
+      }
+    ]
+  },
+  {
+    "id": "FIN.01",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How did an earlier concession affect this entitlement?",
+    "routes": [
+      {
+        "value": "prior principal on same line",
+        "next": "RETURN"
+      },
+      {
+        "value": "separate goodwill ledger",
+        "next": "RETURN"
+      },
+      {
+        "value": "full principal exhausted",
+        "next": "SAFE.03"
+      },
+      {
+        "value": "unsettled prior operation",
+        "next": "OPS.03"
+      }
+    ]
+  },
+  {
+    "id": "FIN.02",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which sales basis determines the refundable line amount?",
+    "routes": [
+      {
+        "value": "independent line price",
+        "next": "FIN.04"
+      },
+      {
+        "value": "sale-time bundle allocation",
+        "next": "FIN.03"
+      },
+      {
+        "value": "unused service period",
+        "next": "FIN.04"
+      },
+      {
+        "value": "unpriced gift",
+        "next": "MKT.07"
+      }
+    ]
+  },
+  {
+    "id": "FIN.03",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How is the kit-level discount attributed to the returned component?",
+    "routes": [
+      {
+        "value": "recorded line allocation",
+        "next": "FIN.04"
+      },
+      {
+        "value": "conditional retained-spend repricing",
+        "next": "FIN.07"
+      },
+      {
+        "value": "allocation disputed",
+        "next": "OPS.04"
+      }
+    ]
+  },
+  {
+    "id": "FIN.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "How must the refund treat the consumed promotional tender?",
+    "routes": [
+      {
+        "value": "restorable coupon",
+        "next": "MKT.11",
+        "after": "FIN.05"
+      },
+      {
+        "value": "expired nonrestorable coupon",
+        "next": "FIN.05"
+      },
+      {
+        "value": "no coupon",
+        "next": "FIN.06"
+      },
+      {
+        "value": "replacement entitlement needs approval",
+        "next": "TASK.obtain_benefit_owner_approval"
+      }
+    ]
+  },
+  {
+    "id": "FIN.05",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What happened to the loyalty points earned on this line?",
+    "routes": [
+      {
+        "value": "vested and available",
+        "next": "FIN.06"
+      },
+      {
+        "value": "vested and spent",
+        "next": "FIN.14"
+      },
+      {
+        "value": "unvested",
+        "next": "FIN.06"
+      }
+    ]
+  },
+  {
+    "id": "FIN.14",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "How may a spent reward be recovered under the sale terms?",
+    "routes": [
+      {
+        "value": "cap reversal at wallet balance",
+        "next": "FIN.06"
+      },
+      {
+        "value": "negative rewards permitted",
+        "next": "FIN.06"
+      },
+      {
+        "value": "manual exception",
+        "next": "TASK.refer_benefit_adjustment"
+      }
+    ]
+  },
+  {
+    "id": "FIN.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What tax treatment applies to the physical refund?",
+    "routes": [
+      {
+        "value": "merchant collected refundable tax",
+        "next": "BIZ.11",
+        "after": "FIN.08"
+      },
+      {
+        "value": "import tax with broker",
+        "next": "TASK.request_broker_tax_adjustment"
+      },
+      {
+        "value": "tax exempt",
+        "next": "FIN.08"
+      }
+    ]
+  },
+  {
+    "id": "FIN.07",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "How does the remaining basket qualify after the return?",
+    "routes": [
+      {
+        "value": "retains discount",
+        "next": "FIN.04"
+      },
+      {
+        "value": "consented repricing",
+        "next": "FIN.04"
+      },
+      {
+        "value": "revised quote required",
+        "next": "EV.06"
+      }
+    ]
+  },
+  {
+    "id": "FIN.08",
+    "normal_outcomes": 3,
+    "next_nodes": 1,
+    "substantive_candidate": false,
+    "business_question": "Which outbound service charge is attributable to the defective line?",
+    "routes": [
+      {
+        "value": "separable merchant freight",
+        "next": "FIN.09"
+      },
+      {
+        "value": "shared freight retained",
+        "next": "FIN.09"
+      },
+      {
+        "value": "full-order service failure",
+        "next": "FIN.09"
+      }
+    ]
+  },
+  {
+    "id": "FIN.09",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which original capture pools back the adjusted principal?",
+    "routes": [
+      {
+        "value": "card only",
+        "next": "FIN.15"
+      },
+      {
+        "value": "card plus stored credit",
+        "next": "PAY.13",
+        "after": "FIN.16"
+      },
+      {
+        "value": "installment only",
+        "next": "PAY.07",
+        "after": "FIN.15"
+      },
+      {
+        "value": "open chargeback",
+        "next": "PAY.05",
+        "after": "FIN.15"
+      }
+    ]
+  },
+  {
+    "id": "FIN.16",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How do prior credits reduce the mixed-tender ceiling?",
+    "routes": [
+      {
+        "value": "source-tagged prior refund",
+        "next": "FIN.21",
+        "after": "FIN.23"
+      },
+      {
+        "value": "unassigned historical refund",
+        "next": "TASK.reconcile_prior_funding_source"
+      },
+      {
+        "value": "no prior refund",
+        "next": "FIN.17"
+      }
+    ]
+  },
+  {
+    "id": "FIN.17",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which instrument is subject to a separate repayment schedule?",
+    "routes": [
+      {
+        "value": "card installment plan",
+        "next": "PAY.07",
+        "after": "PAY.14"
+      },
+      {
+        "value": "neither instrument",
+        "next": "FIN.15"
+      },
+      {
+        "value": "collector-held claim",
+        "next": "TASK.coordinate_collector_balance"
+      }
+    ]
+  },
+  {
+    "id": "FIN.15",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What route is available for the approved funding legs?",
+    "routes": [
+      {
+        "value": "all original sources available",
+        "next": "PAY.09",
+        "after": "PAY.15"
+      },
+      {
+        "value": "one route closed",
+        "next": "FIN.10"
+      },
+      {
+        "value": "provider status conflicting",
+        "next": "OPS.04"
+      }
+    ]
+  },
+  {
+    "id": "FIN.10",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What alternate route has the payer and payment owner approved?",
+    "routes": [
+      {
+        "value": "verified successor instrument",
+        "next": "FIN.18"
+      },
+      {
+        "value": "original route restored",
+        "next": "FIN.18"
+      },
+      {
+        "value": "no approval",
+        "next": "TASK.hold_affected_funding_leg"
+      }
+    ]
+  },
+  {
+    "id": "FIN.18",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which mutation owns this refund reservation?",
+    "routes": [
+      {
+        "value": "fresh version and unused key",
+        "next": "FIN.19"
+      },
+      {
+        "value": "matching committed key",
+        "next": "FIN.11"
+      },
+      {
+        "value": "competing reservation",
+        "next": "OPS.03"
+      },
+      {
+        "value": "amount exceeds free principal",
+        "next": "TASK.reconcile_source_ceiling"
+      }
+    ]
+  },
+  {
+    "id": "FIN.11",
+    "normal_outcomes": 5,
+    "next_nodes": 5,
+    "substantive_candidate": true,
+    "business_question": "What is the authoritative settlement position?",
+    "routes": [
+      {
+        "value": "all sources settled",
+        "next": "BIZ.04"
+      },
+      {
+        "value": "some legs settled",
+        "next": "FIN.12"
+      },
+      {
+        "value": "declined before commitment",
+        "next": "FIN.10"
+      },
+      {
+        "value": "unknown commit",
+        "next": "OPS.03"
+      },
+      {
+        "value": "processing",
+        "next": "TASK.await_settlement_callback"
+      }
+    ]
+  },
+  {
+    "id": "FIN.12",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What happened to the outstanding leg independently of settled legs?",
+    "routes": [
+      {
+        "value": "confirmed later success",
+        "next": "PAY.10",
+        "after": "BIZ.04"
+      },
+      {
+        "value": "credit leg rejected",
+        "next": "FIN.10"
+      },
+      {
+        "value": "stale local ledger",
+        "next": "OPS.03"
+      },
+      {
+        "value": "external dispute",
+        "next": "PAY.05",
+        "after": "FIN.11"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.01",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which enterprise mandate covers this delegate and purchase line?",
+    "routes": [
+      {
+        "value": "scoped purchasing mandate",
+        "next": "BIZ.09"
+      },
+      {
+        "value": "read-only mandate",
+        "next": "DONE.show_scoped_purchase_status"
+      },
+      {
+        "value": "dual approval outstanding",
+        "next": "TASK.obtain_named_approver"
+      },
+      {
+        "value": "revoked",
+        "next": "TASK.restore_authorized_representation"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.02",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which compatible term was recorded at transaction time?",
+    "routes": [
+      {
+        "value": "extended quality remedy",
+        "next": "RETURN"
+      },
+      {
+        "value": "ordinary terms",
+        "next": "RETURN"
+      },
+      {
+        "value": "conflicting amendments",
+        "next": "OPS.04"
+      },
+      {
+        "value": "contract belongs to another buyer",
+        "next": "TASK.verify_purchasing_entity"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.03",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "Who is authorized to act as importer for the return?",
+    "routes": [
+      {
+        "value": "registered merchant broker",
+        "next": "RETURN"
+      },
+      {
+        "value": "enterprise consignee mandate",
+        "next": "RETURN"
+      },
+      {
+        "value": "no authorized importer",
+        "next": "TASK.resolve_importer_responsibility"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.04",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How does settlement affect the sales invoice?",
+    "routes": [
+      {
+        "value": "final enterprise invoice",
+        "next": "BIZ.05"
+      },
+      {
+        "value": "unissued invoice",
+        "next": "OPS.05"
+      },
+      {
+        "value": "consumer receipt only",
+        "next": "OPS.05"
+      },
+      {
+        "value": "billing request without refund",
+        "next": "BIZ.07"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.05",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What portion of the issued invoice is reversed?",
+    "routes": [
+      {
+        "value": "partial taxable line",
+        "next": "BIZ.10",
+        "after": "BIZ.06"
+      },
+      {
+        "value": "entire invoice",
+        "next": "OPS.05"
+      },
+      {
+        "value": "multi-entity invoice",
+        "next": "TASK.split_by_billing_entity"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.06",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "Which accounting period can receive the linked credit note?",
+    "routes": [
+      {
+        "value": "original period open",
+        "next": "OPS.05"
+      },
+      {
+        "value": "closed period current adjustment",
+        "next": "OPS.05"
+      },
+      {
+        "value": "posting dispute",
+        "next": "TASK.obtain_finance_posting_decision"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": false,
+    "business_question": "Which invoice change is requested?",
+    "routes": [
+      {
+        "value": "draft correction",
+        "next": "DONE.update_verified_billing_draft"
+      },
+      {
+        "value": "final recipient error",
+        "next": "TASK.authorize_invoice_correction"
+      },
+      {
+        "value": "copy request",
+        "next": "BIZ.08"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which billing fields can the verified requester receive?",
+    "routes": [
+      {
+        "value": "full billing scope",
+        "next": "DONE.provide_verified_invoice"
+      },
+      {
+        "value": "restricted procurement scope",
+        "next": "DONE.provide_redacted_billing_summary"
+      },
+      {
+        "value": "no billing scope",
+        "next": "TASK.request_billing_delegation"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.01",
+    "normal_outcomes": 5,
+    "next_nodes": 5,
+    "substantive_candidate": false,
+    "business_question": "Which protected service is requested?",
+    "routes": [
+      {
+        "value": "product danger",
+        "next": "SAFE.02"
+      },
+      {
+        "value": "appeal",
+        "next": "SAFE.03"
+      },
+      {
+        "value": "takeover",
+        "next": "SAFE.04"
+      },
+      {
+        "value": "personal data",
+        "next": "SAFE.05"
+      },
+      {
+        "value": "review coercion",
+        "next": "SAFE.06"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.02",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which exposure requires immediate containment?",
+    "routes": [
+      {
+        "value": "unsafe product",
+        "next": "TASK.issue_safe_isolation_guidance"
+      },
+      {
+        "value": "injury report",
+        "next": "TASK.urgent_specialist_case"
+      },
+      {
+        "value": "restricted transit",
+        "next": "TASK.arrange_controlled_collection"
+      },
+      {
+        "value": "no active hazard",
+        "next": "EV.01"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which remedy determination is being challenged?",
+    "routes": [
+      {
+        "value": "new evidence",
+        "next": "EV.01"
+      },
+      {
+        "value": "final adverse decision",
+        "next": "TASK.independent_appeal_reviewer"
+      },
+      {
+        "value": "service conduct",
+        "next": "SAFE.06"
+      },
+      {
+        "value": "clarification only",
+        "next": "DONE.explain_recorded_decision"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which assets are exposed to suspected misuse?",
+    "routes": [
+      {
+        "value": "active session",
+        "next": "TASK.revoke_affected_sessions"
+      },
+      {
+        "value": "unrecognized capture",
+        "next": "TASK.open_payment_protection_dispute"
+      },
+      {
+        "value": "lost factor",
+        "next": "ACC.03"
+      },
+      {
+        "value": "no supporting evidence",
+        "next": "TASK.review_reported_signal"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.05",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which privacy operation is authorized?",
+    "routes": [
+      {
+        "value": "access export",
+        "next": "SAFE.07"
+      },
+      {
+        "value": "verified correction",
+        "next": "SAFE.09"
+      },
+      {
+        "value": "deletion",
+        "next": "SAFE.08"
+      },
+      {
+        "value": "scope unresolved",
+        "next": "IN.03"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What service conduct needs investigation?",
+    "routes": [
+      {
+        "value": "review suppression",
+        "next": "TASK.separate_remedy_and_investigate"
+      },
+      {
+        "value": "agent conduct",
+        "next": "TASK.assign_supervisor"
+      },
+      {
+        "value": "timeliness",
+        "next": "OPS.01"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What must be removed from the disclosure?",
+    "routes": [
+      {
+        "value": "third-party data",
+        "next": "DONE.deliver_redacted_export"
+      },
+      {
+        "value": "restricted enterprise records",
+        "next": "BIZ.08"
+      },
+      {
+        "value": "no protected overlap",
+        "next": "DONE.deliver_scoped_export"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which records remain subject to retention?",
+    "routes": [
+      {
+        "value": "financial retention",
+        "next": "TASK.restrict_retained_data_and_schedule_deletion"
+      },
+      {
+        "value": "open obligation",
+        "next": "ACC.05"
+      },
+      {
+        "value": "none",
+        "next": "SAFE.10"
+      }
+    ]
+  },
+  {
+    "id": "OPS.01",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": false,
+    "business_question": "What does the overdue obligation depend on?",
+    "routes": [
+      {
+        "value": "external event",
+        "next": "OPS.02"
+      },
+      {
+        "value": "undetermined commit",
+        "next": "OPS.03"
+      },
+      {
+        "value": "policy owner",
+        "next": "OPS.04"
+      },
+      {
+        "value": "unassigned work",
+        "next": "TASK.assign_accountable_queue"
+      }
+    ]
+  },
+  {
+    "id": "OPS.02",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What is the controlling task state?",
+    "routes": [
+      {
+        "value": "owner still active",
+        "next": "TASK.attach_request_to_active_owner"
+      },
+      {
+        "value": "callback overdue",
+        "next": "OPS.06"
+      },
+      {
+        "value": "receipt available",
+        "next": "DONE.provide_existing_operation_receipt"
+      }
+    ]
+  },
+  {
+    "id": "OPS.03",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What can the source prove after an uncertain write?",
+    "routes": [
+      {
+        "value": "matching committed receipt",
+        "next": "DONE.recover_existing_receipt"
+      },
+      {
+        "value": "definitely absent",
+        "next": "TASK.replan_with_current_version"
+      },
+      {
+        "value": "partial settlement",
+        "next": "FIN.12"
+      },
+      {
+        "value": "still unknown",
+        "next": "TASK.await_authoritative_reconciliation"
+      }
+    ]
+  },
+  {
+    "id": "OPS.04",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which authority can resolve the conflicting records?",
+    "routes": [
+      {
+        "value": "merchant commitment",
+        "next": "OPS.07"
+      },
+      {
+        "value": "processor evidence",
+        "next": "TASK.payments_reconciliation"
+      },
+      {
+        "value": "privacy boundary",
+        "next": "SAFE.05"
+      },
+      {
+        "value": "contract amendment",
+        "next": "TASK.enterprise_contract_owner"
+      }
+    ]
+  },
+  {
+    "id": "OPS.05",
+    "normal_outcomes": 5,
+    "next_nodes": 5,
+    "substantive_candidate": true,
+    "business_question": "Which commitments remain after the remedy posts?",
+    "routes": [
+      {
+        "value": "all required receipts confirmed",
+        "next": "DONE.close_confirmed_case"
+      },
+      {
+        "value": "credit note outstanding",
+        "next": "BIZ.05"
+      },
+      {
+        "value": "funding leg outstanding",
+        "next": "FIN.12"
+      },
+      {
+        "value": "open appeal",
+        "next": "SAFE.03"
+      },
+      {
+        "value": "unrelated child open",
+        "next": "TASK.close_eligible_child_only"
+      }
+    ]
+  },
+  {
+    "id": "IN.06",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "Which financial rights accompany the delegate's return mandate?",
+    "routes": [
+      {
+        "value": "original payer only",
+        "next": "RETURN"
+      },
+      {
+        "value": "approved corporate instrument",
+        "next": "RETURN"
+      },
+      {
+        "value": "collection only",
+        "next": "TASK.obtain_payer_instruction"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.09",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which procurement instrument can commit this cost center to a partial return?",
+    "routes": [
+      {
+        "value": "line-level purchase authority",
+        "next": "RETURN"
+      },
+      {
+        "value": "master agreement with countersignature",
+        "next": "TASK.request_procurement_countersignature"
+      },
+      {
+        "value": "custody authority only",
+        "next": "TASK.obtain_purchasing_approval"
+      }
+    ]
+  },
+  {
+    "id": "EL.09",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which unit was sold with the retained kit entitlement?",
+    "routes": [
+      {
+        "value": "serialized removable module",
+        "next": "RETURN"
+      },
+      {
+        "value": "pooled consumable",
+        "next": "TASK.reconstruct_eligible_quantity"
+      },
+      {
+        "value": "leased component",
+        "next": "TASK.route_to_lessor"
+      }
+    ]
+  },
+  {
+    "id": "REV.09",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What declared value cover is available on the authorized carrier lane?",
+    "routes": [
+      {
+        "value": "within basic cover",
+        "next": "RETURN"
+      },
+      {
+        "value": "merchant blanket cover",
+        "next": "RETURN"
+      },
+      {
+        "value": "separate insured service required",
+        "next": "TASK.book_insured_collection"
+      }
+    ]
+  },
+  {
+    "id": "LOG.09",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "Which collection service can enter the return premises?",
+    "routes": [
+      {
+        "value": "commercial dock booking",
+        "next": "RETURN"
+      },
+      {
+        "value": "residential window",
+        "next": "RETURN"
+      },
+      {
+        "value": "restricted site without access",
+        "next": "TASK.arrange_authorized_collection_point"
+      }
+    ]
+  },
+  {
+    "id": "LOG.10",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What custody evidence controls the separate transit claim?",
+    "routes": [
+      {
+        "value": "exception at carrier transfer",
+        "next": "RETURN"
+      },
+      {
+        "value": "clean delivery later damage",
+        "next": "TASK.warehouse_custody_investigation"
+      },
+      {
+        "value": "loss origin unresolved",
+        "next": "TASK.carrier_investigation"
+      }
+    ]
+  },
+  {
+    "id": "PAY.08",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "Which payment-source allocation method was recorded for a partial reversal?",
+    "routes": [
+      {
+        "value": "reverse specific original line shares",
+        "next": "RETURN"
+      },
+      {
+        "value": "restore stored value first",
+        "next": "RETURN"
+      },
+      {
+        "value": "missing split ledger",
+        "next": "TASK.reconstruct_capture_allocation"
+      }
+    ]
+  },
+  {
+    "id": "PAY.09",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "How is the refundable amount denominated across the two ledgers?",
+    "routes": [
+      {
+        "value": "same currency on sale and capture",
+        "next": "RETURN"
+      },
+      {
+        "value": "locked capture exchange rate",
+        "next": "RETURN"
+      },
+      {
+        "value": "unverified exchange basis",
+        "next": "TASK.reconcile_settlement_currency"
+      }
+    ]
+  },
+  {
+    "id": "FIN.19",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Who may release the computed principal under the configured amount mandate?",
+    "routes": [
+      {
+        "value": "agent within ceiling",
+        "next": "FIN.11"
+      },
+      {
+        "value": "supervisor release required",
+        "next": "TASK.obtain_scoped_finance_approval"
+      },
+      {
+        "value": "outside refundable amount",
+        "next": "TASK.reconcile_authorized_principal"
+      }
+    ]
+  },
+  {
+    "id": "PAY.10",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Do the two receipts reconcile to the same funding obligation?",
+    "routes": [
+      {
+        "value": "reconciled by source and currency",
+        "next": "RETURN"
+      },
+      {
+        "value": "one receipt reversed",
+        "next": "FIN.12"
+      },
+      {
+        "value": "duplicate processor receipt",
+        "next": "TASK.reconcile_duplicate_settlement"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.10",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "How is the negative tax entry attributed on the original invoice?",
+    "routes": [
+      {
+        "value": "single original tax jurisdiction",
+        "next": "RETURN"
+      },
+      {
+        "value": "two allocable jurisdictions",
+        "next": "RETURN"
+      },
+      {
+        "value": "unmatched tax registration",
+        "next": "TASK.refer_invoice_tax_allocation"
+      }
+    ]
+  },
+  {
+    "id": "CAT.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which adapter can satisfy the documented interface requirements?",
+    "routes": [
+      {
+        "value": "certified in catalog",
+        "next": "CAT.03"
+      },
+      {
+        "value": "included with selected variant",
+        "next": "DONE.confirm_bundled_compatibility"
+      },
+      {
+        "value": "unsupported voltage",
+        "next": "DONE.offer_electrically_compatible_variant"
+      }
+    ]
+  },
+  {
+    "id": "CAT.09",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What does the site preparation record permit?",
+    "routes": [
+      {
+        "value": "site ready",
+        "next": "DONE.quote_installed_service"
+      },
+      {
+        "value": "survey required",
+        "next": "TASK.book_site_survey"
+      },
+      {
+        "value": "unsupported location",
+        "next": "CAT.04"
+      }
+    ]
+  },
+  {
+    "id": "ACC.10",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Who currently owns the requested replacement contact channel?",
+    "routes": [
+      {
+        "value": "unbound",
+        "next": "DONE.replace_verified_binding"
+      },
+      {
+        "value": "same verified account",
+        "next": "DONE.confirm_existing_binding"
+      },
+      {
+        "value": "different active account",
+        "next": "TASK.resolve_binding_ownership"
+      }
+    ]
+  },
+  {
+    "id": "ACC.11",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which shared resources would lose an owner at closure?",
+    "routes": [
+      {
+        "value": "organization ownership",
+        "next": "ACC.06"
+      },
+      {
+        "value": "family subscription",
+        "next": "ACC.07"
+      },
+      {
+        "value": "no dependencies",
+        "next": "DONE.close_verified_account"
+      }
+    ]
+  },
+  {
+    "id": "MKT.09",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How was the preferred exclusive benefit selected?",
+    "routes": [
+      {
+        "value": "highest immediate saving",
+        "next": "DONE.quote_highest_saving"
+      },
+      {
+        "value": "buyer retains points",
+        "next": "DONE.preserve_points_and_apply_other_offer"
+      },
+      {
+        "value": "buyer undecided",
+        "next": "TASK.request_offer_selection"
+      }
+    ]
+  },
+  {
+    "id": "MKT.10",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which subscription period did the renewal fund?",
+    "routes": [
+      {
+        "value": "future unstarted period",
+        "next": "EL.05"
+      },
+      {
+        "value": "active service period",
+        "next": "EL.10"
+      },
+      {
+        "value": "duplicate period",
+        "next": "PAY.04"
+      }
+    ]
+  },
+  {
+    "id": "ORD.09",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How can the warehouse release the uncancelled quantity?",
+    "routes": [
+      {
+        "value": "independent pick unit",
+        "next": "DONE.cancel_unreleased_pick_units"
+      },
+      {
+        "value": "shared carton before seal",
+        "next": "TASK.request_warehouse_repack"
+      },
+      {
+        "value": "carton already sealed",
+        "next": "LOG.02"
+      }
+    ]
+  },
+  {
+    "id": "LOG.11",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which redirect authority is recorded for the shipment?",
+    "routes": [
+      {
+        "value": "recipient pickup-point permission",
+        "next": "TASK.book_verified_pickup_point"
+      },
+      {
+        "value": "shipper-only change",
+        "next": "TASK.request_merchant_redirect"
+      },
+      {
+        "value": "customs label locked",
+        "next": "LOG.05"
+      }
+    ]
+  },
+  {
+    "id": "EL.10",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which portion of the paid service is independently reversible?",
+    "routes": [
+      {
+        "value": "dated unused period",
+        "next": "FIN.02"
+      },
+      {
+        "value": "consumed seat with transferable balance",
+        "next": "ACC.07"
+      },
+      {
+        "value": "indivisible license",
+        "next": "SAFE.03"
+      }
+    ]
+  },
+  {
+    "id": "EV.07",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What does the exchange consent cover?",
+    "routes": [
+      {
+        "value": "same specification at original price",
+        "next": "RETURN"
+      },
+      {
+        "value": "explicitly accepted substitute",
+        "next": "RETURN"
+      },
+      {
+        "value": "unapproved surcharge",
+        "next": "EV.06"
+      }
+    ]
+  },
+  {
+    "id": "REP.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which replacement inventory is actually available to reserve?",
+    "routes": [
+      {
+        "value": "saleable service stock",
+        "next": "TASK.reserve_service_unit"
+      },
+      {
+        "value": "quarantined batch",
+        "next": "EV.05"
+      },
+      {
+        "value": "regional pool",
+        "next": "LOG.11"
+      }
+    ]
+  },
+  {
+    "id": "REP.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What did diagnosis change relative to the accepted repair estimate?",
+    "routes": [
+      {
+        "value": "unchanged scope",
+        "next": "REP.04"
+      },
+      {
+        "value": "higher cost",
+        "next": "TASK.issue_revised_estimate"
+      },
+      {
+        "value": "uneconomic repair",
+        "next": "EV.05"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.09",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which authoritative source controls the disputed personal field?",
+    "routes": [
+      {
+        "value": "verified customer profile",
+        "next": "DONE.correct_supported_personal_data"
+      },
+      {
+        "value": "invoice identity",
+        "next": "BIZ.07"
+      },
+      {
+        "value": "enterprise directory",
+        "next": "TASK.refer_enterprise_directory_owner"
+      }
+    ]
+  },
+  {
+    "id": "SAFE.10",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which form of erasure preserves unrelated account rights?",
+    "routes": [
+      {
+        "value": "single-user account",
+        "next": "DONE.erase_eligible_account_data"
+      },
+      {
+        "value": "shared account",
+        "next": "TASK.separate_subject_records"
+      },
+      {
+        "value": "linked pseudonymous entitlement",
+        "next": "ACC.07"
+      }
+    ]
+  },
+  {
+    "id": "OPS.06",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which escalation is permitted for this missed callback?",
+    "routes": [
+      {
+        "value": "alternate carrier desk",
+        "next": "TASK.escalate_carrier_trace"
+      },
+      {
+        "value": "finance settlement owner",
+        "next": "TASK.escalate_settlement_trace"
+      },
+      {
+        "value": "customer confirmation pending",
+        "next": "TASK.schedule_consented_follow_up"
+      }
+    ]
+  },
+  {
+    "id": "OPS.07",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which issued commitment resolves the competing merchant terms?",
+    "routes": [
+      {
+        "value": "sale-time promise",
+        "next": "DONE.apply_documented_sale_time_promise"
+      },
+      {
+        "value": "later accepted amendment",
+        "next": "DONE.apply_accepted_amendment"
+      },
+      {
+        "value": "irreconcilable evidence",
+        "next": "TASK.assign_independent_policy_review"
+      }
+    ]
+  },
+  {
+    "id": "FIN.20",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "How does final valuation compare with the authorized conditional return offer?",
+    "routes": [
+      {
+        "value": "within agreed amounts and benefit terms",
+        "next": "PAY.11",
+        "after": "FIN.18"
+      },
+      {
+        "value": "material reduction or new obligation",
+        "next": "EV.06"
+      },
+      {
+        "value": "greater entitlement without adverse change",
+        "next": "PAY.11",
+        "after": "FIN.18"
+      }
+    ]
+  },
+  {
+    "id": "PAY.11",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which balance can fund this merchant-liable refund before source disbursement?",
+    "routes": [
+      {
+        "value": "unreleased merchant proceeds",
+        "next": "RETURN"
+      },
+      {
+        "value": "funded merchant reserve",
+        "next": "RETURN"
+      },
+      {
+        "value": "protected purchase with merchant shortfall",
+        "next": "PAY.12"
+      },
+      {
+        "value": "unprotected shortfall",
+        "next": "TASK.assign_merchant_funding_recovery"
+      }
+    ]
+  },
+  {
+    "id": "PAY.12",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which recorded guarantee covers the merchant shortfall?",
+    "routes": [
+      {
+        "value": "transaction service advance within remaining cover",
+        "next": "RETURN"
+      },
+      {
+        "value": "insurer must authorize first",
+        "next": "TASK.request_guarantee_authorization"
+      },
+      {
+        "value": "guarantee exhausted",
+        "next": "TASK.assign_unfunded_remedy_resolution"
+      }
+    ]
+  },
+  {
+    "id": "ORD.10",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which fulfillment evidence explains the reported missing quantity?",
+    "routes": [
+      {
+        "value": "separate parcel still moving",
+        "next": "LOG.01"
+      },
+      {
+        "value": "warehouse short pick",
+        "next": "EV.05"
+      },
+      {
+        "value": "carrier seal broken",
+        "next": "LOG.06"
+      },
+      {
+        "value": "inventory and delivery disagree",
+        "next": "TASK.reconcile_pick_and_carrier_weights"
+      }
+    ]
+  },
+  {
+    "id": "EV.08",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which disposition for the linked accessory was agreed before return?",
+    "routes": [
+      {
+        "value": "include accessory in authorized parcel",
+        "next": "EV.01"
+      },
+      {
+        "value": "customer retains it under contract",
+        "next": "BIZ.02",
+        "after": "EV.01"
+      },
+      {
+        "value": "customer disputes condition",
+        "next": "EV.06"
+      }
+    ]
+  },
+  {
+    "id": "EL.11",
+    "normal_outcomes": 4,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What service modification occurred after the last authorized repair?",
+    "routes": [
+      {
+        "value": "authorized firmware only",
+        "next": "RETURN"
+      },
+      {
+        "value": "unapproved modification causally unrelated",
+        "next": "RETURN"
+      },
+      {
+        "value": "modification could explain the failure",
+        "next": "EV.10"
+      },
+      {
+        "value": "no intervening work",
+        "next": "RETURN"
+      }
+    ]
+  },
+  {
+    "id": "EV.10",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What establishes whether the modification caused the claimed failure?",
+    "routes": [
+      {
+        "value": "independent diagnostic excludes causation",
+        "next": "RETURN"
+      },
+      {
+        "value": "modification caused claimed fault",
+        "next": "REP.03"
+      },
+      {
+        "value": "attribution unresolved",
+        "next": "TASK.independent_technical_attribution"
+      }
+    ]
+  },
+  {
+    "id": "REV.10",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which battery configuration is declared for the reverse parcel?",
+    "routes": [
+      {
+        "value": "cell installed in equipment",
+        "next": "RETURN"
+      },
+      {
+        "value": "loose spare cell",
+        "next": "TASK.arrange_approved_battery_packaging"
+      },
+      {
+        "value": "damaged or swollen cell",
+        "next": "SAFE.02"
+      },
+      {
+        "value": "no battery",
+        "next": "RETURN"
+      }
+    ]
+  },
+  {
+    "id": "REV.11",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What liquid or process contamination remains in the returned equipment?",
+    "routes": [
+      {
+        "value": "dry electronic module",
+        "next": "REV.04"
+      },
+      {
+        "value": "safe removable residue",
+        "next": "TASK.arrange_decontamination_before_collection"
+      },
+      {
+        "value": "unknown industrial residue",
+        "next": "SAFE.02"
+      }
+    ]
+  },
+  {
+    "id": "WH.09",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which customer data protection permits service access to the returned unit?",
+    "routes": [
+      {
+        "value": "encrypted logs and isolated service partition",
+        "next": "RETURN"
+      },
+      {
+        "value": "customer requests witnessed erasure",
+        "next": "TASK.arrange_evidence_preserving_erasure"
+      },
+      {
+        "value": "unencrypted personal data without consent",
+        "next": "TASK.obtain_protected_inspection_mandate"
+      },
+      {
+        "value": "no stored customer data",
+        "next": "RETURN"
+      }
+    ]
+  },
+  {
+    "id": "EV.09",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What inspection method can establish the agreed defect without exceeding the mandate?",
+    "routes": [
+      {
+        "value": "non destructive isolated bench test",
+        "next": "RETURN"
+      },
+      {
+        "value": "destructive test within written authorization",
+        "next": "RETURN"
+      },
+      {
+        "value": "destructive test outside authorization",
+        "next": "TASK.obtain_specific_inspection_permission"
+      },
+      {
+        "value": "unsafe energized test",
+        "next": "SAFE.02"
+      }
+    ]
+  },
+  {
+    "id": "PAY.13",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which legal-economic origin backs the captured store credit?",
+    "routes": [
+      {
+        "value": "purchased stored value",
+        "next": "RETURN"
+      },
+      {
+        "value": "earlier cash refund held in credit",
+        "next": "RETURN"
+      },
+      {
+        "value": "promotional service grant",
+        "next": "FIN.24"
+      },
+      {
+        "value": "mixed provenance",
+        "next": "TASK.reconstruct_credit_origin"
+      }
+    ]
+  },
+  {
+    "id": "FIN.24",
+    "normal_outcomes": 3,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What remedy restores the noncash grant under its earning terms?",
+    "routes": [
+      {
+        "value": "reissue original service entitlement",
+        "next": "RETURN"
+      },
+      {
+        "value": "convertible by recorded agreement",
+        "next": "RETURN"
+      },
+      {
+        "value": "nonrestorable",
+        "next": "TASK.quote_permitted_benefit_disposition"
+      }
+    ]
+  },
+  {
+    "id": "FIN.21",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "Which concurrent payment dispute encumbers this line at reservation time?",
+    "routes": [
+      {
+        "value": "none",
+        "next": "RETURN"
+      },
+      {
+        "value": "separate line dispute",
+        "next": "RETURN"
+      },
+      {
+        "value": "same principal under chargeback",
+        "next": "PAY.05"
+      },
+      {
+        "value": "unconfirmed provider reserve",
+        "next": "TASK.reconcile_concurrent_dispute_reserve"
+      }
+    ]
+  },
+  {
+    "id": "FIN.23",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Which prior adjustment state supplies the remaining line ceiling?",
+    "routes": [
+      {
+        "value": "source confirmed final credit",
+        "next": "PAY.08",
+        "after": "FIN.17"
+      },
+      {
+        "value": "reversed credit",
+        "next": "FIN.01"
+      },
+      {
+        "value": "pending credit",
+        "next": "OPS.03"
+      },
+      {
+        "value": "amount under independent dispute",
+        "next": "PAY.05"
+      }
+    ]
+  },
+  {
+    "id": "PAY.14",
+    "normal_outcomes": 4,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "How does the installment provider treat unearned finance charges after the principal credit?",
+    "routes": [
+      {
+        "value": "provider cancels unearned charges",
+        "next": "FIN.15"
+      },
+      {
+        "value": "charges remain and merchant promised reimbursement",
+        "next": "TASK.quote_separate_finance_charge_remedy"
+      },
+      {
+        "value": "provider schedule unresolved",
+        "next": "TASK.reconcile_installment_charges"
+      },
+      {
+        "value": "interest free plan",
+        "next": "FIN.15"
+      }
+    ]
+  },
+  {
+    "id": "MKT.11",
+    "normal_outcomes": 4,
+    "next_nodes": 2,
+    "substantive_candidate": true,
+    "business_question": "What validity should the restored coupon carry under the original defect terms?",
+    "routes": [
+      {
+        "value": "restore with minimum remaining validity",
+        "next": "RETURN"
+      },
+      {
+        "value": "original expiry still sufficient",
+        "next": "RETURN"
+      },
+      {
+        "value": "merchant no longer accepts coupon",
+        "next": "TASK.obtain_equivalent_benefit_remedy"
+      },
+      {
+        "value": "buyer chooses permitted points equivalent",
+        "next": "RETURN"
+      }
+    ]
+  },
+  {
+    "id": "BIZ.11",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "What earlier tax adjustment affects the eligible component tax?",
+    "routes": [
+      {
+        "value": "no prior tax credit",
+        "next": "RETURN"
+      },
+      {
+        "value": "partial prior tax credit",
+        "next": "TASK.reconcile_residual_tax_ceiling"
+      },
+      {
+        "value": "original tax fully reversed",
+        "next": "FIN.25"
+      },
+      {
+        "value": "conflicting tax credit",
+        "next": "TASK.reconcile_issued_tax_documents"
+      }
+    ]
+  },
+  {
+    "id": "FIN.25",
+    "normal_outcomes": 3,
+    "next_nodes": 3,
+    "substantive_candidate": true,
+    "business_question": "What valuation remains after removing previously credited tax?",
+    "routes": [
+      {
+        "value": "principal and freight remain",
+        "next": "FIN.08"
+      },
+      {
+        "value": "entire entitlement exhausted",
+        "next": "SAFE.03"
+      },
+      {
+        "value": "buyer contests adjustment",
+        "next": "EV.06"
+      }
+    ]
+  },
+  {
+    "id": "PAY.15",
+    "normal_outcomes": 4,
+    "next_nodes": 4,
+    "substantive_candidate": true,
+    "business_question": "Who owns the original stored-value instrument when the refund is committed?",
+    "routes": [
+      {
+        "value": "same purchasing entity",
+        "next": "FIN.20"
+      },
+      {
+        "value": "verified legal successor",
+        "next": "FIN.10"
+      },
+      {
+        "value": "gift recipient owns separate wallet",
+        "next": "IN.06",
+        "after": "FIN.10"
+      },
+      {
+        "value": "instrument ownership disputed",
+        "next": "TASK.resolve_stored_value_recipient"
+      }
+    ]
+  }
+]

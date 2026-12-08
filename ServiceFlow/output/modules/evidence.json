@@ -1,0 +1,1751 @@
+{
+  "version": "3.0.0",
+  "id": "evidence",
+  "entry": "EV.01",
+  "owner": "Remedy specialist",
+  "nodes": [
+    {
+      "id": "EV.01",
+      "module": "evidence",
+      "type": "decision",
+      "title": "Which evidence can establish the reported condition safely?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which evidence can establish the reported condition safely?",
+      "required_observations": [
+        "state_ev_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "sufficient verified record",
+          "guard": {
+            "field": "state_ev_01",
+            "equals": "sufficient verified record"
+          },
+          "kind": "transition",
+          "target": "EV.03",
+          "effect": "Apply \"sufficient verified record\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "alternative diagnostics",
+          "guard": {
+            "field": "state_ev_01",
+            "equals": "alternative diagnostics"
+          },
+          "kind": "transition",
+          "target": "EV.02",
+          "effect": "Accept a safe substitute for a live demonstration."
+        },
+        {
+          "outcome": "physical inspection needed",
+          "guard": {
+            "field": "state_ev_01",
+            "equals": "physical inspection needed"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"physical inspection needed\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unsafe to reproduce",
+          "guard": {
+            "field": "state_ev_01",
+            "equals": "unsafe to reproduce"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"unsafe to reproduce\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.request_serial_or_safe_inspection",
+      "module": "evidence",
+      "type": "work_item",
+      "title": "request serial or safe inspection",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request serial or safe inspection to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.obtain_alternative_evidence",
+      "module": "evidence",
+      "type": "work_item",
+      "title": "obtain alternative evidence",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain alternative evidence to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EV.02",
+      "module": "evidence",
+      "type": "decision",
+      "title": "How does the diagnostic record identify the affected unit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How does the diagnostic record identify the affected unit?",
+      "required_observations": [
+        "state_ev_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "serialized repair history",
+          "guard": {
+            "field": "state_ev_02",
+            "equals": "serialized repair history"
+          },
+          "kind": "call",
+          "target": "REP.06",
+          "resume": "EV.03",
+          "effect": "Link the substitute record to the claimant's unit."
+        },
+        {
+          "outcome": "lot-level match only",
+          "guard": {
+            "field": "state_ev_02",
+            "equals": "lot-level match only"
+          },
+          "kind": "transition",
+          "target": "TASK.request_serial_or_safe_inspection",
+          "effect": "request serial or safe inspection"
+        },
+        {
+          "outcome": "unrelated model",
+          "guard": {
+            "field": "state_ev_02",
+            "equals": "unrelated model"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_alternative_evidence",
+          "effect": "obtain alternative evidence"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.independent_evidence_review",
+      "module": "evidence",
+      "type": "work_item",
+      "title": "independent evidence review",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign independent evidence review to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EV.03",
+      "module": "evidence",
+      "type": "decision",
+      "title": "How do the independent condition records agree?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How do the independent condition records agree?",
+      "required_observations": [
+        "state_ev_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "consistent",
+          "guard": {
+            "field": "state_ev_03",
+            "equals": "consistent"
+          },
+          "kind": "transition",
+          "target": "EV.04",
+          "effect": "Admit the condition evidence without an independent conflict review."
+        },
+        {
+          "outcome": "material conflict",
+          "guard": {
+            "field": "state_ev_03",
+            "equals": "material conflict"
+          },
+          "kind": "transition",
+          "target": "TASK.independent_evidence_review",
+          "effect": "independent evidence review"
+        },
+        {
+          "outcome": "limited observation",
+          "guard": {
+            "field": "state_ev_03",
+            "equals": "limited observation"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"limited observation\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "EV.04",
+      "module": "evidence",
+      "type": "decision",
+      "title": "What responsibility follows from the available evidence?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What responsibility follows from the available evidence?",
+      "required_observations": [
+        "state_ev_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "seller quality defect",
+          "guard": {
+            "field": "state_ev_04",
+            "equals": "seller quality defect"
+          },
+          "kind": "call",
+          "target": "EL.11",
+          "resume": "REP.01",
+          "effect": "Assign original defect liability independently of any transit damage."
+        },
+        {
+          "outcome": "carrier damage",
+          "guard": {
+            "field": "state_ev_04",
+            "equals": "carrier damage"
+          },
+          "kind": "transition",
+          "target": "LOG.06",
+          "effect": "Apply \"carrier damage\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "buyer-caused damage",
+          "guard": {
+            "field": "state_ev_04",
+            "equals": "buyer-caused damage"
+          },
+          "kind": "transition",
+          "target": "REP.03",
+          "effect": "Apply \"buyer-caused damage\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "liability unresolved",
+          "guard": {
+            "field": "state_ev_04",
+            "equals": "liability unresolved"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"liability unresolved\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.retain_unresolved_offer",
+      "module": "evidence",
+      "type": "work_item",
+      "title": "retain unresolved offer",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign retain unresolved offer to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EV.05",
+      "module": "evidence",
+      "type": "decision",
+      "title": "Which remedy has the authorized buyer selected?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which remedy has the authorized buyer selected?",
+      "required_observations": [
+        "state_ev_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "return for refund",
+          "guard": {
+            "field": "state_ev_05",
+            "equals": "return for refund"
+          },
+          "kind": "transition",
+          "target": "REV.01",
+          "effect": "Record the selected remedy and release the unchosen alternative."
+        },
+        {
+          "outcome": "exchange",
+          "guard": {
+            "field": "state_ev_05",
+            "equals": "exchange"
+          },
+          "kind": "call",
+          "target": "EV.07",
+          "resume": "REP.02",
+          "effect": "Apply \"exchange\" as the basis for delegation and subsequent resumption"
+        },
+        {
+          "outcome": "paid repair",
+          "guard": {
+            "field": "state_ev_05",
+            "equals": "paid repair"
+          },
+          "kind": "transition",
+          "target": "REP.03",
+          "effect": "Apply \"paid repair\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "partial allowance",
+          "guard": {
+            "field": "state_ev_05",
+            "equals": "partial allowance"
+          },
+          "kind": "transition",
+          "target": "FIN.02",
+          "effect": "Apply \"partial allowance\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "declined",
+          "guard": {
+            "field": "state_ev_05",
+            "equals": "declined"
+          },
+          "kind": "transition",
+          "target": "TASK.retain_unresolved_offer",
+          "effect": "retain unresolved offer"
+        },
+        {
+          "outcome": "proposed change",
+          "guard": {
+            "field": "state_ev_05",
+            "equals": "proposed change"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"proposed change\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.request_explicit_revised_consent",
+      "module": "evidence",
+      "type": "work_item",
+      "title": "request explicit revised consent",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request explicit revised consent to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EV.06",
+      "module": "evidence",
+      "type": "decision",
+      "title": "Does the revised offer preserve the previously accepted obligations?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Does the revised offer preserve the previously accepted obligations?",
+      "required_observations": [
+        "state_ev_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "price change",
+          "guard": {
+            "field": "state_ev_06",
+            "equals": "price change"
+          },
+          "kind": "transition",
+          "target": "TASK.request_explicit_revised_consent",
+          "effect": "request explicit revised consent"
+        },
+        {
+          "outcome": "delivery date only",
+          "guard": {
+            "field": "state_ev_06",
+            "equals": "delivery date only"
+          },
+          "kind": "transition",
+          "target": "ORD.07",
+          "effect": "Apply \"delivery date only\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "same accepted terms",
+          "guard": {
+            "field": "state_ev_06",
+            "equals": "same accepted terms"
+          },
+          "kind": "transition",
+          "target": "REV.01",
+          "effect": "Apply \"same accepted terms\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "EV.07",
+      "module": "evidence",
+      "type": "decision",
+      "title": "What does the exchange consent cover?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What does the exchange consent cover?",
+      "required_observations": [
+        "state_ev_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "same specification at original price",
+          "guard": {
+            "field": "state_ev_07",
+            "equals": "same specification at original price"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Limit replacement reservation to the originally purchased configuration and price."
+        },
+        {
+          "outcome": "explicitly accepted substitute",
+          "guard": {
+            "field": "state_ev_07",
+            "equals": "explicitly accepted substitute"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Permit the specifically accepted alternate configuration."
+        },
+        {
+          "outcome": "unapproved surcharge",
+          "guard": {
+            "field": "state_ev_07",
+            "equals": "unapproved surcharge"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"unapproved surcharge\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "EV.08",
+      "module": "evidence",
+      "type": "decision",
+      "title": "Which disposition for the linked accessory was agreed before return?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which disposition for the linked accessory was agreed before return?",
+      "required_observations": [
+        "state_ev_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "include accessory in authorized parcel",
+          "guard": {
+            "field": "state_ev_08",
+            "equals": "include accessory in authorized parcel"
+          },
+          "kind": "transition",
+          "target": "EV.01",
+          "effect": "Apply \"include accessory in authorized parcel\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "customer retains it under contract",
+          "guard": {
+            "field": "state_ev_08",
+            "equals": "customer retains it under contract"
+          },
+          "kind": "call",
+          "target": "BIZ.02",
+          "resume": "EV.01",
+          "effect": "Apply \"customer retains it under contract\" as the basis for delegation and subsequent resumption"
+        },
+        {
+          "outcome": "customer disputes condition",
+          "guard": {
+            "field": "state_ev_08",
+            "equals": "customer disputes condition"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"customer disputes condition\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.independent_technical_attribution",
+      "module": "evidence",
+      "type": "work_item",
+      "title": "independent technical attribution",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign independent technical attribution to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EV.10",
+      "module": "evidence",
+      "type": "decision",
+      "title": "What establishes whether the modification caused the claimed failure?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What establishes whether the modification caused the claimed failure?",
+      "required_observations": [
+        "state_ev_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "independent diagnostic excludes causation",
+          "guard": {
+            "field": "state_ev_10",
+            "equals": "independent diagnostic excludes causation"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Apply \"independent diagnostic excludes causation\" as the basis for the calling procedure"
+        },
+        {
+          "outcome": "modification caused claimed fault",
+          "guard": {
+            "field": "state_ev_10",
+            "equals": "modification caused claimed fault"
+          },
+          "kind": "transition",
+          "target": "REP.03",
+          "effect": "Apply \"modification caused claimed fault\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "attribution unresolved",
+          "guard": {
+            "field": "state_ev_10",
+            "equals": "attribution unresolved"
+          },
+          "kind": "transition",
+          "target": "TASK.independent_technical_attribution",
+          "effect": "independent technical attribution"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_specific_inspection_permission",
+      "module": "evidence",
+      "type": "work_item",
+      "title": "obtain specific inspection permission",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain specific inspection permission to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EV.09",
+      "module": "evidence",
+      "type": "decision",
+      "title": "What inspection method can establish the agreed defect without exceeding the mandate?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What inspection method can establish the agreed defect without exceeding the mandate?",
+      "required_observations": [
+        "state_ev_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ev_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ev_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Remedy specialist",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "non destructive isolated bench test",
+          "guard": {
+            "field": "state_ev_09",
+            "equals": "non destructive isolated bench test"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Authorize the safe non-destructive diagnostic scope."
+        },
+        {
+          "outcome": "destructive test within written authorization",
+          "guard": {
+            "field": "state_ev_09",
+            "equals": "destructive test within written authorization"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Limit destructive work to the expressly authorized test scope."
+        },
+        {
+          "outcome": "destructive test outside authorization",
+          "guard": {
+            "field": "state_ev_09",
+            "equals": "destructive test outside authorization"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_specific_inspection_permission",
+          "effect": "obtain specific inspection permission"
+        },
+        {
+          "outcome": "unsafe energized test",
+          "guard": {
+            "field": "state_ev_09",
+            "equals": "unsafe energized test"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"unsafe energized test\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-07",
+        "HR-08",
+        "HR-10",
+        "HR-27"
+      ],
+      "policy_id": "POL-EVIDENCE",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "EL.01",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "wrong item"
+    },
+    {
+      "from": "EL.04",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "independently priced line"
+    },
+    {
+      "from": "EL.04",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "inseparable kit"
+    },
+    {
+      "from": "EL.05",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "unused license"
+    },
+    {
+      "from": "EL.06",
+      "to": "EV.04",
+      "kind": "transition",
+      "label": "split liability"
+    },
+    {
+      "from": "EL.07",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "verified fault"
+    },
+    {
+      "from": "EL.08",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "independent residual warranty"
+    },
+    {
+      "from": "EL.08",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "whole-kit warranty only"
+    },
+    {
+      "from": "EL.08",
+      "to": "EV.08",
+      "kind": "transition",
+      "label": "linked accessory required"
+    },
+    {
+      "from": "EV.01",
+      "to": "EV.03",
+      "kind": "transition",
+      "label": "sufficient verified record"
+    },
+    {
+      "from": "EV.01",
+      "to": "EV.02",
+      "kind": "transition",
+      "label": "alternative diagnostics"
+    },
+    {
+      "from": "EV.01",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "physical inspection needed"
+    },
+    {
+      "from": "EV.01",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unsafe to reproduce"
+    },
+    {
+      "from": "EV.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.02",
+      "to": "REP.06",
+      "kind": "call",
+      "label": "serialized repair history",
+      "resume": "EV.03"
+    },
+    {
+      "from": "EV.02",
+      "to": "TASK.request_serial_or_safe_inspection",
+      "kind": "transition",
+      "label": "lot-level match only"
+    },
+    {
+      "from": "EV.02",
+      "to": "TASK.obtain_alternative_evidence",
+      "kind": "transition",
+      "label": "unrelated model"
+    },
+    {
+      "from": "EV.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.03",
+      "to": "EV.04",
+      "kind": "transition",
+      "label": "consistent"
+    },
+    {
+      "from": "EV.03",
+      "to": "TASK.independent_evidence_review",
+      "kind": "transition",
+      "label": "material conflict"
+    },
+    {
+      "from": "EV.03",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "limited observation"
+    },
+    {
+      "from": "EV.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.04",
+      "to": "EL.11",
+      "kind": "call",
+      "label": "seller quality defect",
+      "resume": "REP.01"
+    },
+    {
+      "from": "EV.04",
+      "to": "LOG.06",
+      "kind": "transition",
+      "label": "carrier damage"
+    },
+    {
+      "from": "EV.04",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "buyer-caused damage"
+    },
+    {
+      "from": "EV.04",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "liability unresolved"
+    },
+    {
+      "from": "EV.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.05",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "return for refund"
+    },
+    {
+      "from": "EV.05",
+      "to": "EV.07",
+      "kind": "call",
+      "label": "exchange",
+      "resume": "REP.02"
+    },
+    {
+      "from": "EV.05",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "paid repair"
+    },
+    {
+      "from": "EV.05",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "partial allowance"
+    },
+    {
+      "from": "EV.05",
+      "to": "TASK.retain_unresolved_offer",
+      "kind": "transition",
+      "label": "declined"
+    },
+    {
+      "from": "EV.05",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "proposed change"
+    },
+    {
+      "from": "EV.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.06",
+      "to": "TASK.request_explicit_revised_consent",
+      "kind": "transition",
+      "label": "price change"
+    },
+    {
+      "from": "EV.06",
+      "to": "ORD.07",
+      "kind": "transition",
+      "label": "delivery date only"
+    },
+    {
+      "from": "EV.06",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "same accepted terms"
+    },
+    {
+      "from": "EV.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.04",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "buyer pays disclosed fee"
+    },
+    {
+      "from": "REV.04",
+      "to": "EV.04",
+      "kind": "transition",
+      "label": "disputed payer"
+    },
+    {
+      "from": "WH.05",
+      "to": "EV.03",
+      "kind": "transition",
+      "label": "damage origin contested"
+    },
+    {
+      "from": "WH.08",
+      "to": "EV.09",
+      "kind": "call",
+      "label": "distinct diagnosable defect",
+      "resume": "WH.06"
+    },
+    {
+      "from": "WH.06",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "different covered fault"
+    },
+    {
+      "from": "REP.01",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "first covered failure"
+    },
+    {
+      "from": "REP.05",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "refund or replacement"
+    },
+    {
+      "from": "REP.02",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "alternate configuration"
+    },
+    {
+      "from": "REP.02",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "no stock"
+    },
+    {
+      "from": "REP.03",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "buyer declines"
+    },
+    {
+      "from": "FIN.07",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "revised quote required"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "no active hazard"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "new evidence"
+    },
+    {
+      "from": "EV.07",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "same specification at original price"
+    },
+    {
+      "from": "EV.07",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "explicitly accepted substitute"
+    },
+    {
+      "from": "EV.07",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "unapproved surcharge"
+    },
+    {
+      "from": "EV.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.07",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "quarantined batch"
+    },
+    {
+      "from": "REP.08",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "uneconomic repair"
+    },
+    {
+      "from": "FIN.20",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "material reduction or new obligation"
+    },
+    {
+      "from": "ORD.10",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "warehouse short pick"
+    },
+    {
+      "from": "EV.08",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "include accessory in authorized parcel"
+    },
+    {
+      "from": "EV.08",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "customer retains it under contract",
+      "resume": "EV.01"
+    },
+    {
+      "from": "EV.08",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "customer disputes condition"
+    },
+    {
+      "from": "EV.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.11",
+      "to": "EV.10",
+      "kind": "transition",
+      "label": "modification could explain the failure"
+    },
+    {
+      "from": "EV.10",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "independent diagnostic excludes causation"
+    },
+    {
+      "from": "EV.10",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "modification caused claimed fault"
+    },
+    {
+      "from": "EV.10",
+      "to": "TASK.independent_technical_attribution",
+      "kind": "transition",
+      "label": "attribution unresolved"
+    },
+    {
+      "from": "EV.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "non destructive isolated bench test"
+    },
+    {
+      "from": "EV.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "destructive test within written authorization"
+    },
+    {
+      "from": "EV.09",
+      "to": "TASK.obtain_specific_inspection_permission",
+      "kind": "transition",
+      "label": "destructive test outside authorization"
+    },
+    {
+      "from": "EV.09",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unsafe energized test"
+    },
+    {
+      "from": "EV.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EV.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EV.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EV.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.25",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "buyer contests adjustment"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EV.05",
+      "kind": "continuation",
+      "label": "Return to EV.05 when called by EL.07",
+      "caller": "EL.07"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EV.05",
+      "kind": "continuation",
+      "label": "Return to EV.05 when called by EL.07",
+      "caller": "EL.07"
+    },
+    {
+      "from": "PAY.05",
+      "to": "EV.05",
+      "kind": "continuation",
+      "label": "Return to EV.05 when called by EL.07",
+      "caller": "EL.07"
+    },
+    {
+      "from": "REP.06",
+      "to": "EV.03",
+      "kind": "continuation",
+      "label": "Return to EV.03 when called by EV.02",
+      "caller": "EV.02"
+    },
+    {
+      "from": "EV.10",
+      "to": "REP.01",
+      "kind": "continuation",
+      "label": "Return to REP.01 when called by EV.04",
+      "caller": "EV.04"
+    },
+    {
+      "from": "EV.07",
+      "to": "REP.02",
+      "kind": "continuation",
+      "label": "Return to REP.02 when called by EV.05",
+      "caller": "EV.05"
+    },
+    {
+      "from": "EV.09",
+      "to": "WH.06",
+      "kind": "continuation",
+      "label": "Return to WH.06 when called by WH.08",
+      "caller": "WH.08"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EV.01",
+      "kind": "continuation",
+      "label": "Return to EV.01 when called by EV.08",
+      "caller": "EV.08"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EV.01",
+      "kind": "continuation",
+      "label": "Return to EV.01 when called by EV.08",
+      "caller": "EV.08"
+    },
+    {
+      "from": "PAY.05",
+      "to": "EV.01",
+      "kind": "continuation",
+      "label": "Return to EV.01 when called by EV.08",
+      "caller": "EV.08"
+    }
+  ],
+  "policy": {
+    "id": "POL-EVIDENCE",
+    "version": "3.0.0",
+    "owner": "Remedy specialist",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "follow_up_hours": 48
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

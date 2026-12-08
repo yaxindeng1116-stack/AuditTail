@@ -1,0 +1,649 @@
+{"case_id":"CASE-0001","node_id":"PAY.08","status":"known","value":"reverse specific original line shares","available_at":0,"revision":1,"evidence":"The original line allocation records 8960 card and 2240 credit including tax and freight."}
+{"case_id":"CASE-0001","node_id":"PAY.07","status":"known","value":"open installments","available_at":0,"revision":1,"evidence":"Unpaid installments remain on that plan."}
+{"case_id":"CASE-0001","node_id":"PAY.09","status":"known","value":"same currency on sale and capture","available_at":0,"revision":1,"evidence":"The sale, card and credit ledgers are USD."}
+{"case_id":"CASE-0001","node_id":"PAY.10","status":"known","value":"reconciled by source and currency","available_at":5,"revision":1,"evidence":"The pair of receipts equals 10000 in the two original source ledgers."}
+{"case_id":"CASE-0001","node_id":"PAY.11","status":"known","value":"protected purchase with merchant shortfall","available_at":0,"revision":1,"evidence":"The merchant had already received the sale proceeds. The available merchant refund reserve is 1500 minor units against the 10000 liability.","raw":{"amount_minor":10000,"unreleased_minor":0,"reserve_minor":1500,"protected":true}}
+{"case_id":"CASE-0001","node_id":"PAY.12","status":"known","value":"transaction service advance within remaining cover","available_at":0,"revision":1,"evidence":"The recorded purchase protection covers verified quality refunds up to 20000 remaining minor units on this merchant contract."}
+{"case_id":"CASE-0001","node_id":"PAY.13","status":"known","value":"purchased stored value","available_at":0,"revision":1,"evidence":"The 2240 stored-credit capture is traced to purchased corporate stored value, with no promotional funding mixed into that leg.","raw":{"origin":"purchase"}}
+{"case_id":"CASE-0001","node_id":"PAY.14","status":"known","value":"provider cancels unearned charges","available_at":0,"revision":1,"evidence":"The installment provider confirms cancellation of future unearned finance charges upon applying the 7760 principal credit.","raw":{"interest_bearing":true,"provider_confirmed":true,"unearned_charges_cancelled":true}}
+{"case_id":"CASE-0001","node_id":"PAY.15","status":"known","value":"same purchasing entity","available_at":0,"revision":1,"evidence":"The original corporate stored-value wallet remains owned by the purchasing enterprise at commitment time.","raw":{"ownership_disputed":false,"same_buyer":true,"verified_successor":false}}
+{"case_id":"CASE-0007","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0007","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0023","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0023","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0039","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0039","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0055","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0055","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0071","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0071","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0087","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0087","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0103","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0103","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0119","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0119","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0135","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0135","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0151","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0151","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0167","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0167","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0183","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0183","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0199","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0199","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0215","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0215","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0231","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0231","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0247","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0247","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0263","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0263","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0279","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0279","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0295","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0295","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0311","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0311","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0327","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0327","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0343","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0343","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0359","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0359","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0375","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0375","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0391","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0391","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0407","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0407","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0423","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0423","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0439","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0439","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0455","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0455","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0471","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0471","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0487","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0487","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0503","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0503","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0519","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0519","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0535","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0535","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0551","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0551","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0567","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0567","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0583","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0583","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0599","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0599","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0615","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0615","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0631","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0631","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0647","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0647","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0663","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0663","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0679","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0679","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0695","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0695","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0711","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0711","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0727","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0727","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0743","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0743","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0759","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0759","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0775","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0775","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0791","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0791","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0807","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0807","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0823","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0823","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0839","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0839","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0855","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0855","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0871","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0871","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0887","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0887","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0903","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0903","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0919","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0919","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0935","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0935","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0951","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0951","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0967","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0967","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0983","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0983","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0999","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-0999","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1015","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1015","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1031","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1031","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1047","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1047","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1063","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1063","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1079","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1079","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1095","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1095","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1111","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1111","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1127","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1127","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1143","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1143","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1159","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1159","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1175","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1175","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1191","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1191","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1207","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1207","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1223","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1223","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1239","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1239","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1255","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1255","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1271","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1271","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1287","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1287","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1303","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1303","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1319","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1319","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1335","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1335","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1351","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1351","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1367","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1367","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1383","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1383","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1399","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1399","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1415","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1415","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1431","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1431","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1447","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1447","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1463","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1463","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1479","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1479","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1495","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1495","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1511","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1511","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1527","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1527","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1543","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1543","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1559","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1559","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1575","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1575","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1591","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1591","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1607","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1607","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1623","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1623","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1639","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1639","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1655","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1655","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1671","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1671","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1687","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1687","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1703","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1703","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1719","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1719","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1735","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1735","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1751","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1751","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1767","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1767","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1783","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1783","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1799","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1799","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1815","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1815","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1831","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1831","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1847","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1847","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1863","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1863","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1879","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1879","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1895","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1895","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1911","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1911","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1927","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1927","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1943","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1943","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1959","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1959","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1975","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1975","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1991","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-1991","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2007","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2007","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2023","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2023","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2039","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2039","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2055","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2055","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2071","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2071","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2087","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2087","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2103","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2103","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2119","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2119","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2135","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2135","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2151","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2151","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2167","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2167","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2183","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2183","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2199","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2199","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2215","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2215","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2231","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2231","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2247","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2247","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2263","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2263","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2279","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2279","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2295","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2295","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2311","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2311","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2327","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2327","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2343","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2343","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2359","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2359","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2375","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2375","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2391","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2391","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2407","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2407","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2423","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2423","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2439","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2439","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2455","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2455","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2471","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2471","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2487","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2487","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2503","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2503","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2519","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2519","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2535","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2535","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2551","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2551","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2567","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2567","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2583","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2583","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2599","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2599","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2615","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2615","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2631","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2631","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2647","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2647","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2663","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2663","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2679","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2679","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2695","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2695","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2711","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2711","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2727","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2727","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2743","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2743","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2759","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2759","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2775","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2775","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2791","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2791","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2807","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2807","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2823","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2823","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2839","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2839","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2855","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2855","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2871","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2871","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2887","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2887","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2903","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2903","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2919","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2919","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2935","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2935","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2951","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2951","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2967","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2967","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2983","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2983","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2999","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-2999","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3015","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3015","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3031","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3031","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3047","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3047","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3063","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3063","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3079","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3079","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3095","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3095","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3111","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3111","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3127","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3127","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3143","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3143","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3159","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3159","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3175","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3175","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3191","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3191","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3207","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3207","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3223","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3223","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3239","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3239","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3255","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3255","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3271","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3271","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3287","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3287","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3303","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3303","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3319","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3319","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3335","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3335","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3351","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3351","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3367","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3367","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3383","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3383","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3399","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3399","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3415","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3415","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3431","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3431","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3447","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3447","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3463","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3463","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3479","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3479","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3495","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3495","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3511","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3511","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3527","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3527","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3543","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3543","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3559","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3559","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3575","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3575","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3591","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3591","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3607","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3607","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3623","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3623","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3639","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3639","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3655","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3655","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3671","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3671","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3687","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3687","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3703","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3703","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3719","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3719","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3735","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3735","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3751","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3751","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3767","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3767","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3783","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3783","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3799","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3799","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3815","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3815","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3831","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3831","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3847","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3847","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3863","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3863","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3879","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3879","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3895","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3895","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3911","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3911","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3927","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3927","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3943","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3943","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3959","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3959","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3975","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3975","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3991","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-3991","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4007","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4007","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4023","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4023","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4039","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4039","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4055","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4055","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4071","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4071","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4087","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4087","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4103","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4103","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4119","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4119","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4135","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4135","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4151","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4151","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4167","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4167","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4183","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4183","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4199","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4199","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4215","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4215","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4231","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4231","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4247","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4247","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4263","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4263","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4279","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4279","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4295","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4295","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4311","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4311","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4327","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4327","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4343","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4343","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4359","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4359","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4375","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4375","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4391","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4391","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4407","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4407","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4423","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4423","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4439","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4439","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4455","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4455","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4471","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4471","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4487","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4487","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4503","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4503","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4519","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4519","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4535","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4535","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4551","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4551","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4567","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4567","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4583","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4583","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4599","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4599","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4615","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4615","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4631","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4631","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4647","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4647","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4663","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4663","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4679","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4679","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4695","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4695","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4711","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4711","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4727","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4727","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4743","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4743","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4759","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4759","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4775","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4775","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4791","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4791","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4807","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4807","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4823","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4823","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4839","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4839","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4855","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4855","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4871","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4871","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4887","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4887","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4903","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4903","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4919","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4919","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4935","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4935","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4951","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4951","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4967","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4967","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4983","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4983","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4999","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-4999","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5015","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5015","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5031","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5031","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5047","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5047","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5063","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5063","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5079","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5079","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5095","node_id":"PAY.01","status":"known","value":"duplicate captures","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5095","node_id":"PAY.04","status":"known","value":"hold plus capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5111","node_id":"PAY.01","status":"known","value":"orphan capture","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}
+{"case_id":"CASE-5111","node_id":"PAY.03","status":"known","value":"orphan without fulfillment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped payment record."}

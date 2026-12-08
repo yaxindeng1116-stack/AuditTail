@@ -1,0 +1,1745 @@
+{
+  "version": "3.0.0",
+  "id": "reverse",
+  "entry": "REV.01",
+  "owner": "Reverse transport coordinator",
+  "nodes": [
+    {
+      "id": "REV.01",
+      "module": "reverse",
+      "type": "decision",
+      "title": "Which reverse network can carry the authorized unit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which reverse network can carry the authorized unit?",
+      "required_observations": [
+        "state_rev_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "domestic prepaid",
+          "guard": {
+            "field": "state_rev_01",
+            "equals": "domestic prepaid"
+          },
+          "kind": "transition",
+          "target": "REV.03",
+          "effect": "Apply \"domestic prepaid\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "cross-border merchant lane",
+          "guard": {
+            "field": "state_rev_01",
+            "equals": "cross-border merchant lane"
+          },
+          "kind": "call",
+          "target": "REV.10",
+          "resume": "REV.02",
+          "effect": "Select the permitted international return lane."
+        },
+        {
+          "outcome": "special handling",
+          "guard": {
+            "field": "state_rev_01",
+            "equals": "special handling"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"special handling\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "local disposal only",
+          "guard": {
+            "field": "state_rev_01",
+            "equals": "local disposal only"
+          },
+          "kind": "transition",
+          "target": "WH.07",
+          "effect": "Apply \"local disposal only\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "self-ship exception",
+          "guard": {
+            "field": "state_rev_01",
+            "equals": "self-ship exception"
+          },
+          "kind": "transition",
+          "target": "REV.07",
+          "effect": "Apply \"self-ship exception\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_specialist_route",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "obtain specialist route",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain specialist route to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.02",
+      "module": "reverse",
+      "type": "decision",
+      "title": "What border treatment applies to the returning commodity?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What border treatment applies to the returning commodity?",
+      "required_observations": [
+        "state_rev_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "returned goods relief",
+          "guard": {
+            "field": "state_rev_02",
+            "equals": "returned goods relief"
+          },
+          "kind": "call",
+          "target": "BIZ.03",
+          "resume": "REV.08",
+          "effect": "Use the reimport procedure and verify its importer."
+        },
+        {
+          "outcome": "ordinary import",
+          "guard": {
+            "field": "state_rev_02",
+            "equals": "ordinary import"
+          },
+          "kind": "transition",
+          "target": "REV.03",
+          "effect": "Apply \"ordinary import\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "restricted movement",
+          "guard": {
+            "field": "state_rev_02",
+            "equals": "restricted movement"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_specialist_route",
+          "effect": "obtain specialist route"
+        },
+        {
+          "outcome": "missing importer authority",
+          "guard": {
+            "field": "state_rev_02",
+            "equals": "missing importer authority"
+          },
+          "kind": "call",
+          "target": "BIZ.03",
+          "resume": "REV.08",
+          "effect": "Hold the declaration until an authorized importer accepts responsibility."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.hold_for_customs_broker",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "hold for customs broker",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign hold for customs broker to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.08",
+      "module": "reverse",
+      "type": "decision",
+      "title": "What establishes eligibility for reimport relief?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What establishes eligibility for reimport relief?",
+      "required_observations": [
+        "state_rev_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "original export reference",
+          "guard": {
+            "field": "state_rev_08",
+            "equals": "original export reference"
+          },
+          "kind": "transition",
+          "target": "REV.03",
+          "effect": "Attach the original export record to the relief declaration."
+        },
+        {
+          "outcome": "broker-certified substitute",
+          "guard": {
+            "field": "state_rev_08",
+            "equals": "broker-certified substitute"
+          },
+          "kind": "transition",
+          "target": "REV.03",
+          "effect": "Attach the broker's certified substitute and retain its provenance."
+        },
+        {
+          "outcome": "unmatched export",
+          "guard": {
+            "field": "state_rev_08",
+            "equals": "unmatched export"
+          },
+          "kind": "transition",
+          "target": "TASK.hold_for_customs_broker",
+          "effect": "hold for customs broker"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.dispatch_return_packaging",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "dispatch return packaging",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign dispatch return packaging to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.03",
+      "module": "reverse",
+      "type": "decision",
+      "title": "What packaging is suitable for the selected carrier lane?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What packaging is suitable for the selected carrier lane?",
+      "required_observations": [
+        "state_rev_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "original compliant packaging",
+          "guard": {
+            "field": "state_rev_03",
+            "equals": "original compliant packaging"
+          },
+          "kind": "call",
+          "target": "REV.09",
+          "resume": "REV.11",
+          "effect": "Authorize the existing packaging."
+        },
+        {
+          "outcome": "merchant supplies pack",
+          "guard": {
+            "field": "state_rev_03",
+            "equals": "merchant supplies pack"
+          },
+          "kind": "transition",
+          "target": "TASK.dispatch_return_packaging",
+          "effect": "dispatch return packaging"
+        },
+        {
+          "outcome": "hazard classification",
+          "guard": {
+            "field": "state_rev_03",
+            "equals": "hazard classification"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"hazard classification\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "oversize crate",
+          "guard": {
+            "field": "state_rev_03",
+            "equals": "oversize crate"
+          },
+          "kind": "transition",
+          "target": "REV.07",
+          "effect": "Apply \"oversize crate\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "REV.04",
+      "module": "reverse",
+      "type": "decision",
+      "title": "Who bears approved reverse freight under the accepted cause?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Who bears approved reverse freight under the accepted cause?",
+      "required_observations": [
+        "state_rev_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "merchant pays carrier",
+          "guard": {
+            "field": "state_rev_04",
+            "equals": "merchant pays carrier"
+          },
+          "kind": "transition",
+          "target": "REV.05",
+          "effect": "Book the expense against the merchant."
+        },
+        {
+          "outcome": "buyer prepaid reimbursable",
+          "guard": {
+            "field": "state_rev_04",
+            "equals": "buyer prepaid reimbursable"
+          },
+          "kind": "transition",
+          "target": "REV.07",
+          "effect": "Apply \"buyer prepaid reimbursable\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "buyer pays disclosed fee",
+          "guard": {
+            "field": "state_rev_04",
+            "equals": "buyer pays disclosed fee"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"buyer pays disclosed fee\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "disputed payer",
+          "guard": {
+            "field": "state_rev_04",
+            "equals": "disputed payer"
+          },
+          "kind": "transition",
+          "target": "EV.04",
+          "effect": "Apply \"disputed payer\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "REV.05",
+      "module": "reverse",
+      "type": "decision",
+      "title": "How will custody transfer at the return origin?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How will custody transfer at the return origin?",
+      "required_observations": [
+        "state_rev_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "scheduled pickup",
+          "guard": {
+            "field": "state_rev_05",
+            "equals": "scheduled pickup"
+          },
+          "kind": "call",
+          "target": "LOG.09",
+          "resume": "REV.06",
+          "effect": "Use the pickup service instead of a drop-off label."
+        },
+        {
+          "outcome": "approved dropoff",
+          "guard": {
+            "field": "state_rev_05",
+            "equals": "approved dropoff"
+          },
+          "kind": "transition",
+          "target": "REV.06",
+          "effect": "Apply \"approved dropoff\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "pickup inaccessible",
+          "guard": {
+            "field": "state_rev_05",
+            "equals": "pickup inaccessible"
+          },
+          "kind": "transition",
+          "target": "REV.07",
+          "effect": "Apply \"pickup inaccessible\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.rebook_agreed_pickup",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "rebook agreed pickup",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign rebook agreed pickup to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.06",
+      "module": "reverse",
+      "type": "decision",
+      "title": "Which carrier event now controls the return?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which carrier event now controls the return?",
+      "required_observations": [
+        "state_rev_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "verified acceptance",
+          "guard": {
+            "field": "state_rev_06",
+            "equals": "verified acceptance"
+          },
+          "kind": "transition",
+          "target": "WH.01",
+          "effect": "Transfer custody and start inbound tracking."
+        },
+        {
+          "outcome": "pickup missed",
+          "guard": {
+            "field": "state_rev_06",
+            "equals": "pickup missed"
+          },
+          "kind": "transition",
+          "target": "TASK.rebook_agreed_pickup",
+          "effect": "rebook agreed pickup"
+        },
+        {
+          "outcome": "rejected packaging",
+          "guard": {
+            "field": "state_rev_06",
+            "equals": "rejected packaging"
+          },
+          "kind": "transition",
+          "target": "REV.03",
+          "effect": "Apply \"rejected packaging\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "lost in transit",
+          "guard": {
+            "field": "state_rev_06",
+            "equals": "lost in transit"
+          },
+          "kind": "transition",
+          "target": "LOG.02",
+          "effect": "Apply \"lost in transit\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.quote_permitted_alternatives",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "quote permitted alternatives",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign quote permitted alternatives to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.07",
+      "module": "reverse",
+      "type": "decision",
+      "title": "What alternative handoff can the program fund?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What alternative handoff can the program fund?",
+      "required_observations": [
+        "state_rev_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "capped self shipping",
+          "guard": {
+            "field": "state_rev_07",
+            "equals": "capped self shipping"
+          },
+          "kind": "transition",
+          "target": "REV.06",
+          "effect": "Apply \"capped self shipping\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "special collection",
+          "guard": {
+            "field": "state_rev_07",
+            "equals": "special collection"
+          },
+          "kind": "transition",
+          "target": "REV.05",
+          "effect": "Apply \"special collection\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unapproved carrier",
+          "guard": {
+            "field": "state_rev_07",
+            "equals": "unapproved carrier"
+          },
+          "kind": "transition",
+          "target": "TASK.quote_permitted_alternatives",
+          "effect": "quote permitted alternatives"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.book_insured_collection",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "book insured collection",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign book insured collection to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.09",
+      "module": "reverse",
+      "type": "decision",
+      "title": "What declared value cover is available on the authorized carrier lane?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What declared value cover is available on the authorized carrier lane?",
+      "required_observations": [
+        "state_rev_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "within basic cover",
+          "guard": {
+            "field": "state_rev_09",
+            "equals": "within basic cover"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Use the standard shipment value cover."
+        },
+        {
+          "outcome": "merchant blanket cover",
+          "guard": {
+            "field": "state_rev_09",
+            "equals": "merchant blanket cover"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Attach the return to the merchant's blanket insurance cover."
+        },
+        {
+          "outcome": "separate insured service required",
+          "guard": {
+            "field": "state_rev_09",
+            "equals": "separate insured service required"
+          },
+          "kind": "transition",
+          "target": "TASK.book_insured_collection",
+          "effect": "book insured collection"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_approved_battery_packaging",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "arrange approved battery packaging",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange approved battery packaging to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.10",
+      "module": "reverse",
+      "type": "decision",
+      "title": "Which battery configuration is declared for the reverse parcel?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which battery configuration is declared for the reverse parcel?",
+      "required_observations": [
+        "state_rev_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "cell installed in equipment",
+          "guard": {
+            "field": "state_rev_10",
+            "equals": "cell installed in equipment"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Use the equipment battery declaration and prevent loose-cell routing."
+        },
+        {
+          "outcome": "loose spare cell",
+          "guard": {
+            "field": "state_rev_10",
+            "equals": "loose spare cell"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_approved_battery_packaging",
+          "effect": "arrange approved battery packaging"
+        },
+        {
+          "outcome": "damaged or swollen cell",
+          "guard": {
+            "field": "state_rev_10",
+            "equals": "damaged or swollen cell"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"damaged or swollen cell\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no battery",
+          "guard": {
+            "field": "state_rev_10",
+            "equals": "no battery"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Use ordinary electronics transport classification."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_decontamination_before_collection",
+      "module": "reverse",
+      "type": "work_item",
+      "title": "arrange decontamination before collection",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange decontamination before collection to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REV.11",
+      "module": "reverse",
+      "type": "decision",
+      "title": "What liquid or process contamination remains in the returned equipment?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What liquid or process contamination remains in the returned equipment?",
+      "required_observations": [
+        "state_rev_11"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rev_11"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rev_11",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Reverse transport coordinator",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "dry electronic module",
+          "guard": {
+            "field": "state_rev_11",
+            "equals": "dry electronic module"
+          },
+          "kind": "transition",
+          "target": "REV.04",
+          "effect": "Release the electronic equipment lane without decontamination."
+        },
+        {
+          "outcome": "safe removable residue",
+          "guard": {
+            "field": "state_rev_11",
+            "equals": "safe removable residue"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_decontamination_before_collection",
+          "effect": "arrange decontamination before collection"
+        },
+        {
+          "outcome": "unknown industrial residue",
+          "guard": {
+            "field": "state_rev_11",
+            "equals": "unknown industrial residue"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"unknown industrial residue\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-24"
+      ],
+      "policy_id": "POL-REVERSE",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "existing return shipment"
+    },
+    {
+      "from": "MKT.07",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "gift due back"
+    },
+    {
+      "from": "LOG.05",
+      "to": "REV.02",
+      "kind": "transition",
+      "label": "restricted commodity"
+    },
+    {
+      "from": "EV.05",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "return for refund"
+    },
+    {
+      "from": "EV.06",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "same accepted terms"
+    },
+    {
+      "from": "REV.01",
+      "to": "REV.03",
+      "kind": "transition",
+      "label": "domestic prepaid"
+    },
+    {
+      "from": "REV.01",
+      "to": "REV.10",
+      "kind": "call",
+      "label": "cross-border merchant lane",
+      "resume": "REV.02"
+    },
+    {
+      "from": "REV.01",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "special handling"
+    },
+    {
+      "from": "REV.01",
+      "to": "WH.07",
+      "kind": "transition",
+      "label": "local disposal only"
+    },
+    {
+      "from": "REV.01",
+      "to": "REV.07",
+      "kind": "transition",
+      "label": "self-ship exception"
+    },
+    {
+      "from": "REV.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.02",
+      "to": "BIZ.03",
+      "kind": "call",
+      "label": "returned goods relief",
+      "resume": "REV.08"
+    },
+    {
+      "from": "REV.02",
+      "to": "REV.03",
+      "kind": "transition",
+      "label": "ordinary import"
+    },
+    {
+      "from": "REV.02",
+      "to": "TASK.obtain_specialist_route",
+      "kind": "transition",
+      "label": "restricted movement"
+    },
+    {
+      "from": "REV.02",
+      "to": "BIZ.03",
+      "kind": "call",
+      "label": "missing importer authority",
+      "resume": "REV.08"
+    },
+    {
+      "from": "REV.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.08",
+      "to": "REV.03",
+      "kind": "transition",
+      "label": "original export reference"
+    },
+    {
+      "from": "REV.08",
+      "to": "REV.03",
+      "kind": "transition",
+      "label": "broker-certified substitute"
+    },
+    {
+      "from": "REV.08",
+      "to": "TASK.hold_for_customs_broker",
+      "kind": "transition",
+      "label": "unmatched export"
+    },
+    {
+      "from": "REV.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.03",
+      "to": "REV.09",
+      "kind": "call",
+      "label": "original compliant packaging",
+      "resume": "REV.11"
+    },
+    {
+      "from": "REV.03",
+      "to": "TASK.dispatch_return_packaging",
+      "kind": "transition",
+      "label": "merchant supplies pack"
+    },
+    {
+      "from": "REV.03",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "hazard classification"
+    },
+    {
+      "from": "REV.03",
+      "to": "REV.07",
+      "kind": "transition",
+      "label": "oversize crate"
+    },
+    {
+      "from": "REV.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.04",
+      "to": "REV.05",
+      "kind": "transition",
+      "label": "merchant pays carrier"
+    },
+    {
+      "from": "REV.04",
+      "to": "REV.07",
+      "kind": "transition",
+      "label": "buyer prepaid reimbursable"
+    },
+    {
+      "from": "REV.04",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "buyer pays disclosed fee"
+    },
+    {
+      "from": "REV.04",
+      "to": "EV.04",
+      "kind": "transition",
+      "label": "disputed payer"
+    },
+    {
+      "from": "REV.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.05",
+      "to": "LOG.09",
+      "kind": "call",
+      "label": "scheduled pickup",
+      "resume": "REV.06"
+    },
+    {
+      "from": "REV.05",
+      "to": "REV.06",
+      "kind": "transition",
+      "label": "approved dropoff"
+    },
+    {
+      "from": "REV.05",
+      "to": "REV.07",
+      "kind": "transition",
+      "label": "pickup inaccessible"
+    },
+    {
+      "from": "REV.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.06",
+      "to": "WH.01",
+      "kind": "transition",
+      "label": "verified acceptance"
+    },
+    {
+      "from": "REV.06",
+      "to": "TASK.rebook_agreed_pickup",
+      "kind": "transition",
+      "label": "pickup missed"
+    },
+    {
+      "from": "REV.06",
+      "to": "REV.03",
+      "kind": "transition",
+      "label": "rejected packaging"
+    },
+    {
+      "from": "REV.06",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "lost in transit"
+    },
+    {
+      "from": "REV.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.07",
+      "to": "REV.06",
+      "kind": "transition",
+      "label": "capped self shipping"
+    },
+    {
+      "from": "REV.07",
+      "to": "REV.05",
+      "kind": "transition",
+      "label": "special collection"
+    },
+    {
+      "from": "REV.07",
+      "to": "TASK.quote_permitted_alternatives",
+      "kind": "transition",
+      "label": "unapproved carrier"
+    },
+    {
+      "from": "REV.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "WH.07",
+      "to": "REV.05",
+      "kind": "transition",
+      "label": "controlled collection"
+    },
+    {
+      "from": "REV.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "within basic cover"
+    },
+    {
+      "from": "REV.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "merchant blanket cover"
+    },
+    {
+      "from": "REV.09",
+      "to": "TASK.book_insured_collection",
+      "kind": "transition",
+      "label": "separate insured service required"
+    },
+    {
+      "from": "REV.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.10",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "cell installed in equipment"
+    },
+    {
+      "from": "REV.10",
+      "to": "TASK.arrange_approved_battery_packaging",
+      "kind": "transition",
+      "label": "loose spare cell"
+    },
+    {
+      "from": "REV.10",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "damaged or swollen cell"
+    },
+    {
+      "from": "REV.10",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "no battery"
+    },
+    {
+      "from": "REV.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.11",
+      "to": "REV.04",
+      "kind": "transition",
+      "label": "dry electronic module"
+    },
+    {
+      "from": "REV.11",
+      "to": "TASK.arrange_decontamination_before_collection",
+      "kind": "transition",
+      "label": "safe removable residue"
+    },
+    {
+      "from": "REV.11",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unknown industrial residue"
+    },
+    {
+      "from": "REV.11",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REV.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REV.11",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REV.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.10",
+      "to": "REV.02",
+      "kind": "continuation",
+      "label": "Return to REV.02 when called by REV.01",
+      "caller": "REV.01"
+    },
+    {
+      "from": "FIN.01",
+      "to": "REV.02",
+      "kind": "continuation",
+      "label": "Return to REV.02 when called by REV.01",
+      "caller": "REV.01"
+    },
+    {
+      "from": "PAY.05",
+      "to": "REV.02",
+      "kind": "continuation",
+      "label": "Return to REV.02 when called by REV.01",
+      "caller": "REV.01"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "REV.08",
+      "kind": "continuation",
+      "label": "Return to REV.08 when called by REV.02",
+      "caller": "REV.02"
+    },
+    {
+      "from": "BIZ.03",
+      "to": "REV.08",
+      "kind": "continuation",
+      "label": "Return to REV.08 when called by REV.02",
+      "caller": "REV.02"
+    },
+    {
+      "from": "REV.09",
+      "to": "REV.11",
+      "kind": "continuation",
+      "label": "Return to REV.11 when called by REV.03",
+      "caller": "REV.03"
+    },
+    {
+      "from": "LOG.09",
+      "to": "REV.06",
+      "kind": "continuation",
+      "label": "Return to REV.06 when called by REV.05",
+      "caller": "REV.05"
+    }
+  ],
+  "policy": {
+    "id": "POL-REVERSE",
+    "version": "3.0.0",
+    "owner": "Reverse transport coordinator",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "handoff_days": 14
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

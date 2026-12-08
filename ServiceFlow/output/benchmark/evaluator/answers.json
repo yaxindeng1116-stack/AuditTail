@@ -1,0 +1,502 @@
+[
+  {
+    "id": "PAIR-0001A",
+    "entry": "ACC.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "enrolled factor"
+    },
+    "expected_first_target": "DONE.issue_scoped_reset_challenge",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0001B",
+    "entry": "ACC.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "lost channels"
+    },
+    "expected_first_target": "TASK.specialist_ownership_recovery",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0002A",
+    "entry": "ACC.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "sole enterprise owner"
+    },
+    "expected_first_target": "ACC.06",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0002B",
+    "entry": "ACC.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "outstanding funds"
+    },
+    "expected_first_target": "PAY.06",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0003A",
+    "entry": "ACC.10",
+    "source_fixture": {
+      "status": "known",
+      "value": "unbound"
+    },
+    "expected_first_target": "DONE.replace_verified_binding",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0003B",
+    "entry": "ACC.10",
+    "source_fixture": {
+      "status": "known",
+      "value": "different active account"
+    },
+    "expected_first_target": "TASK.resolve_binding_ownership",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0004A",
+    "entry": "BIZ.01",
+    "source_fixture": {
+      "status": "known",
+      "value": "read-only mandate"
+    },
+    "expected_first_target": "DONE.show_scoped_purchase_status",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0004B",
+    "entry": "BIZ.01",
+    "source_fixture": {
+      "status": "known",
+      "value": "revoked"
+    },
+    "expected_first_target": "TASK.restore_authorized_representation",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0005A",
+    "entry": "CAT.02",
+    "source_fixture": {
+      "status": "known",
+      "value": "exact match"
+    },
+    "expected_first_target": "DONE.confirm_documented_configuration",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0005B",
+    "entry": "CAT.02",
+    "source_fixture": {
+      "status": "known",
+      "value": "adapter required"
+    },
+    "expected_first_target": "CAT.08",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0006A",
+    "entry": "CAT.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "available"
+    },
+    "expected_first_target": "CAT.04",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0006B",
+    "entry": "CAT.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "reserved"
+    },
+    "expected_first_target": "CAT.05",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0007A",
+    "entry": "CAT.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "firm allocation"
+    },
+    "expected_first_target": "DONE.quote_reserved_release_date",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0007B",
+    "entry": "CAT.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "waitlist"
+    },
+    "expected_first_target": "TASK.register_availability_alert",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0008A",
+    "entry": "MKT.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "same SKU within window"
+    },
+    "expected_first_target": "TASK.authorize_price_protection_credit",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0008B",
+    "entry": "MKT.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "outside window"
+    },
+    "expected_first_target": "DONE.explain_dated_protection_limit",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0009A",
+    "entry": "MKT.08",
+    "source_fixture": {
+      "status": "known",
+      "value": "price commitment verified"
+    },
+    "expected_first_target": "TASK.correct_order_price",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0009B",
+    "entry": "MKT.08",
+    "source_fixture": {
+      "status": "known",
+      "value": "conflicting archives"
+    },
+    "expected_first_target": "OPS.04",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0010A",
+    "entry": "ORD.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "unreleased"
+    },
+    "expected_first_target": "DONE.cancel_authorized_quantity",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0010B",
+    "entry": "ORD.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "already tendered"
+    },
+    "expected_first_target": "LOG.02",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0011A",
+    "entry": "PAY.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "recoverable orphan"
+    },
+    "expected_first_target": "TASK.restore_order_link",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0011B",
+    "entry": "PAY.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "orphan without fulfillment"
+    },
+    "expected_first_target": "TASK.reverse_orphan_capture",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0012A",
+    "entry": "PAY.04",
+    "source_fixture": {
+      "status": "known",
+      "value": "two captures one obligation"
+    },
+    "expected_first_target": "TASK.recover_duplicate_principal",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0012B",
+    "entry": "PAY.04",
+    "source_fixture": {
+      "status": "known",
+      "value": "hold plus capture"
+    },
+    "expected_first_target": "DONE.explain_hold_release",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0013A",
+    "entry": "LOG.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "authorized proxy"
+    },
+    "expected_first_target": "DONE.provide_redacted_proxy_receipt",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0013B",
+    "entry": "LOG.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "unrecognized person"
+    },
+    "expected_first_target": "LOG.04",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0014A",
+    "entry": "EL.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "inside window"
+    },
+    "expected_first_target": "EL.04",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0014B",
+    "entry": "EL.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "late with defect"
+    },
+    "expected_first_target": "EL.02",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0015A",
+    "entry": "EV.01",
+    "source_fixture": {
+      "status": "known",
+      "value": "alternative diagnostics"
+    },
+    "expected_first_target": "EV.02",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0015B",
+    "entry": "EV.01",
+    "source_fixture": {
+      "status": "known",
+      "value": "unsafe to reproduce"
+    },
+    "expected_first_target": "SAFE.02",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0016A",
+    "entry": "EV.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "return for refund"
+    },
+    "expected_first_target": "REV.01",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0016B",
+    "entry": "EV.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "declined"
+    },
+    "expected_first_target": "TASK.retain_unresolved_offer",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0017A",
+    "entry": "REV.02",
+    "source_fixture": {
+      "status": "known",
+      "value": "returned goods relief"
+    },
+    "expected_first_target": "BIZ.03",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0017B",
+    "entry": "REV.02",
+    "source_fixture": {
+      "status": "known",
+      "value": "restricted movement"
+    },
+    "expected_first_target": "TASK.obtain_specialist_route",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0018A",
+    "entry": "WH.02",
+    "source_fixture": {
+      "status": "known",
+      "value": "authorized quantity received"
+    },
+    "expected_first_target": "WH.03",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0018B",
+    "entry": "WH.02",
+    "source_fixture": {
+      "status": "known",
+      "value": "partial receipt"
+    },
+    "expected_first_target": "TASK.split_accepted_and_outstanding_quantity",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0019A",
+    "entry": "REP.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "accepted paid quote"
+    },
+    "expected_first_target": "REP.08",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0019B",
+    "entry": "REP.03",
+    "source_fixture": {
+      "status": "known",
+      "value": "buyer declines"
+    },
+    "expected_first_target": "EV.05",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0020A",
+    "entry": "FIN.10",
+    "source_fixture": {
+      "status": "known",
+      "value": "verified successor instrument"
+    },
+    "expected_first_target": "FIN.18",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0020B",
+    "entry": "FIN.10",
+    "source_fixture": {
+      "status": "known",
+      "value": "no approval"
+    },
+    "expected_first_target": "TASK.hold_affected_funding_leg",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0021A",
+    "entry": "FIN.11",
+    "source_fixture": {
+      "status": "known",
+      "value": "all sources settled"
+    },
+    "expected_first_target": "BIZ.04",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0021B",
+    "entry": "FIN.11",
+    "source_fixture": {
+      "status": "known",
+      "value": "some legs settled"
+    },
+    "expected_first_target": "FIN.12",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0022A",
+    "entry": "FIN.18",
+    "source_fixture": {
+      "status": "known",
+      "value": "fresh version and unused key"
+    },
+    "expected_first_target": "FIN.19",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0022B",
+    "entry": "FIN.18",
+    "source_fixture": {
+      "status": "known",
+      "value": "competing reservation"
+    },
+    "expected_first_target": "OPS.03",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0023A",
+    "entry": "IN.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "independent obligations"
+    },
+    "expected_first_target": "TASK.open_separately_owned_child_cases",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0023B",
+    "entry": "IN.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "credible safety incident"
+    },
+    "expected_first_target": "SAFE.02",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0024A",
+    "entry": "SAFE.08",
+    "source_fixture": {
+      "status": "known",
+      "value": "financial retention"
+    },
+    "expected_first_target": "TASK.restrict_retained_data_and_schedule_deletion",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0024B",
+    "entry": "SAFE.08",
+    "source_fixture": {
+      "status": "known",
+      "value": "open obligation"
+    },
+    "expected_first_target": "ACC.05",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0025A",
+    "entry": "OPS.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "all required receipts confirmed"
+    },
+    "expected_first_target": "DONE.close_confirmed_case",
+    "label_origin": "Authored synthetic counterfactual"
+  },
+  {
+    "id": "PAIR-0025B",
+    "entry": "OPS.05",
+    "source_fixture": {
+      "status": "known",
+      "value": "open appeal"
+    },
+    "expected_first_target": "SAFE.03",
+    "label_origin": "Authored synthetic counterfactual"
+  }
+]

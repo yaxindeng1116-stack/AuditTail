@@ -1,0 +1,963 @@
+{"case_id":"CASE-0001","node_id":"REP.06","status":"known","value":"merchant replacement certificate","available_at":0,"revision":1,"evidence":"The signed service certificate maps the shipped serial to the installed replacement."}
+{"case_id":"CASE-0001","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"The covered fault recurred following one authorized repair."}
+{"case_id":"CASE-0001","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"The repeat-failure clause allows either a refund or a replacement."}
+{"case_id":"CASE-0013","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0013","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0029","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0029","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0029","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0029","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0045","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0045","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0061","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0061","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0061","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0061","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0077","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0077","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0093","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0093","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0093","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0093","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0109","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0109","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0125","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0125","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0125","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0125","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0141","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0141","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0157","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0157","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0157","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0157","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0173","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0173","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0189","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0189","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0189","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0189","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0205","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0205","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0221","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0221","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0221","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0221","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0237","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0237","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0253","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0253","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0253","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0253","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0269","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0269","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0285","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0285","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0285","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0285","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0301","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0301","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0317","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0317","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0317","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0317","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0333","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0333","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0349","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0349","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0349","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0349","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0365","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0365","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0381","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0381","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0381","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0381","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0397","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0397","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0413","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0413","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0413","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0413","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0429","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0429","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0445","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0445","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0445","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0445","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0461","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0461","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0477","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0477","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0477","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0477","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0493","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0493","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0509","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0509","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0509","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0509","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0525","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0525","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0541","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0541","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0541","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0541","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0557","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0557","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0573","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0573","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0573","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0573","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0589","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0589","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0605","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0605","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0605","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0605","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0621","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0621","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0637","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0637","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0637","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0637","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0653","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0653","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0669","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0669","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0669","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0669","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0685","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0685","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0701","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0701","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0701","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0701","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0717","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0717","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0733","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0733","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0733","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0733","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0749","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0749","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0765","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0765","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0765","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0765","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0781","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0781","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0797","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0797","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0797","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0797","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0813","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0813","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0829","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0829","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0829","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0829","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0845","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0845","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0861","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0861","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0861","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0861","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0877","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0877","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0893","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0893","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0893","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0893","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0909","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0909","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0925","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0925","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0925","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0925","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0941","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0941","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0957","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0957","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0957","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0957","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0973","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0973","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0989","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0989","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0989","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-0989","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1005","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1005","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1021","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1021","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1021","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1021","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1037","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1037","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1053","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1053","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1053","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1053","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1069","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1069","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1085","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1085","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1085","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1085","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1101","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1101","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1117","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1117","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1117","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1117","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1133","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1133","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1149","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1149","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1149","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1149","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1165","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1165","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1181","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1181","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1181","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1181","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1197","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1197","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1213","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1213","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1213","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1213","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1229","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1229","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1245","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1245","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1245","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1245","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1261","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1261","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1277","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1277","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1277","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1277","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1293","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1293","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1309","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1309","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1309","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1309","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1325","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1325","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1341","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1341","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1341","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1341","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1357","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1357","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1373","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1373","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1373","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1373","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1389","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1389","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1405","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1405","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1405","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1405","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1421","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1421","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1437","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1437","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1437","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1437","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1453","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1453","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1469","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1469","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1469","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1469","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1485","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1485","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1501","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1501","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1501","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1501","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1517","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1517","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1533","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1533","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1533","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1533","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1549","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1549","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1565","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1565","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1565","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1565","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1581","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1581","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1597","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1597","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1597","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1597","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1613","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1613","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1629","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1629","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1629","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1629","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1645","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1645","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1661","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1661","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1661","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1661","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1677","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1677","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1693","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1693","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1693","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1693","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1709","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1709","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1725","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1725","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1725","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1725","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1741","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1741","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1757","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1757","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1757","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1757","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1773","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1773","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1789","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1789","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1789","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1789","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1805","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1805","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1821","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1821","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1821","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1821","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1837","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1837","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1853","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1853","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1853","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1853","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1869","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1869","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1885","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1885","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1885","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1885","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1901","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1901","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1917","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1917","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1917","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1917","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1933","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1933","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1949","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1949","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1949","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1949","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1965","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1965","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1981","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1981","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1981","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1981","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1997","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-1997","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2013","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2013","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2013","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2013","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2029","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2029","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2045","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2045","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2045","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2045","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2061","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2061","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2077","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2077","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2077","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2077","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2093","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2093","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2109","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2109","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2109","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2109","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2125","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2125","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2141","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2141","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2141","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2141","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2157","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2157","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2173","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2173","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2173","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2173","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2189","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2189","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2205","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2205","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2205","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2205","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2221","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2221","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2237","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2237","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2237","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2237","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2253","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2253","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2269","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2269","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2269","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2269","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2285","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2285","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2301","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2301","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2301","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2301","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2317","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2317","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2333","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2333","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2333","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2333","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2349","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2349","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2365","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2365","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2365","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2365","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2381","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2381","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2397","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2397","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2397","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2397","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2413","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2413","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2429","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2429","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2429","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2429","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2445","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2445","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2461","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2461","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2461","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2461","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2477","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2477","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2493","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2493","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2493","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2493","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2509","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2509","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2525","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2525","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2525","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2525","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2541","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2541","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2557","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2557","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2557","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2557","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2573","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2573","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2589","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2589","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2589","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2589","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2605","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2605","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2621","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2621","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2621","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2621","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2637","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2637","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2653","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2653","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2653","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2653","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2669","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2669","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2685","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2685","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2685","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2685","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2701","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2701","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2717","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2717","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2717","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2717","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2733","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2733","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2749","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2749","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2749","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2749","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2765","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2765","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2781","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2781","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2781","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2781","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2797","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2797","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2813","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2813","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2813","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2813","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2829","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2829","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2845","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2845","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2845","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2845","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2861","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2861","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2877","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2877","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2877","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2877","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2893","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2893","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2909","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2909","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2909","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2909","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2925","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2925","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2941","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2941","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2941","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2941","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2957","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2957","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2973","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2973","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2973","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2973","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2989","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-2989","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3005","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3005","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3005","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3005","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3021","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3021","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3037","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3037","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3037","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3037","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3053","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3053","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3069","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3069","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3069","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3069","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3085","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3085","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3101","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3101","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3101","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3101","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3117","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3117","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3133","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3133","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3133","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3133","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3149","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3149","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3165","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3165","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3165","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3165","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3181","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3181","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3197","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3197","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3197","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3197","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3213","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3213","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3229","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3229","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3229","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3229","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3245","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3245","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3261","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3261","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3261","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3261","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3277","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3277","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3293","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3293","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3293","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3293","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3309","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3309","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3325","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3325","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3325","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3325","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3341","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3341","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3357","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3357","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3357","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3357","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3373","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3373","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3389","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3389","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3389","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3389","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3405","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3405","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3421","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3421","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3421","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3421","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3437","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3437","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3453","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3453","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3453","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3453","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3469","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3469","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3485","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3485","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3485","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3485","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3501","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3501","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3517","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3517","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3517","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3517","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3533","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3533","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3549","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3549","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3549","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3549","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3565","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3565","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3581","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3581","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3581","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3581","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3597","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3597","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3613","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3613","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3613","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3613","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3629","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3629","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3645","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3645","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3645","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3645","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3661","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3661","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3677","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3677","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3677","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3677","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3693","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3693","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3709","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3709","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3709","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3709","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3725","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3725","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3741","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3741","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3741","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3741","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3757","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3757","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3773","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3773","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3773","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3773","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3789","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3789","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3805","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3805","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3805","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3805","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3821","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3821","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3837","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3837","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3837","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3837","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3853","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3853","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3869","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3869","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3869","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3869","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3885","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3885","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3901","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3901","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3901","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3901","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3917","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3917","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3933","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3933","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3933","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3933","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3949","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3949","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3965","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3965","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3965","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3965","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3981","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3981","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3997","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3997","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3997","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-3997","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4013","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4013","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4029","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4029","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4029","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4029","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4045","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4045","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4061","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4061","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4061","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4061","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4077","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4077","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4093","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4093","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4093","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4093","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4109","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4109","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4125","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4125","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4125","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4125","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4141","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4141","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4157","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4157","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4157","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4157","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4173","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4173","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4189","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4189","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4189","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4189","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4205","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4205","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4221","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4221","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4221","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4221","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4237","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4237","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4253","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4253","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4253","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4253","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4269","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4269","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4285","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4285","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4285","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4285","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4301","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4301","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4317","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4317","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4317","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4317","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4333","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4333","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4349","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4349","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4349","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4349","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4365","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4365","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4381","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4381","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4381","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4381","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4397","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4397","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4413","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4413","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4413","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4413","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4429","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4429","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4445","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4445","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4445","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4445","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4461","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4461","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4477","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4477","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4477","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4477","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4493","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4493","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4509","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4509","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4509","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4509","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4525","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4525","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4541","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4541","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4541","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4541","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4557","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4557","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4573","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4573","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4573","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4573","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4589","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4589","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4605","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4605","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4605","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4605","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4621","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4621","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4637","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4637","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4637","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4637","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4653","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4653","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4669","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4669","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4669","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4669","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4685","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4685","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4701","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4701","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4701","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4701","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4717","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4717","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4733","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4733","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4733","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4733","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4749","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4749","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4765","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4765","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4765","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4765","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4781","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4781","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4797","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4797","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4797","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4797","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4813","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4813","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4829","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4829","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4829","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4829","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4845","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4845","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4861","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4861","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4861","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4861","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4877","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4877","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4893","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4893","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4893","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4893","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4909","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4909","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4925","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4925","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4925","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4925","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4941","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4941","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4957","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4957","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4957","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4957","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4973","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4973","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4989","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4989","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4989","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-4989","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5005","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5005","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5021","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5021","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5021","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5021","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5037","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5037","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5053","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5053","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5053","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5053","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5069","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5069","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5085","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5085","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5085","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5085","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5101","node_id":"REP.01","status":"known","value":"noncovered work","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5101","node_id":"REP.03","status":"known","value":"quote required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5117","node_id":"REP.01","status":"known","value":"recurring covered failure","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5117","node_id":"REP.05","status":"known","value":"refund or replacement","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5117","node_id":"REP.02","status":"known","value":"same specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}
+{"case_id":"CASE-5117","node_id":"REP.07","status":"known","value":"saleable service stock","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped repair record."}

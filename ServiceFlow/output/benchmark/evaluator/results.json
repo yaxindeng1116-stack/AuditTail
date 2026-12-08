@@ -1,0 +1,252 @@
+[
+  {
+    "id": "PAIR-0001A",
+    "actual": "DONE.issue_scoped_reset_challenge",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0001B",
+    "actual": "TASK.specialist_ownership_recovery",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0002A",
+    "actual": "ACC.06",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0002B",
+    "actual": "PAY.06",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0003A",
+    "actual": "DONE.replace_verified_binding",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0003B",
+    "actual": "TASK.resolve_binding_ownership",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0004A",
+    "actual": "DONE.show_scoped_purchase_status",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0004B",
+    "actual": "TASK.restore_authorized_representation",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0005A",
+    "actual": "DONE.confirm_documented_configuration",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0005B",
+    "actual": "CAT.08",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0006A",
+    "actual": "CAT.04",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0006B",
+    "actual": "CAT.05",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0007A",
+    "actual": "DONE.quote_reserved_release_date",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0007B",
+    "actual": "TASK.register_availability_alert",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0008A",
+    "actual": "TASK.authorize_price_protection_credit",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0008B",
+    "actual": "DONE.explain_dated_protection_limit",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0009A",
+    "actual": "TASK.correct_order_price",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0009B",
+    "actual": "OPS.04",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0010A",
+    "actual": "DONE.cancel_authorized_quantity",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0010B",
+    "actual": "LOG.02",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0011A",
+    "actual": "TASK.restore_order_link",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0011B",
+    "actual": "TASK.reverse_orphan_capture",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0012A",
+    "actual": "TASK.recover_duplicate_principal",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0012B",
+    "actual": "DONE.explain_hold_release",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0013A",
+    "actual": "DONE.provide_redacted_proxy_receipt",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0013B",
+    "actual": "LOG.04",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0014A",
+    "actual": "EL.04",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0014B",
+    "actual": "EL.02",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0015A",
+    "actual": "EV.02",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0015B",
+    "actual": "SAFE.02",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0016A",
+    "actual": "REV.01",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0016B",
+    "actual": "TASK.retain_unresolved_offer",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0017A",
+    "actual": "BIZ.03",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0017B",
+    "actual": "TASK.obtain_specialist_route",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0018A",
+    "actual": "WH.03",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0018B",
+    "actual": "TASK.split_accepted_and_outstanding_quantity",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0019A",
+    "actual": "REP.08",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0019B",
+    "actual": "EV.05",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0020A",
+    "actual": "FIN.18",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0020B",
+    "actual": "TASK.hold_affected_funding_leg",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0021A",
+    "actual": "BIZ.04",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0021B",
+    "actual": "FIN.12",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0022A",
+    "actual": "FIN.19",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0022B",
+    "actual": "OPS.03",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0023A",
+    "actual": "TASK.open_separately_owned_child_cases",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0023B",
+    "actual": "SAFE.02",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0024A",
+    "actual": "TASK.restrict_retained_data_and_schedule_deletion",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0024B",
+    "actual": "ACC.05",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0025A",
+    "actual": "DONE.close_confirmed_case",
+    "passed": true
+  },
+  {
+    "id": "PAIR-0025B",
+    "actual": "SAFE.03",
+    "passed": true
+  }
+]

@@ -1,0 +1,2040 @@
+{
+  "version": "3.0.0",
+  "id": "marketing",
+  "entry": "MKT.01",
+  "owner": "Pricing operations",
+  "nodes": [
+    {
+      "id": "MKT.01",
+      "module": "marketing",
+      "type": "decision",
+      "title": "Which pricing mechanism is under dispute?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which pricing mechanism is under dispute?",
+      "required_observations": [
+        "state_mkt_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "coupon",
+          "guard": {
+            "field": "state_mkt_01",
+            "equals": "coupon"
+          },
+          "kind": "transition",
+          "target": "MKT.02",
+          "effect": "Apply \"coupon\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "offer combination",
+          "guard": {
+            "field": "state_mkt_01",
+            "equals": "offer combination"
+          },
+          "kind": "transition",
+          "target": "MKT.03",
+          "effect": "Apply \"offer combination\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "points",
+          "guard": {
+            "field": "state_mkt_01",
+            "equals": "points"
+          },
+          "kind": "transition",
+          "target": "MKT.04",
+          "effect": "Apply \"points\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "price protection",
+          "guard": {
+            "field": "state_mkt_01",
+            "equals": "price protection"
+          },
+          "kind": "transition",
+          "target": "MKT.05",
+          "effect": "Apply \"price protection\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "renewal benefit",
+          "guard": {
+            "field": "state_mkt_01",
+            "equals": "renewal benefit"
+          },
+          "kind": "transition",
+          "target": "MKT.06",
+          "effect": "Apply \"renewal benefit\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "gift",
+          "guard": {
+            "field": "state_mkt_01",
+            "equals": "gift"
+          },
+          "kind": "transition",
+          "target": "MKT.07",
+          "effect": "Apply \"gift\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "advertised price",
+          "guard": {
+            "field": "state_mkt_01",
+            "equals": "advertised price"
+          },
+          "kind": "transition",
+          "target": "MKT.08",
+          "effect": "Apply \"advertised price\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.explain_qualifying_spend",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "explain qualifying spend",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "explain qualifying spend",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.explain_merchant_scope",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "explain merchant scope",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "explain merchant scope",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "MKT.02",
+      "module": "marketing",
+      "type": "decision",
+      "title": "How did the coupon qualify at checkout?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How did the coupon qualify at checkout?",
+      "required_observations": [
+        "state_mkt_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "eligible",
+          "guard": {
+            "field": "state_mkt_02",
+            "equals": "eligible"
+          },
+          "kind": "transition",
+          "target": "MKT.03",
+          "effect": "Apply \"eligible\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "threshold missed",
+          "guard": {
+            "field": "state_mkt_02",
+            "equals": "threshold missed"
+          },
+          "kind": "transition",
+          "target": "DONE.explain_qualifying_spend",
+          "effect": "explain qualifying spend"
+        },
+        {
+          "outcome": "merchant excluded",
+          "guard": {
+            "field": "state_mkt_02",
+            "equals": "merchant excluded"
+          },
+          "kind": "transition",
+          "target": "DONE.explain_merchant_scope",
+          "effect": "explain merchant scope"
+        },
+        {
+          "outcome": "consumed elsewhere",
+          "guard": {
+            "field": "state_mkt_02",
+            "equals": "consumed elsewhere"
+          },
+          "kind": "transition",
+          "target": "OPS.02",
+          "effect": "Apply \"consumed elsewhere\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.quote_combined_discounts",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "quote combined discounts",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote combined discounts",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "MKT.03",
+      "module": "marketing",
+      "type": "decision",
+      "title": "Which combination is permitted by the recorded offer terms?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which combination is permitted by the recorded offer terms?",
+      "required_observations": [
+        "state_mkt_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "stackable",
+          "guard": {
+            "field": "state_mkt_03",
+            "equals": "stackable"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_combined_discounts",
+          "effect": "quote combined discounts"
+        },
+        {
+          "outcome": "exclusive",
+          "guard": {
+            "field": "state_mkt_03",
+            "equals": "exclusive"
+          },
+          "kind": "transition",
+          "target": "MKT.09",
+          "effect": "Apply \"exclusive\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "bundle only",
+          "guard": {
+            "field": "state_mkt_03",
+            "equals": "bundle only"
+          },
+          "kind": "transition",
+          "target": "MKT.07",
+          "effect": "Apply \"bundle only\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.explain_dated_expiry",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "explain dated expiry",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "explain dated expiry",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.await_vesting",
+      "module": "marketing",
+      "type": "work_item",
+      "title": "await vesting",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign await vesting to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.reconcile_rewards_journal",
+      "module": "marketing",
+      "type": "work_item",
+      "title": "reconcile rewards journal",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile rewards journal to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "MKT.04",
+      "module": "marketing",
+      "type": "decision",
+      "title": "What kind of points entry is contested?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What kind of points entry is contested?",
+      "required_observations": [
+        "state_mkt_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "expired",
+          "guard": {
+            "field": "state_mkt_04",
+            "equals": "expired"
+          },
+          "kind": "transition",
+          "target": "DONE.explain_dated_expiry",
+          "effect": "explain dated expiry"
+        },
+        {
+          "outcome": "unvested",
+          "guard": {
+            "field": "state_mkt_04",
+            "equals": "unvested"
+          },
+          "kind": "transition",
+          "target": "TASK.await_vesting",
+          "effect": "await vesting"
+        },
+        {
+          "outcome": "missing accrual",
+          "guard": {
+            "field": "state_mkt_04",
+            "equals": "missing accrual"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_rewards_journal",
+          "effect": "reconcile rewards journal"
+        },
+        {
+          "outcome": "refund reversal",
+          "guard": {
+            "field": "state_mkt_04",
+            "equals": "refund reversal"
+          },
+          "kind": "transition",
+          "target": "FIN.05",
+          "effect": "Apply \"refund reversal\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.authorize_price_protection_credit",
+      "module": "marketing",
+      "type": "work_item",
+      "title": "authorize price protection credit",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign authorize price protection credit to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "DONE.explain_dated_protection_limit",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "explain dated protection limit",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "explain dated protection limit",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "MKT.05",
+      "module": "marketing",
+      "type": "decision",
+      "title": "How does the comparison offer differ?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How does the comparison offer differ?",
+      "required_observations": [
+        "state_mkt_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "same SKU within window",
+          "guard": {
+            "field": "state_mkt_05",
+            "equals": "same SKU within window"
+          },
+          "kind": "transition",
+          "target": "TASK.authorize_price_protection_credit",
+          "effect": "authorize price protection credit"
+        },
+        {
+          "outcome": "outside window",
+          "guard": {
+            "field": "state_mkt_05",
+            "equals": "outside window"
+          },
+          "kind": "transition",
+          "target": "DONE.explain_dated_protection_limit",
+          "effect": "explain dated protection limit"
+        },
+        {
+          "outcome": "different configuration",
+          "guard": {
+            "field": "state_mkt_05",
+            "equals": "different configuration"
+          },
+          "kind": "transition",
+          "target": "CAT.02",
+          "effect": "Apply \"different configuration\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "archived quote disputed",
+          "guard": {
+            "field": "state_mkt_05",
+            "equals": "archived quote disputed"
+          },
+          "kind": "transition",
+          "target": "MKT.08",
+          "effect": "Apply \"archived quote disputed\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.disclose_renewal_price",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "disclose renewal price",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "disclose renewal price",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.confirm_fixed_renewal_terms",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "confirm fixed renewal terms",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "confirm fixed renewal terms",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.stop_future_renewal",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "stop future renewal",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "stop future renewal",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "MKT.06",
+      "module": "marketing",
+      "type": "decision",
+      "title": "How will the next subscription charge be determined?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How will the next subscription charge be determined?",
+      "required_observations": [
+        "state_mkt_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "introductory rate expires",
+          "guard": {
+            "field": "state_mkt_06",
+            "equals": "introductory rate expires"
+          },
+          "kind": "transition",
+          "target": "DONE.disclose_renewal_price",
+          "effect": "disclose renewal price"
+        },
+        {
+          "outcome": "active fixed term",
+          "guard": {
+            "field": "state_mkt_06",
+            "equals": "active fixed term"
+          },
+          "kind": "transition",
+          "target": "DONE.confirm_fixed_renewal_terms",
+          "effect": "confirm fixed renewal terms"
+        },
+        {
+          "outcome": "cancel at term",
+          "guard": {
+            "field": "state_mkt_06",
+            "equals": "cancel at term"
+          },
+          "kind": "transition",
+          "target": "DONE.stop_future_renewal",
+          "effect": "stop future renewal"
+        },
+        {
+          "outcome": "already captured",
+          "guard": {
+            "field": "state_mkt_06",
+            "equals": "already captured"
+          },
+          "kind": "transition",
+          "target": "MKT.10",
+          "effect": "Apply \"already captured\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.retain_gift",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "retain gift",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "retain gift",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "MKT.07",
+      "module": "marketing",
+      "type": "decision",
+      "title": "How does retained spend affect the attached gift right?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How does retained spend affect the attached gift right?",
+      "required_observations": [
+        "state_mkt_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "threshold retained",
+          "guard": {
+            "field": "state_mkt_07",
+            "equals": "threshold retained"
+          },
+          "kind": "transition",
+          "target": "DONE.retain_gift",
+          "effect": "retain gift"
+        },
+        {
+          "outcome": "gift due back",
+          "guard": {
+            "field": "state_mkt_07",
+            "equals": "gift due back"
+          },
+          "kind": "transition",
+          "target": "REV.01",
+          "effect": "Apply \"gift due back\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "agreed value adjustment",
+          "guard": {
+            "field": "state_mkt_07",
+            "equals": "agreed value adjustment"
+          },
+          "kind": "transition",
+          "target": "FIN.02",
+          "effect": "Apply \"agreed value adjustment\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.correct_order_price",
+      "module": "marketing",
+      "type": "work_item",
+      "title": "correct order price",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign correct order price to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "DONE.explain_effective_period",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "explain effective period",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "explain effective period",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "MKT.08",
+      "module": "marketing",
+      "type": "decision",
+      "title": "What does the sale-time listing establish?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What does the sale-time listing establish?",
+      "required_observations": [
+        "state_mkt_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "price commitment verified",
+          "guard": {
+            "field": "state_mkt_08",
+            "equals": "price commitment verified"
+          },
+          "kind": "transition",
+          "target": "TASK.correct_order_price",
+          "effect": "correct order price"
+        },
+        {
+          "outcome": "different period",
+          "guard": {
+            "field": "state_mkt_08",
+            "equals": "different period"
+          },
+          "kind": "transition",
+          "target": "DONE.explain_effective_period",
+          "effect": "explain effective period"
+        },
+        {
+          "outcome": "conflicting archives",
+          "guard": {
+            "field": "state_mkt_08",
+            "equals": "conflicting archives"
+          },
+          "kind": "transition",
+          "target": "OPS.04",
+          "effect": "Apply \"conflicting archives\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.quote_highest_saving",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "quote highest saving",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote highest saving",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.preserve_points_and_apply_other_offer",
+      "module": "marketing",
+      "type": "outcome",
+      "title": "preserve points and apply other offer",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "preserve points and apply other offer",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.request_offer_selection",
+      "module": "marketing",
+      "type": "work_item",
+      "title": "request offer selection",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request offer selection to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "MKT.09",
+      "module": "marketing",
+      "type": "decision",
+      "title": "How was the preferred exclusive benefit selected?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How was the preferred exclusive benefit selected?",
+      "required_observations": [
+        "state_mkt_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "highest immediate saving",
+          "guard": {
+            "field": "state_mkt_09",
+            "equals": "highest immediate saving"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_highest_saving",
+          "effect": "quote highest saving"
+        },
+        {
+          "outcome": "buyer retains points",
+          "guard": {
+            "field": "state_mkt_09",
+            "equals": "buyer retains points"
+          },
+          "kind": "transition",
+          "target": "DONE.preserve_points_and_apply_other_offer",
+          "effect": "preserve points and apply other offer"
+        },
+        {
+          "outcome": "buyer undecided",
+          "guard": {
+            "field": "state_mkt_09",
+            "equals": "buyer undecided"
+          },
+          "kind": "transition",
+          "target": "TASK.request_offer_selection",
+          "effect": "request offer selection"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "MKT.10",
+      "module": "marketing",
+      "type": "decision",
+      "title": "Which subscription period did the renewal fund?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which subscription period did the renewal fund?",
+      "required_observations": [
+        "state_mkt_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "future unstarted period",
+          "guard": {
+            "field": "state_mkt_10",
+            "equals": "future unstarted period"
+          },
+          "kind": "transition",
+          "target": "EL.05",
+          "effect": "Apply \"future unstarted period\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "active service period",
+          "guard": {
+            "field": "state_mkt_10",
+            "equals": "active service period"
+          },
+          "kind": "transition",
+          "target": "EL.10",
+          "effect": "Apply \"active service period\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "duplicate period",
+          "guard": {
+            "field": "state_mkt_10",
+            "equals": "duplicate period"
+          },
+          "kind": "transition",
+          "target": "PAY.04",
+          "effect": "Apply \"duplicate period\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_equivalent_benefit_remedy",
+      "module": "marketing",
+      "type": "work_item",
+      "title": "obtain equivalent benefit remedy",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain equivalent benefit remedy to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "MKT.11",
+      "module": "marketing",
+      "type": "decision",
+      "title": "What validity should the restored coupon carry under the original defect terms?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What validity should the restored coupon carry under the original defect terms?",
+      "required_observations": [
+        "state_mkt_11"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_mkt_11"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_mkt_11",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Pricing operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "restore with minimum remaining validity",
+          "guard": {
+            "field": "state_mkt_11",
+            "equals": "restore with minimum remaining validity"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Restore the coupon with a 30-day term from restoration."
+        },
+        {
+          "outcome": "original expiry still sufficient",
+          "guard": {
+            "field": "state_mkt_11",
+            "equals": "original expiry still sufficient"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Preserve the original later expiry."
+        },
+        {
+          "outcome": "merchant no longer accepts coupon",
+          "guard": {
+            "field": "state_mkt_11",
+            "equals": "merchant no longer accepts coupon"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_equivalent_benefit_remedy",
+          "effect": "obtain equivalent benefit remedy"
+        },
+        {
+          "outcome": "buyer chooses permitted points equivalent",
+          "guard": {
+            "field": "state_mkt_11",
+            "equals": "buyer chooses permitted points equivalent"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Credit the agreed points equivalent as a benefit."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-13"
+      ],
+      "policy_id": "POL-MARKETING",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "MKT.01",
+      "kind": "transition",
+      "label": "price or benefit"
+    },
+    {
+      "from": "CAT.01",
+      "to": "MKT.06",
+      "kind": "transition",
+      "label": "renewal price"
+    },
+    {
+      "from": "CAT.07",
+      "to": "MKT.06",
+      "kind": "transition",
+      "label": "subscription"
+    },
+    {
+      "from": "ACC.07",
+      "to": "MKT.06",
+      "kind": "transition",
+      "label": "cancel at renewal"
+    },
+    {
+      "from": "MKT.01",
+      "to": "MKT.02",
+      "kind": "transition",
+      "label": "coupon"
+    },
+    {
+      "from": "MKT.01",
+      "to": "MKT.03",
+      "kind": "transition",
+      "label": "offer combination"
+    },
+    {
+      "from": "MKT.01",
+      "to": "MKT.04",
+      "kind": "transition",
+      "label": "points"
+    },
+    {
+      "from": "MKT.01",
+      "to": "MKT.05",
+      "kind": "transition",
+      "label": "price protection"
+    },
+    {
+      "from": "MKT.01",
+      "to": "MKT.06",
+      "kind": "transition",
+      "label": "renewal benefit"
+    },
+    {
+      "from": "MKT.01",
+      "to": "MKT.07",
+      "kind": "transition",
+      "label": "gift"
+    },
+    {
+      "from": "MKT.01",
+      "to": "MKT.08",
+      "kind": "transition",
+      "label": "advertised price"
+    },
+    {
+      "from": "MKT.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.02",
+      "to": "MKT.03",
+      "kind": "transition",
+      "label": "eligible"
+    },
+    {
+      "from": "MKT.02",
+      "to": "DONE.explain_qualifying_spend",
+      "kind": "transition",
+      "label": "threshold missed"
+    },
+    {
+      "from": "MKT.02",
+      "to": "DONE.explain_merchant_scope",
+      "kind": "transition",
+      "label": "merchant excluded"
+    },
+    {
+      "from": "MKT.02",
+      "to": "OPS.02",
+      "kind": "transition",
+      "label": "consumed elsewhere"
+    },
+    {
+      "from": "MKT.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.03",
+      "to": "DONE.quote_combined_discounts",
+      "kind": "transition",
+      "label": "stackable"
+    },
+    {
+      "from": "MKT.03",
+      "to": "MKT.09",
+      "kind": "transition",
+      "label": "exclusive"
+    },
+    {
+      "from": "MKT.03",
+      "to": "MKT.07",
+      "kind": "transition",
+      "label": "bundle only"
+    },
+    {
+      "from": "MKT.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.04",
+      "to": "DONE.explain_dated_expiry",
+      "kind": "transition",
+      "label": "expired"
+    },
+    {
+      "from": "MKT.04",
+      "to": "TASK.await_vesting",
+      "kind": "transition",
+      "label": "unvested"
+    },
+    {
+      "from": "MKT.04",
+      "to": "TASK.reconcile_rewards_journal",
+      "kind": "transition",
+      "label": "missing accrual"
+    },
+    {
+      "from": "MKT.04",
+      "to": "FIN.05",
+      "kind": "transition",
+      "label": "refund reversal"
+    },
+    {
+      "from": "MKT.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.05",
+      "to": "TASK.authorize_price_protection_credit",
+      "kind": "transition",
+      "label": "same SKU within window"
+    },
+    {
+      "from": "MKT.05",
+      "to": "DONE.explain_dated_protection_limit",
+      "kind": "transition",
+      "label": "outside window"
+    },
+    {
+      "from": "MKT.05",
+      "to": "CAT.02",
+      "kind": "transition",
+      "label": "different configuration"
+    },
+    {
+      "from": "MKT.05",
+      "to": "MKT.08",
+      "kind": "transition",
+      "label": "archived quote disputed"
+    },
+    {
+      "from": "MKT.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.06",
+      "to": "DONE.disclose_renewal_price",
+      "kind": "transition",
+      "label": "introductory rate expires"
+    },
+    {
+      "from": "MKT.06",
+      "to": "DONE.confirm_fixed_renewal_terms",
+      "kind": "transition",
+      "label": "active fixed term"
+    },
+    {
+      "from": "MKT.06",
+      "to": "DONE.stop_future_renewal",
+      "kind": "transition",
+      "label": "cancel at term"
+    },
+    {
+      "from": "MKT.06",
+      "to": "MKT.10",
+      "kind": "transition",
+      "label": "already captured"
+    },
+    {
+      "from": "MKT.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.07",
+      "to": "DONE.retain_gift",
+      "kind": "transition",
+      "label": "threshold retained"
+    },
+    {
+      "from": "MKT.07",
+      "to": "REV.01",
+      "kind": "transition",
+      "label": "gift due back"
+    },
+    {
+      "from": "MKT.07",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "agreed value adjustment"
+    },
+    {
+      "from": "MKT.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.08",
+      "to": "TASK.correct_order_price",
+      "kind": "transition",
+      "label": "price commitment verified"
+    },
+    {
+      "from": "MKT.08",
+      "to": "DONE.explain_effective_period",
+      "kind": "transition",
+      "label": "different period"
+    },
+    {
+      "from": "MKT.08",
+      "to": "OPS.04",
+      "kind": "transition",
+      "label": "conflicting archives"
+    },
+    {
+      "from": "MKT.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.05",
+      "to": "MKT.01",
+      "kind": "transition",
+      "label": "different price"
+    },
+    {
+      "from": "EL.04",
+      "to": "MKT.07",
+      "kind": "transition",
+      "label": "promotional gift"
+    },
+    {
+      "from": "FIN.02",
+      "to": "MKT.07",
+      "kind": "transition",
+      "label": "unpriced gift"
+    },
+    {
+      "from": "FIN.04",
+      "to": "MKT.11",
+      "kind": "call",
+      "label": "restorable coupon",
+      "resume": "FIN.05"
+    },
+    {
+      "from": "MKT.09",
+      "to": "DONE.quote_highest_saving",
+      "kind": "transition",
+      "label": "highest immediate saving"
+    },
+    {
+      "from": "MKT.09",
+      "to": "DONE.preserve_points_and_apply_other_offer",
+      "kind": "transition",
+      "label": "buyer retains points"
+    },
+    {
+      "from": "MKT.09",
+      "to": "TASK.request_offer_selection",
+      "kind": "transition",
+      "label": "buyer undecided"
+    },
+    {
+      "from": "MKT.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.10",
+      "to": "EL.05",
+      "kind": "transition",
+      "label": "future unstarted period"
+    },
+    {
+      "from": "MKT.10",
+      "to": "EL.10",
+      "kind": "transition",
+      "label": "active service period"
+    },
+    {
+      "from": "MKT.10",
+      "to": "PAY.04",
+      "kind": "transition",
+      "label": "duplicate period"
+    },
+    {
+      "from": "MKT.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.11",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "restore with minimum remaining validity"
+    },
+    {
+      "from": "MKT.11",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "original expiry still sufficient"
+    },
+    {
+      "from": "MKT.11",
+      "to": "TASK.obtain_equivalent_benefit_remedy",
+      "kind": "transition",
+      "label": "merchant no longer accepts coupon"
+    },
+    {
+      "from": "MKT.11",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "buyer chooses permitted points equivalent"
+    },
+    {
+      "from": "MKT.11",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "MKT.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "MKT.11",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "MKT.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.11",
+      "to": "FIN.05",
+      "kind": "continuation",
+      "label": "Return to FIN.05 when called by FIN.04",
+      "caller": "FIN.04"
+    }
+  ],
+  "policy": {
+    "id": "POL-MARKETING",
+    "version": "3.0.0",
+    "owner": "Pricing operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "price_protection_days": 7,
+      "restored_coupon_min_days": 30
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

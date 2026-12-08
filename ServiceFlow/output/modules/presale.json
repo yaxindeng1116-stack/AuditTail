@@ -1,0 +1,1749 @@
+{
+  "version": "3.0.0",
+  "id": "presale",
+  "entry": "CAT.01",
+  "owner": "Catalog operations",
+  "nodes": [
+    {
+      "id": "CAT.01",
+      "module": "presale",
+      "type": "decision",
+      "title": "Which promise must be established before purchase?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which promise must be established before purchase?",
+      "required_observations": [
+        "state_cat_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "technical fit",
+          "guard": {
+            "field": "state_cat_01",
+            "equals": "technical fit"
+          },
+          "kind": "transition",
+          "target": "CAT.02",
+          "effect": "Apply \"technical fit\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "stock",
+          "guard": {
+            "field": "state_cat_01",
+            "equals": "stock"
+          },
+          "kind": "transition",
+          "target": "CAT.03",
+          "effect": "Apply \"stock\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "destination",
+          "guard": {
+            "field": "state_cat_01",
+            "equals": "destination"
+          },
+          "kind": "transition",
+          "target": "CAT.04",
+          "effect": "Apply \"destination\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "preorder",
+          "guard": {
+            "field": "state_cat_01",
+            "equals": "preorder"
+          },
+          "kind": "transition",
+          "target": "CAT.05",
+          "effect": "Apply \"preorder\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "custom specification",
+          "guard": {
+            "field": "state_cat_01",
+            "equals": "custom specification"
+          },
+          "kind": "transition",
+          "target": "CAT.06",
+          "effect": "Apply \"custom specification\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "digital territory",
+          "guard": {
+            "field": "state_cat_01",
+            "equals": "digital territory"
+          },
+          "kind": "transition",
+          "target": "CAT.07",
+          "effect": "Apply \"digital territory\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "renewal price",
+          "guard": {
+            "field": "state_cat_01",
+            "equals": "renewal price"
+          },
+          "kind": "transition",
+          "target": "MKT.06",
+          "effect": "Apply \"renewal price\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.confirm_documented_configuration",
+      "module": "presale",
+      "type": "outcome",
+      "title": "confirm documented configuration",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "confirm documented configuration",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.present_supported_variants",
+      "module": "presale",
+      "type": "outcome",
+      "title": "present supported variants",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "present supported variants",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.merchant_engineering_review",
+      "module": "presale",
+      "type": "work_item",
+      "title": "merchant engineering review",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign merchant engineering review to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "CAT.02",
+      "module": "presale",
+      "type": "decision",
+      "title": "What does the compatibility matrix establish?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What does the compatibility matrix establish?",
+      "required_observations": [
+        "state_cat_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "exact match",
+          "guard": {
+            "field": "state_cat_02",
+            "equals": "exact match"
+          },
+          "kind": "transition",
+          "target": "DONE.confirm_documented_configuration",
+          "effect": "confirm documented configuration"
+        },
+        {
+          "outcome": "adapter required",
+          "guard": {
+            "field": "state_cat_02",
+            "equals": "adapter required"
+          },
+          "kind": "transition",
+          "target": "CAT.08",
+          "effect": "Apply \"adapter required\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unsupported",
+          "guard": {
+            "field": "state_cat_02",
+            "equals": "unsupported"
+          },
+          "kind": "transition",
+          "target": "DONE.present_supported_variants",
+          "effect": "present supported variants"
+        },
+        {
+          "outcome": "inconclusive",
+          "guard": {
+            "field": "state_cat_02",
+            "equals": "inconclusive"
+          },
+          "kind": "transition",
+          "target": "TASK.merchant_engineering_review",
+          "effect": "merchant engineering review"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.quote_stock_transfer",
+      "module": "presale",
+      "type": "work_item",
+      "title": "quote stock transfer",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign quote stock transfer to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "DONE.offer_remaining_alternatives",
+      "module": "presale",
+      "type": "outcome",
+      "title": "offer remaining alternatives",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "offer remaining alternatives",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "CAT.03",
+      "module": "presale",
+      "type": "decision",
+      "title": "Which inventory pool can serve the destination?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which inventory pool can serve the destination?",
+      "required_observations": [
+        "state_cat_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "available",
+          "guard": {
+            "field": "state_cat_03",
+            "equals": "available"
+          },
+          "kind": "transition",
+          "target": "CAT.04",
+          "effect": "Apply \"available\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "transferable",
+          "guard": {
+            "field": "state_cat_03",
+            "equals": "transferable"
+          },
+          "kind": "transition",
+          "target": "TASK.quote_stock_transfer",
+          "effect": "quote stock transfer"
+        },
+        {
+          "outcome": "reserved",
+          "guard": {
+            "field": "state_cat_03",
+            "equals": "reserved"
+          },
+          "kind": "transition",
+          "target": "CAT.05",
+          "effect": "Apply \"reserved\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "discontinued",
+          "guard": {
+            "field": "state_cat_03",
+            "equals": "discontinued"
+          },
+          "kind": "transition",
+          "target": "DONE.offer_remaining_alternatives",
+          "effect": "offer remaining alternatives"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.quote_standard_window",
+      "module": "presale",
+      "type": "outcome",
+      "title": "quote standard window",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote standard window",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.provide_eligible_pickup_sites",
+      "module": "presale",
+      "type": "outcome",
+      "title": "provide eligible pickup sites",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "provide eligible pickup sites",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "CAT.04",
+      "module": "presale",
+      "type": "decision",
+      "title": "What delivery service covers the requested site?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What delivery service covers the requested site?",
+      "required_observations": [
+        "state_cat_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "standard",
+          "guard": {
+            "field": "state_cat_04",
+            "equals": "standard"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_standard_window",
+          "effect": "quote standard window"
+        },
+        {
+          "outcome": "scheduled installation",
+          "guard": {
+            "field": "state_cat_04",
+            "equals": "scheduled installation"
+          },
+          "kind": "transition",
+          "target": "CAT.06",
+          "effect": "Apply \"scheduled installation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "restricted lane",
+          "guard": {
+            "field": "state_cat_04",
+            "equals": "restricted lane"
+          },
+          "kind": "transition",
+          "target": "LOG.05",
+          "effect": "Apply \"restricted lane\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "outside network",
+          "guard": {
+            "field": "state_cat_04",
+            "equals": "outside network"
+          },
+          "kind": "transition",
+          "target": "DONE.provide_eligible_pickup_sites",
+          "effect": "provide eligible pickup sites"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.quote_reserved_release_date",
+      "module": "presale",
+      "type": "outcome",
+      "title": "quote reserved release date",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote reserved release date",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.quote_estimated_window",
+      "module": "presale",
+      "type": "outcome",
+      "title": "quote estimated window",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote estimated window",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.register_availability_alert",
+      "module": "presale",
+      "type": "work_item",
+      "title": "register availability alert",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign register availability alert to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "CAT.05",
+      "module": "presale",
+      "type": "decision",
+      "title": "What commitment is attached to the release allocation?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What commitment is attached to the release allocation?",
+      "required_observations": [
+        "state_cat_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "firm allocation",
+          "guard": {
+            "field": "state_cat_05",
+            "equals": "firm allocation"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_reserved_release_date",
+          "effect": "quote reserved release date"
+        },
+        {
+          "outcome": "estimated batch",
+          "guard": {
+            "field": "state_cat_05",
+            "equals": "estimated batch"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_estimated_window",
+          "effect": "quote estimated window"
+        },
+        {
+          "outcome": "waitlist",
+          "guard": {
+            "field": "state_cat_05",
+            "equals": "waitlist"
+          },
+          "kind": "transition",
+          "target": "TASK.register_availability_alert",
+          "effect": "register availability alert"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.quote_revision_and_lead_time",
+      "module": "presale",
+      "type": "outcome",
+      "title": "quote revision and lead time",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote revision and lead time",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.obtain_merchant_specification",
+      "module": "presale",
+      "type": "work_item",
+      "title": "obtain merchant specification",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain merchant specification to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "CAT.06",
+      "module": "presale",
+      "type": "decision",
+      "title": "Which component of the request changes the merchant promise?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which component of the request changes the merchant promise?",
+      "required_observations": [
+        "state_cat_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "approved option",
+          "guard": {
+            "field": "state_cat_06",
+            "equals": "approved option"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_revision_and_lead_time",
+          "effect": "quote revision and lead time"
+        },
+        {
+          "outcome": "bespoke fabrication",
+          "guard": {
+            "field": "state_cat_06",
+            "equals": "bespoke fabrication"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_merchant_specification",
+          "effect": "obtain merchant specification"
+        },
+        {
+          "outcome": "installation service",
+          "guard": {
+            "field": "state_cat_06",
+            "equals": "installation service"
+          },
+          "kind": "transition",
+          "target": "CAT.09",
+          "effect": "Apply \"installation service\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.quote_perpetual_terms",
+      "module": "presale",
+      "type": "outcome",
+      "title": "quote perpetual terms",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote perpetual terms",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.offer_region_eligible_license",
+      "module": "presale",
+      "type": "outcome",
+      "title": "offer region-eligible license",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "offer region-eligible license",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "CAT.07",
+      "module": "presale",
+      "type": "decision",
+      "title": "What license can be activated in the requested region?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What license can be activated in the requested region?",
+      "required_observations": [
+        "state_cat_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "permanent",
+          "guard": {
+            "field": "state_cat_07",
+            "equals": "permanent"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_perpetual_terms",
+          "effect": "quote perpetual terms"
+        },
+        {
+          "outcome": "subscription",
+          "guard": {
+            "field": "state_cat_07",
+            "equals": "subscription"
+          },
+          "kind": "transition",
+          "target": "MKT.06",
+          "effect": "Apply \"subscription\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "territory restricted",
+          "guard": {
+            "field": "state_cat_07",
+            "equals": "territory restricted"
+          },
+          "kind": "transition",
+          "target": "DONE.offer_region_eligible_license",
+          "effect": "offer region-eligible license"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.confirm_bundled_compatibility",
+      "module": "presale",
+      "type": "outcome",
+      "title": "confirm bundled compatibility",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "confirm bundled compatibility",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.offer_electrically_compatible_variant",
+      "module": "presale",
+      "type": "outcome",
+      "title": "offer electrically compatible variant",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "offer electrically compatible variant",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "CAT.08",
+      "module": "presale",
+      "type": "decision",
+      "title": "Which adapter can satisfy the documented interface requirements?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which adapter can satisfy the documented interface requirements?",
+      "required_observations": [
+        "state_cat_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "certified in catalog",
+          "guard": {
+            "field": "state_cat_08",
+            "equals": "certified in catalog"
+          },
+          "kind": "transition",
+          "target": "CAT.03",
+          "effect": "Apply \"certified in catalog\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "included with selected variant",
+          "guard": {
+            "field": "state_cat_08",
+            "equals": "included with selected variant"
+          },
+          "kind": "transition",
+          "target": "DONE.confirm_bundled_compatibility",
+          "effect": "confirm bundled compatibility"
+        },
+        {
+          "outcome": "unsupported voltage",
+          "guard": {
+            "field": "state_cat_08",
+            "equals": "unsupported voltage"
+          },
+          "kind": "transition",
+          "target": "DONE.offer_electrically_compatible_variant",
+          "effect": "offer electrically compatible variant"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.quote_installed_service",
+      "module": "presale",
+      "type": "outcome",
+      "title": "quote installed service",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "quote installed service",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.book_site_survey",
+      "module": "presale",
+      "type": "work_item",
+      "title": "book site survey",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign book site survey to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "CAT.09",
+      "module": "presale",
+      "type": "decision",
+      "title": "What does the site preparation record permit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What does the site preparation record permit?",
+      "required_observations": [
+        "state_cat_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_cat_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_cat_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Catalog operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "site ready",
+          "guard": {
+            "field": "state_cat_09",
+            "equals": "site ready"
+          },
+          "kind": "transition",
+          "target": "DONE.quote_installed_service",
+          "effect": "quote installed service"
+        },
+        {
+          "outcome": "survey required",
+          "guard": {
+            "field": "state_cat_09",
+            "equals": "survey required"
+          },
+          "kind": "transition",
+          "target": "TASK.book_site_survey",
+          "effect": "book site survey"
+        },
+        {
+          "outcome": "unsupported location",
+          "guard": {
+            "field": "state_cat_09",
+            "equals": "unsupported location"
+          },
+          "kind": "transition",
+          "target": "CAT.04",
+          "effect": "Apply \"unsupported location\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-12",
+        "HR-27"
+      ],
+      "policy_id": "POL-PRESALE",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "CAT.01",
+      "kind": "transition",
+      "label": "catalog consultation"
+    },
+    {
+      "from": "CAT.01",
+      "to": "CAT.02",
+      "kind": "transition",
+      "label": "technical fit"
+    },
+    {
+      "from": "CAT.01",
+      "to": "CAT.03",
+      "kind": "transition",
+      "label": "stock"
+    },
+    {
+      "from": "CAT.01",
+      "to": "CAT.04",
+      "kind": "transition",
+      "label": "destination"
+    },
+    {
+      "from": "CAT.01",
+      "to": "CAT.05",
+      "kind": "transition",
+      "label": "preorder"
+    },
+    {
+      "from": "CAT.01",
+      "to": "CAT.06",
+      "kind": "transition",
+      "label": "custom specification"
+    },
+    {
+      "from": "CAT.01",
+      "to": "CAT.07",
+      "kind": "transition",
+      "label": "digital territory"
+    },
+    {
+      "from": "CAT.01",
+      "to": "MKT.06",
+      "kind": "transition",
+      "label": "renewal price"
+    },
+    {
+      "from": "CAT.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "CAT.02",
+      "to": "DONE.confirm_documented_configuration",
+      "kind": "transition",
+      "label": "exact match"
+    },
+    {
+      "from": "CAT.02",
+      "to": "CAT.08",
+      "kind": "transition",
+      "label": "adapter required"
+    },
+    {
+      "from": "CAT.02",
+      "to": "DONE.present_supported_variants",
+      "kind": "transition",
+      "label": "unsupported"
+    },
+    {
+      "from": "CAT.02",
+      "to": "TASK.merchant_engineering_review",
+      "kind": "transition",
+      "label": "inconclusive"
+    },
+    {
+      "from": "CAT.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "CAT.03",
+      "to": "CAT.04",
+      "kind": "transition",
+      "label": "available"
+    },
+    {
+      "from": "CAT.03",
+      "to": "TASK.quote_stock_transfer",
+      "kind": "transition",
+      "label": "transferable"
+    },
+    {
+      "from": "CAT.03",
+      "to": "CAT.05",
+      "kind": "transition",
+      "label": "reserved"
+    },
+    {
+      "from": "CAT.03",
+      "to": "DONE.offer_remaining_alternatives",
+      "kind": "transition",
+      "label": "discontinued"
+    },
+    {
+      "from": "CAT.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "CAT.04",
+      "to": "DONE.quote_standard_window",
+      "kind": "transition",
+      "label": "standard"
+    },
+    {
+      "from": "CAT.04",
+      "to": "CAT.06",
+      "kind": "transition",
+      "label": "scheduled installation"
+    },
+    {
+      "from": "CAT.04",
+      "to": "LOG.05",
+      "kind": "transition",
+      "label": "restricted lane"
+    },
+    {
+      "from": "CAT.04",
+      "to": "DONE.provide_eligible_pickup_sites",
+      "kind": "transition",
+      "label": "outside network"
+    },
+    {
+      "from": "CAT.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "CAT.05",
+      "to": "DONE.quote_reserved_release_date",
+      "kind": "transition",
+      "label": "firm allocation"
+    },
+    {
+      "from": "CAT.05",
+      "to": "DONE.quote_estimated_window",
+      "kind": "transition",
+      "label": "estimated batch"
+    },
+    {
+      "from": "CAT.05",
+      "to": "TASK.register_availability_alert",
+      "kind": "transition",
+      "label": "waitlist"
+    },
+    {
+      "from": "CAT.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "CAT.06",
+      "to": "DONE.quote_revision_and_lead_time",
+      "kind": "transition",
+      "label": "approved option"
+    },
+    {
+      "from": "CAT.06",
+      "to": "TASK.obtain_merchant_specification",
+      "kind": "transition",
+      "label": "bespoke fabrication"
+    },
+    {
+      "from": "CAT.06",
+      "to": "CAT.09",
+      "kind": "transition",
+      "label": "installation service"
+    },
+    {
+      "from": "CAT.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "CAT.07",
+      "to": "DONE.quote_perpetual_terms",
+      "kind": "transition",
+      "label": "permanent"
+    },
+    {
+      "from": "CAT.07",
+      "to": "MKT.06",
+      "kind": "transition",
+      "label": "subscription"
+    },
+    {
+      "from": "CAT.07",
+      "to": "DONE.offer_region_eligible_license",
+      "kind": "transition",
+      "label": "territory restricted"
+    },
+    {
+      "from": "CAT.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.05",
+      "to": "CAT.02",
+      "kind": "transition",
+      "label": "different configuration"
+    },
+    {
+      "from": "ORD.02",
+      "to": "CAT.03",
+      "kind": "transition",
+      "label": "reservation only"
+    },
+    {
+      "from": "ORD.06",
+      "to": "CAT.05",
+      "kind": "transition",
+      "label": "reservation expired"
+    },
+    {
+      "from": "CAT.08",
+      "to": "CAT.03",
+      "kind": "transition",
+      "label": "certified in catalog"
+    },
+    {
+      "from": "CAT.08",
+      "to": "DONE.confirm_bundled_compatibility",
+      "kind": "transition",
+      "label": "included with selected variant"
+    },
+    {
+      "from": "CAT.08",
+      "to": "DONE.offer_electrically_compatible_variant",
+      "kind": "transition",
+      "label": "unsupported voltage"
+    },
+    {
+      "from": "CAT.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "CAT.09",
+      "to": "DONE.quote_installed_service",
+      "kind": "transition",
+      "label": "site ready"
+    },
+    {
+      "from": "CAT.09",
+      "to": "TASK.book_site_survey",
+      "kind": "transition",
+      "label": "survey required"
+    },
+    {
+      "from": "CAT.09",
+      "to": "CAT.04",
+      "kind": "transition",
+      "label": "unsupported location"
+    },
+    {
+      "from": "CAT.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "CAT.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "CAT.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "CAT.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    }
+  ],
+  "policy": {
+    "id": "POL-PRESALE",
+    "version": "3.0.0",
+    "owner": "Catalog operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "stock_quote_minutes": 15
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

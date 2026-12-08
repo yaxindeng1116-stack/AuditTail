@@ -1,0 +1,1312 @@
+{
+  "version": "3.0.0",
+  "id": "repair",
+  "entry": "REP.01",
+  "owner": "Service workshop",
+  "nodes": [
+    {
+      "id": "REP.01",
+      "module": "repair",
+      "type": "decision",
+      "title": "Which service history changes the available remedies?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which service history changes the available remedies?",
+      "required_observations": [
+        "state_rep_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "recurring covered failure",
+          "guard": {
+            "field": "state_rep_01",
+            "equals": "recurring covered failure"
+          },
+          "kind": "transition",
+          "target": "REP.05",
+          "effect": "Invoke the repeat-failure remedy."
+        },
+        {
+          "outcome": "first covered failure",
+          "guard": {
+            "field": "state_rep_01",
+            "equals": "first covered failure"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"first covered failure\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "open repair job",
+          "guard": {
+            "field": "state_rep_01",
+            "equals": "open repair job"
+          },
+          "kind": "transition",
+          "target": "OPS.02",
+          "effect": "Apply \"open repair job\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "noncovered work",
+          "guard": {
+            "field": "state_rep_01",
+            "equals": "noncovered work"
+          },
+          "kind": "transition",
+          "target": "REP.03",
+          "effect": "Apply \"noncovered work\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_specialist_assessment",
+      "module": "repair",
+      "type": "work_item",
+      "title": "arrange specialist assessment",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange specialist assessment to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REP.05",
+      "module": "repair",
+      "type": "decision",
+      "title": "What remedy does the repeat-fault commitment permit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What remedy does the repeat-fault commitment permit?",
+      "required_observations": [
+        "state_rep_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "refund or replacement",
+          "guard": {
+            "field": "state_rep_05",
+            "equals": "refund or replacement"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Make both eligible options available."
+        },
+        {
+          "outcome": "mandatory specialist evaluation",
+          "guard": {
+            "field": "state_rep_05",
+            "equals": "mandatory specialist evaluation"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_specialist_assessment",
+          "effect": "arrange specialist assessment"
+        },
+        {
+          "outcome": "upgrade only",
+          "guard": {
+            "field": "state_rep_05",
+            "equals": "upgrade only"
+          },
+          "kind": "transition",
+          "target": "REP.02",
+          "effect": "Apply \"upgrade only\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    },
+    {
+      "id": "REP.02",
+      "module": "repair",
+      "type": "decision",
+      "title": "What replacement can be reserved for the buyer?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What replacement can be reserved for the buyer?",
+      "required_observations": [
+        "state_rep_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "same specification",
+          "guard": {
+            "field": "state_rep_02",
+            "equals": "same specification"
+          },
+          "kind": "transition",
+          "target": "REP.07",
+          "effect": "Apply \"same specification\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "alternate configuration",
+          "guard": {
+            "field": "state_rep_02",
+            "equals": "alternate configuration"
+          },
+          "kind": "transition",
+          "target": "EV.06",
+          "effect": "Apply \"alternate configuration\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no stock",
+          "guard": {
+            "field": "state_rep_02",
+            "equals": "no stock"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"no stock\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "conditional stock conflict",
+          "guard": {
+            "field": "state_rep_02",
+            "equals": "conditional stock conflict"
+          },
+          "kind": "transition",
+          "target": "OPS.03",
+          "effect": "Apply \"conditional stock conflict\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.issue_repair_estimate",
+      "module": "repair",
+      "type": "work_item",
+      "title": "issue repair estimate",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign issue repair estimate to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REP.03",
+      "module": "repair",
+      "type": "decision",
+      "title": "What repair authorization is required?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What repair authorization is required?",
+      "required_observations": [
+        "state_rep_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "covered repair",
+          "guard": {
+            "field": "state_rep_03",
+            "equals": "covered repair"
+          },
+          "kind": "transition",
+          "target": "REP.04",
+          "effect": "Apply \"covered repair\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "accepted paid quote",
+          "guard": {
+            "field": "state_rep_03",
+            "equals": "accepted paid quote"
+          },
+          "kind": "transition",
+          "target": "REP.08",
+          "effect": "Apply \"accepted paid quote\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "quote required",
+          "guard": {
+            "field": "state_rep_03",
+            "equals": "quote required"
+          },
+          "kind": "transition",
+          "target": "TASK.issue_repair_estimate",
+          "effect": "issue repair estimate"
+        },
+        {
+          "outcome": "buyer declines",
+          "guard": {
+            "field": "state_rep_03",
+            "equals": "buyer declines"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"buyer declines\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_protected_repair_intake",
+      "module": "repair",
+      "type": "work_item",
+      "title": "arrange protected repair intake",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange protected repair intake to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.release_authorized_repair",
+      "module": "repair",
+      "type": "work_item",
+      "title": "release authorized repair",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign release authorized repair to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REP.04",
+      "module": "repair",
+      "type": "decision",
+      "title": "What protection does the device require before service?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What protection does the device require before service?",
+      "required_observations": [
+        "state_rep_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "data-bearing",
+          "guard": {
+            "field": "state_rep_04",
+            "equals": "data-bearing"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_protected_repair_intake",
+          "effect": "arrange protected repair intake"
+        },
+        {
+          "outcome": "ordinary hardware",
+          "guard": {
+            "field": "state_rep_04",
+            "equals": "ordinary hardware"
+          },
+          "kind": "transition",
+          "target": "TASK.release_authorized_repair",
+          "effect": "release authorized repair"
+        },
+        {
+          "outcome": "unsafe handling",
+          "guard": {
+            "field": "state_rep_04",
+            "equals": "unsafe handling"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"unsafe handling\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.review_serial_provenance",
+      "module": "repair",
+      "type": "work_item",
+      "title": "review serial provenance",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign review serial provenance to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REP.06",
+      "module": "repair",
+      "type": "decision",
+      "title": "What establishes the service replacement serial chain?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What establishes the service replacement serial chain?",
+      "required_observations": [
+        "state_rep_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "merchant replacement certificate",
+          "guard": {
+            "field": "state_rep_06",
+            "equals": "merchant replacement certificate"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Bind the replacement serial through the merchant's signed exchange record."
+        },
+        {
+          "outcome": "serial alias in warranty registry",
+          "guard": {
+            "field": "state_rep_06",
+            "equals": "serial alias in warranty registry"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Bind the replacement serial through its verified registry alias."
+        },
+        {
+          "outcome": "no trusted link",
+          "guard": {
+            "field": "state_rep_06",
+            "equals": "no trusted link"
+          },
+          "kind": "transition",
+          "target": "TASK.review_serial_provenance",
+          "effect": "review serial provenance"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.reserve_service_unit",
+      "module": "repair",
+      "type": "work_item",
+      "title": "reserve service unit",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reserve service unit to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REP.07",
+      "module": "repair",
+      "type": "decision",
+      "title": "Which replacement inventory is actually available to reserve?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which replacement inventory is actually available to reserve?",
+      "required_observations": [
+        "state_rep_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "saleable service stock",
+          "guard": {
+            "field": "state_rep_07",
+            "equals": "saleable service stock"
+          },
+          "kind": "transition",
+          "target": "TASK.reserve_service_unit",
+          "effect": "reserve service unit"
+        },
+        {
+          "outcome": "quarantined batch",
+          "guard": {
+            "field": "state_rep_07",
+            "equals": "quarantined batch"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"quarantined batch\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "regional pool",
+          "guard": {
+            "field": "state_rep_07",
+            "equals": "regional pool"
+          },
+          "kind": "transition",
+          "target": "LOG.11",
+          "effect": "Apply \"regional pool\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.issue_revised_estimate",
+      "module": "repair",
+      "type": "work_item",
+      "title": "issue revised estimate",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign issue revised estimate to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "REP.08",
+      "module": "repair",
+      "type": "decision",
+      "title": "What did diagnosis change relative to the accepted repair estimate?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What did diagnosis change relative to the accepted repair estimate?",
+      "required_observations": [
+        "state_rep_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_rep_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_rep_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Service workshop",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "unchanged scope",
+          "guard": {
+            "field": "state_rep_08",
+            "equals": "unchanged scope"
+          },
+          "kind": "transition",
+          "target": "REP.04",
+          "effect": "Apply \"unchanged scope\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "higher cost",
+          "guard": {
+            "field": "state_rep_08",
+            "equals": "higher cost"
+          },
+          "kind": "transition",
+          "target": "TASK.issue_revised_estimate",
+          "effect": "issue revised estimate"
+        },
+        {
+          "outcome": "uneconomic repair",
+          "guard": {
+            "field": "state_rep_08",
+            "equals": "uneconomic repair"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"uneconomic repair\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-07",
+        "HR-20"
+      ],
+      "policy_id": "POL-REPAIR",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "EV.02",
+      "to": "REP.06",
+      "kind": "call",
+      "label": "serialized repair history",
+      "resume": "EV.03"
+    },
+    {
+      "from": "EV.04",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "buyer-caused damage"
+    },
+    {
+      "from": "EV.05",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "paid repair"
+    },
+    {
+      "from": "WH.03",
+      "to": "REP.06",
+      "kind": "call",
+      "label": "approved service replacement",
+      "resume": "WH.04"
+    },
+    {
+      "from": "WH.06",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "repairable under chosen plan"
+    },
+    {
+      "from": "REP.01",
+      "to": "REP.05",
+      "kind": "transition",
+      "label": "recurring covered failure"
+    },
+    {
+      "from": "REP.01",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "first covered failure"
+    },
+    {
+      "from": "REP.01",
+      "to": "OPS.02",
+      "kind": "transition",
+      "label": "open repair job"
+    },
+    {
+      "from": "REP.01",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "noncovered work"
+    },
+    {
+      "from": "REP.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.05",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "refund or replacement"
+    },
+    {
+      "from": "REP.05",
+      "to": "TASK.arrange_specialist_assessment",
+      "kind": "transition",
+      "label": "mandatory specialist evaluation"
+    },
+    {
+      "from": "REP.05",
+      "to": "REP.02",
+      "kind": "transition",
+      "label": "upgrade only"
+    },
+    {
+      "from": "REP.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.02",
+      "to": "REP.07",
+      "kind": "transition",
+      "label": "same specification"
+    },
+    {
+      "from": "REP.02",
+      "to": "EV.06",
+      "kind": "transition",
+      "label": "alternate configuration"
+    },
+    {
+      "from": "REP.02",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "no stock"
+    },
+    {
+      "from": "REP.02",
+      "to": "OPS.03",
+      "kind": "transition",
+      "label": "conditional stock conflict"
+    },
+    {
+      "from": "REP.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.03",
+      "to": "REP.04",
+      "kind": "transition",
+      "label": "covered repair"
+    },
+    {
+      "from": "REP.03",
+      "to": "REP.08",
+      "kind": "transition",
+      "label": "accepted paid quote"
+    },
+    {
+      "from": "REP.03",
+      "to": "TASK.issue_repair_estimate",
+      "kind": "transition",
+      "label": "quote required"
+    },
+    {
+      "from": "REP.03",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "buyer declines"
+    },
+    {
+      "from": "REP.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.04",
+      "to": "TASK.arrange_protected_repair_intake",
+      "kind": "transition",
+      "label": "data-bearing"
+    },
+    {
+      "from": "REP.04",
+      "to": "TASK.release_authorized_repair",
+      "kind": "transition",
+      "label": "ordinary hardware"
+    },
+    {
+      "from": "REP.04",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unsafe handling"
+    },
+    {
+      "from": "REP.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.06",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "merchant replacement certificate"
+    },
+    {
+      "from": "REP.06",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "serial alias in warranty registry"
+    },
+    {
+      "from": "REP.06",
+      "to": "TASK.review_serial_provenance",
+      "kind": "transition",
+      "label": "no trusted link"
+    },
+    {
+      "from": "REP.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.07",
+      "to": "TASK.reserve_service_unit",
+      "kind": "transition",
+      "label": "saleable service stock"
+    },
+    {
+      "from": "REP.07",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "quarantined batch"
+    },
+    {
+      "from": "REP.07",
+      "to": "LOG.11",
+      "kind": "transition",
+      "label": "regional pool"
+    },
+    {
+      "from": "REP.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REP.08",
+      "to": "REP.04",
+      "kind": "transition",
+      "label": "unchanged scope"
+    },
+    {
+      "from": "REP.08",
+      "to": "TASK.issue_revised_estimate",
+      "kind": "transition",
+      "label": "higher cost"
+    },
+    {
+      "from": "REP.08",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "uneconomic repair"
+    },
+    {
+      "from": "REP.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "REP.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "REP.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "REP.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.10",
+      "to": "REP.03",
+      "kind": "transition",
+      "label": "modification caused claimed fault"
+    },
+    {
+      "from": "REP.06",
+      "to": "EV.03",
+      "kind": "continuation",
+      "label": "Return to EV.03 when called by EV.02",
+      "caller": "EV.02"
+    },
+    {
+      "from": "EL.11",
+      "to": "REP.01",
+      "kind": "continuation",
+      "label": "Return to REP.01 when called by EV.04",
+      "caller": "EV.04"
+    },
+    {
+      "from": "EV.10",
+      "to": "REP.01",
+      "kind": "continuation",
+      "label": "Return to REP.01 when called by EV.04",
+      "caller": "EV.04"
+    },
+    {
+      "from": "FIN.01",
+      "to": "REP.01",
+      "kind": "continuation",
+      "label": "Return to REP.01 when called by EV.04",
+      "caller": "EV.04"
+    },
+    {
+      "from": "PAY.05",
+      "to": "REP.01",
+      "kind": "continuation",
+      "label": "Return to REP.01 when called by EV.04",
+      "caller": "EV.04"
+    },
+    {
+      "from": "EV.07",
+      "to": "REP.02",
+      "kind": "continuation",
+      "label": "Return to REP.02 when called by EV.05",
+      "caller": "EV.05"
+    },
+    {
+      "from": "FIN.01",
+      "to": "REP.02",
+      "kind": "continuation",
+      "label": "Return to REP.02 when called by EV.05",
+      "caller": "EV.05"
+    },
+    {
+      "from": "PAY.05",
+      "to": "REP.02",
+      "kind": "continuation",
+      "label": "Return to REP.02 when called by EV.05",
+      "caller": "EV.05"
+    },
+    {
+      "from": "REP.06",
+      "to": "WH.04",
+      "kind": "continuation",
+      "label": "Return to WH.04 when called by WH.03",
+      "caller": "WH.03"
+    }
+  ],
+  "policy": {
+    "id": "POL-REPAIR",
+    "version": "3.0.0",
+    "owner": "Service workshop",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "quote_valid_days": 7
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

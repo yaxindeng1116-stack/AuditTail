@@ -1,0 +1,1792 @@
+{
+  "version": "3.0.0",
+  "id": "eligibility",
+  "entry": "EL.01",
+  "owner": "Returns operations",
+  "nodes": [
+    {
+      "id": "EL.01",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "Which entitlement covers the reported failure?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which entitlement covers the reported failure?",
+      "required_observations": [
+        "state_el_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "quality claim",
+          "guard": {
+            "field": "state_el_01",
+            "equals": "quality claim"
+          },
+          "kind": "transition",
+          "target": "EL.02",
+          "effect": "Open the covered defect remedy."
+        },
+        {
+          "outcome": "wrong item",
+          "guard": {
+            "field": "state_el_01",
+            "equals": "wrong item"
+          },
+          "kind": "transition",
+          "target": "EV.01",
+          "effect": "Apply \"wrong item\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "missing quantity",
+          "guard": {
+            "field": "state_el_01",
+            "equals": "missing quantity"
+          },
+          "kind": "transition",
+          "target": "ORD.10",
+          "effect": "Apply \"missing quantity\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "discretionary return",
+          "guard": {
+            "field": "state_el_01",
+            "equals": "discretionary return"
+          },
+          "kind": "transition",
+          "target": "EL.03",
+          "effect": "Apply \"discretionary return\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "digital access",
+          "guard": {
+            "field": "state_el_01",
+            "equals": "digital access"
+          },
+          "kind": "transition",
+          "target": "EL.05",
+          "effect": "Apply \"digital access\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "safety recall",
+          "guard": {
+            "field": "state_el_01",
+            "equals": "safety recall"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"safety recall\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "service contract",
+          "guard": {
+            "field": "state_el_01",
+            "equals": "service contract"
+          },
+          "kind": "call",
+          "target": "BIZ.02",
+          "resume": "EL.02",
+          "effect": "Apply \"service contract\" as the basis for delegation and subsequent resumption"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.arrange_warranty_referral",
+      "module": "eligibility",
+      "type": "work_item",
+      "title": "arrange warranty referral",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange warranty referral to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EL.02",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "Which recorded coverage period governs this unit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which recorded coverage period governs this unit?",
+      "required_observations": [
+        "state_el_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "merchant quality period",
+          "guard": {
+            "field": "state_el_02",
+            "equals": "merchant quality period"
+          },
+          "kind": "transition",
+          "target": "EL.04",
+          "effect": "Apply \"merchant quality period\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "extended enterprise warranty",
+          "guard": {
+            "field": "state_el_02",
+            "equals": "extended enterprise warranty"
+          },
+          "kind": "call",
+          "target": "BIZ.02",
+          "resume": "EL.06",
+          "effect": "Select the longer recorded coverage instrument."
+        },
+        {
+          "outcome": "manufacturer only",
+          "guard": {
+            "field": "state_el_02",
+            "equals": "manufacturer only"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_warranty_referral",
+          "effect": "arrange warranty referral"
+        },
+        {
+          "outcome": "exception required",
+          "guard": {
+            "field": "state_el_02",
+            "equals": "exception required"
+          },
+          "kind": "transition",
+          "target": "EL.07",
+          "effect": "Apply \"exception required\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "EL.03",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "What is the discretionary return position?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What is the discretionary return position?",
+      "required_observations": [
+        "state_el_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "inside window",
+          "guard": {
+            "field": "state_el_03",
+            "equals": "inside window"
+          },
+          "kind": "transition",
+          "target": "EL.04",
+          "effect": "Apply \"inside window\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "late with defect",
+          "guard": {
+            "field": "state_el_03",
+            "equals": "late with defect"
+          },
+          "kind": "transition",
+          "target": "EL.02",
+          "effect": "Apply \"late with defect\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "customized or sealed exception",
+          "guard": {
+            "field": "state_el_03",
+            "equals": "customized or sealed exception"
+          },
+          "kind": "transition",
+          "target": "EL.07",
+          "effect": "Apply \"customized or sealed exception\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "late without alternate grounds",
+          "guard": {
+            "field": "state_el_03",
+            "equals": "late without alternate grounds"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"late without alternate grounds\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "EL.04",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "How can the affected item be separated from its sales bundle?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How can the affected item be separated from its sales bundle?",
+      "required_observations": [
+        "state_el_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "independently priced line",
+          "guard": {
+            "field": "state_el_04",
+            "equals": "independently priced line"
+          },
+          "kind": "transition",
+          "target": "EV.01",
+          "effect": "Apply \"independently priced line\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "allocated component",
+          "guard": {
+            "field": "state_el_04",
+            "equals": "allocated component"
+          },
+          "kind": "call",
+          "target": "EL.09",
+          "resume": "EL.08",
+          "effect": "Use component-level return terms."
+        },
+        {
+          "outcome": "inseparable kit",
+          "guard": {
+            "field": "state_el_04",
+            "equals": "inseparable kit"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"inseparable kit\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "promotional gift",
+          "guard": {
+            "field": "state_el_04",
+            "equals": "promotional gift"
+          },
+          "kind": "transition",
+          "target": "MKT.07",
+          "effect": "Apply \"promotional gift\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.restore_access_or_offer_remedy",
+      "module": "eligibility",
+      "type": "work_item",
+      "title": "restore access or offer remedy",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign restore access or offer remedy to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EL.05",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "What digital performance has occurred?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What digital performance has occurred?",
+      "required_observations": [
+        "state_el_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "unused license",
+          "guard": {
+            "field": "state_el_05",
+            "equals": "unused license"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"unused license\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "partial service delivered",
+          "guard": {
+            "field": "state_el_05",
+            "equals": "partial service delivered"
+          },
+          "kind": "transition",
+          "target": "EL.10",
+          "effect": "Apply \"partial service delivered\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "activation failed",
+          "guard": {
+            "field": "state_el_05",
+            "equals": "activation failed"
+          },
+          "kind": "transition",
+          "target": "TASK.restore_access_or_offer_remedy",
+          "effect": "restore access or offer remedy"
+        },
+        {
+          "outcome": "consumed and disputed",
+          "guard": {
+            "field": "state_el_05",
+            "equals": "consumed and disputed"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"consumed and disputed\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_warranty_authorization",
+      "module": "eligibility",
+      "type": "work_item",
+      "title": "obtain warranty authorization",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain warranty authorization to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EL.06",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "Which party must fund the covered service under the contract?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which party must fund the covered service under the contract?",
+      "required_observations": [
+        "state_el_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "merchant administered",
+          "guard": {
+            "field": "state_el_06",
+            "equals": "merchant administered"
+          },
+          "kind": "transition",
+          "target": "EL.04",
+          "effect": "Place remedy liability with the merchant."
+        },
+        {
+          "outcome": "third party warranty",
+          "guard": {
+            "field": "state_el_06",
+            "equals": "third party warranty"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_warranty_authorization",
+          "effect": "obtain warranty authorization"
+        },
+        {
+          "outcome": "split liability",
+          "guard": {
+            "field": "state_el_06",
+            "equals": "split liability"
+          },
+          "kind": "transition",
+          "target": "EV.04",
+          "effect": "Apply \"split liability\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.obtain_exception_owner_decision",
+      "module": "eligibility",
+      "type": "work_item",
+      "title": "obtain exception owner decision",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign obtain exception owner decision to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EL.07",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "Which alternate ground supports an exception?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which alternate ground supports an exception?",
+      "required_observations": [
+        "state_el_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "verified fault",
+          "guard": {
+            "field": "state_el_07",
+            "equals": "verified fault"
+          },
+          "kind": "transition",
+          "target": "EV.01",
+          "effect": "Apply \"verified fault\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "documented seller promise",
+          "guard": {
+            "field": "state_el_07",
+            "equals": "documented seller promise"
+          },
+          "kind": "call",
+          "target": "BIZ.02",
+          "resume": "EV.05",
+          "effect": "Apply \"documented seller promise\" as the basis for delegation and subsequent resumption"
+        },
+        {
+          "outcome": "discretionary approval",
+          "guard": {
+            "field": "state_el_07",
+            "equals": "discretionary approval"
+          },
+          "kind": "transition",
+          "target": "TASK.obtain_exception_owner_decision",
+          "effect": "obtain exception owner decision"
+        },
+        {
+          "outcome": "none",
+          "guard": {
+            "field": "state_el_07",
+            "equals": "none"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"none\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "EL.08",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "Which right remains with the retained kit components?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which right remains with the retained kit components?",
+      "required_observations": [
+        "state_el_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "independent residual warranty",
+          "guard": {
+            "field": "state_el_08",
+            "equals": "independent residual warranty"
+          },
+          "kind": "transition",
+          "target": "EV.01",
+          "effect": "Preserve warranty on the retained controller."
+        },
+        {
+          "outcome": "whole-kit warranty only",
+          "guard": {
+            "field": "state_el_08",
+            "equals": "whole-kit warranty only"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"whole-kit warranty only\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "linked accessory required",
+          "guard": {
+            "field": "state_el_08",
+            "equals": "linked accessory required"
+          },
+          "kind": "transition",
+          "target": "EV.08",
+          "effect": "Apply \"linked accessory required\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.reconstruct_eligible_quantity",
+      "module": "eligibility",
+      "type": "work_item",
+      "title": "reconstruct eligible quantity",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconstruct eligible quantity to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.route_to_lessor",
+      "module": "eligibility",
+      "type": "work_item",
+      "title": "route to lessor",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign route to lessor to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "EL.09",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "Which unit was sold with the retained kit entitlement?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which unit was sold with the retained kit entitlement?",
+      "required_observations": [
+        "state_el_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "serialized removable module",
+          "guard": {
+            "field": "state_el_09",
+            "equals": "serialized removable module"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Authorize separate return of the identified unit."
+        },
+        {
+          "outcome": "pooled consumable",
+          "guard": {
+            "field": "state_el_09",
+            "equals": "pooled consumable"
+          },
+          "kind": "transition",
+          "target": "TASK.reconstruct_eligible_quantity",
+          "effect": "reconstruct eligible quantity"
+        },
+        {
+          "outcome": "leased component",
+          "guard": {
+            "field": "state_el_09",
+            "equals": "leased component"
+          },
+          "kind": "transition",
+          "target": "TASK.route_to_lessor",
+          "effect": "route to lessor"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "EL.10",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "Which portion of the paid service is independently reversible?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which portion of the paid service is independently reversible?",
+      "required_observations": [
+        "state_el_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "dated unused period",
+          "guard": {
+            "field": "state_el_10",
+            "equals": "dated unused period"
+          },
+          "kind": "transition",
+          "target": "FIN.02",
+          "effect": "Apply \"dated unused period\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "consumed seat with transferable balance",
+          "guard": {
+            "field": "state_el_10",
+            "equals": "consumed seat with transferable balance"
+          },
+          "kind": "transition",
+          "target": "ACC.07",
+          "effect": "Apply \"consumed seat with transferable balance\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "indivisible license",
+          "guard": {
+            "field": "state_el_10",
+            "equals": "indivisible license"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"indivisible license\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    },
+    {
+      "id": "EL.11",
+      "module": "eligibility",
+      "type": "decision",
+      "title": "What service modification occurred after the last authorized repair?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What service modification occurred after the last authorized repair?",
+      "required_observations": [
+        "state_el_11"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_el_11"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_el_11",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Returns operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "authorized firmware only",
+          "guard": {
+            "field": "state_el_11",
+            "equals": "authorized firmware only"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Retain merchant liability after assessing the intervening work independently of the repeat-fault history."
+        },
+        {
+          "outcome": "unapproved modification causally unrelated",
+          "guard": {
+            "field": "state_el_11",
+            "equals": "unapproved modification causally unrelated"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Keep normal defect entitlement where the change did not cause the failure."
+        },
+        {
+          "outcome": "modification could explain the failure",
+          "guard": {
+            "field": "state_el_11",
+            "equals": "modification could explain the failure"
+          },
+          "kind": "transition",
+          "target": "EV.10",
+          "effect": "Apply \"modification could explain the failure\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no intervening work",
+          "guard": {
+            "field": "state_el_11",
+            "equals": "no intervening work"
+          },
+          "kind": "return",
+          "target": "RETURN",
+          "effect": "Use the original service history without modification attribution."
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-05",
+        "HR-06",
+        "HR-11",
+        "HR-12"
+      ],
+      "policy_id": "POL-ELIGIBILITY",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.04",
+      "to": "EL.01",
+      "kind": "transition",
+      "label": "new claim"
+    },
+    {
+      "from": "ORD.03",
+      "to": "EL.05",
+      "kind": "transition",
+      "label": "digital activation"
+    },
+    {
+      "from": "ORD.08",
+      "to": "EL.04",
+      "kind": "transition",
+      "label": "shared kit commitment"
+    },
+    {
+      "from": "LOG.06",
+      "to": "EL.01",
+      "kind": "transition",
+      "label": "carrier exception scan"
+    },
+    {
+      "from": "LOG.07",
+      "to": "EL.01",
+      "kind": "transition",
+      "label": "refused delivery"
+    },
+    {
+      "from": "EL.01",
+      "to": "EL.02",
+      "kind": "transition",
+      "label": "quality claim"
+    },
+    {
+      "from": "EL.01",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "wrong item"
+    },
+    {
+      "from": "EL.01",
+      "to": "ORD.10",
+      "kind": "transition",
+      "label": "missing quantity"
+    },
+    {
+      "from": "EL.01",
+      "to": "EL.03",
+      "kind": "transition",
+      "label": "discretionary return"
+    },
+    {
+      "from": "EL.01",
+      "to": "EL.05",
+      "kind": "transition",
+      "label": "digital access"
+    },
+    {
+      "from": "EL.01",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "safety recall"
+    },
+    {
+      "from": "EL.01",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "service contract",
+      "resume": "EL.02"
+    },
+    {
+      "from": "EL.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.02",
+      "to": "EL.04",
+      "kind": "transition",
+      "label": "merchant quality period"
+    },
+    {
+      "from": "EL.02",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "extended enterprise warranty",
+      "resume": "EL.06"
+    },
+    {
+      "from": "EL.02",
+      "to": "TASK.arrange_warranty_referral",
+      "kind": "transition",
+      "label": "manufacturer only"
+    },
+    {
+      "from": "EL.02",
+      "to": "EL.07",
+      "kind": "transition",
+      "label": "exception required"
+    },
+    {
+      "from": "EL.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.03",
+      "to": "EL.04",
+      "kind": "transition",
+      "label": "inside window"
+    },
+    {
+      "from": "EL.03",
+      "to": "EL.02",
+      "kind": "transition",
+      "label": "late with defect"
+    },
+    {
+      "from": "EL.03",
+      "to": "EL.07",
+      "kind": "transition",
+      "label": "customized or sealed exception"
+    },
+    {
+      "from": "EL.03",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "late without alternate grounds"
+    },
+    {
+      "from": "EL.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.04",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "independently priced line"
+    },
+    {
+      "from": "EL.04",
+      "to": "EL.09",
+      "kind": "call",
+      "label": "allocated component",
+      "resume": "EL.08"
+    },
+    {
+      "from": "EL.04",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "inseparable kit"
+    },
+    {
+      "from": "EL.04",
+      "to": "MKT.07",
+      "kind": "transition",
+      "label": "promotional gift"
+    },
+    {
+      "from": "EL.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.05",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "unused license"
+    },
+    {
+      "from": "EL.05",
+      "to": "EL.10",
+      "kind": "transition",
+      "label": "partial service delivered"
+    },
+    {
+      "from": "EL.05",
+      "to": "TASK.restore_access_or_offer_remedy",
+      "kind": "transition",
+      "label": "activation failed"
+    },
+    {
+      "from": "EL.05",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "consumed and disputed"
+    },
+    {
+      "from": "EL.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.06",
+      "to": "EL.04",
+      "kind": "transition",
+      "label": "merchant administered"
+    },
+    {
+      "from": "EL.06",
+      "to": "TASK.obtain_warranty_authorization",
+      "kind": "transition",
+      "label": "third party warranty"
+    },
+    {
+      "from": "EL.06",
+      "to": "EV.04",
+      "kind": "transition",
+      "label": "split liability"
+    },
+    {
+      "from": "EL.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.07",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "verified fault"
+    },
+    {
+      "from": "EL.07",
+      "to": "BIZ.02",
+      "kind": "call",
+      "label": "documented seller promise",
+      "resume": "EV.05"
+    },
+    {
+      "from": "EL.07",
+      "to": "TASK.obtain_exception_owner_decision",
+      "kind": "transition",
+      "label": "discretionary approval"
+    },
+    {
+      "from": "EL.07",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "none"
+    },
+    {
+      "from": "EL.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.08",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "independent residual warranty"
+    },
+    {
+      "from": "EL.08",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "whole-kit warranty only"
+    },
+    {
+      "from": "EL.08",
+      "to": "EV.08",
+      "kind": "transition",
+      "label": "linked accessory required"
+    },
+    {
+      "from": "EL.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EV.04",
+      "to": "EL.11",
+      "kind": "call",
+      "label": "seller quality defect",
+      "resume": "REP.01"
+    },
+    {
+      "from": "EL.09",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "serialized removable module"
+    },
+    {
+      "from": "EL.09",
+      "to": "TASK.reconstruct_eligible_quantity",
+      "kind": "transition",
+      "label": "pooled consumable"
+    },
+    {
+      "from": "EL.09",
+      "to": "TASK.route_to_lessor",
+      "kind": "transition",
+      "label": "leased component"
+    },
+    {
+      "from": "EL.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "MKT.10",
+      "to": "EL.05",
+      "kind": "transition",
+      "label": "future unstarted period"
+    },
+    {
+      "from": "MKT.10",
+      "to": "EL.10",
+      "kind": "transition",
+      "label": "active service period"
+    },
+    {
+      "from": "EL.10",
+      "to": "FIN.02",
+      "kind": "transition",
+      "label": "dated unused period"
+    },
+    {
+      "from": "EL.10",
+      "to": "ACC.07",
+      "kind": "transition",
+      "label": "consumed seat with transferable balance"
+    },
+    {
+      "from": "EL.10",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "indivisible license"
+    },
+    {
+      "from": "EL.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.11",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "authorized firmware only"
+    },
+    {
+      "from": "EL.11",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "unapproved modification causally unrelated"
+    },
+    {
+      "from": "EL.11",
+      "to": "EV.10",
+      "kind": "transition",
+      "label": "modification could explain the failure"
+    },
+    {
+      "from": "EL.11",
+      "to": "RETURN",
+      "kind": "return",
+      "label": "no intervening work"
+    },
+    {
+      "from": "EL.11",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "EL.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "EL.11",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "EL.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.01",
+      "kind": "continuation",
+      "label": "Return to EL.01 when called by IN.04",
+      "caller": "IN.04"
+    },
+    {
+      "from": "PAY.05",
+      "to": "EL.01",
+      "kind": "continuation",
+      "label": "Return to EL.01 when called by IN.04",
+      "caller": "IN.04"
+    },
+    {
+      "from": "PAY.05",
+      "to": "EL.01",
+      "kind": "continuation",
+      "label": "Return to EL.01 when called by IN.04",
+      "caller": "IN.04"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.01",
+      "kind": "continuation",
+      "label": "Return to EL.01 when called by IN.04",
+      "caller": "IN.04"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EL.02",
+      "kind": "continuation",
+      "label": "Return to EL.02 when called by EL.01",
+      "caller": "EL.01"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.02",
+      "kind": "continuation",
+      "label": "Return to EL.02 when called by EL.01",
+      "caller": "EL.01"
+    },
+    {
+      "from": "PAY.05",
+      "to": "EL.02",
+      "kind": "continuation",
+      "label": "Return to EL.02 when called by EL.01",
+      "caller": "EL.01"
+    },
+    {
+      "from": "BIZ.02",
+      "to": "EL.06",
+      "kind": "continuation",
+      "label": "Return to EL.06 when called by EL.02",
+      "caller": "EL.02"
+    },
+    {
+      "from": "FIN.01",
+      "to": "EL.06",
+      "kind": "continuation",
+      "label": "Return to EL.06 when called by EL.02",
+      "caller": "EL.02"
+    },
+    {
+      "from": "PAY.05",
+      "to": "EL.06",
+      "kind": "continuation",
+      "label": "Return to EL.06 when called by EL.02",
+      "caller": "EL.02"
+    },
+    {
+      "from": "EL.09",
+      "to": "EL.08",
+      "kind": "continuation",
+      "label": "Return to EL.08 when called by EL.04",
+      "caller": "EL.04"
+    },
+    {
+      "from": "EL.11",
+      "to": "REP.01",
+      "kind": "continuation",
+      "label": "Return to REP.01 when called by EV.04",
+      "caller": "EV.04"
+    }
+  ],
+  "policy": {
+    "id": "POL-ELIGIBILITY",
+    "version": "3.0.0",
+    "owner": "Returns operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "withdrawal_days": 30,
+      "quality_days": 90,
+      "warranty_days": 365
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

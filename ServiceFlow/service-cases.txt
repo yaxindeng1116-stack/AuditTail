@@ -1,0 +1,34 @@
+access|A recipient needs status under a read-only grant.|IN.01=return or repair;IN.02=gift recipient;IN.03=read only
+access|Two requests concern unrelated order obligations.|IN.01=multiple commitments;IN.05=independent obligations
+presale|An adapter is needed for a buyer's configuration.|CAT.01=technical fit;CAT.02=adapter required;CAT.08=included with selected variant
+presale|Installation is offered but the site needs a survey.|CAT.01=custom specification;CAT.06=installation service;CAT.09=survey required
+account|A verified customer is replacing an unbound factor.|ACC.01=change binding;ACC.04=verified step-up;ACC.10=unbound
+account|An enterprise administrator cannot close an account before a successor accepts ownership.|ACC.01=close account;ACC.05=sole enterprise owner;ACC.06=verified successor;BIZ.01=scoped purchasing mandate;BIZ.09=line-level purchase authority;ACC.09=pending acceptance
+marketing|A displayed promotional price is supported by the archived listing.|MKT.01=advertised price;MKT.08=price commitment verified
+marketing|A renewing customer has an introductory discount that ends this period.|MKT.01=renewal benefit;MKT.06=introductory rate expires
+order|A split allocation includes an independent unreleased pick unit.|ORD.01=partial cancellation;ORD.03=split allocation;ORD.09=independent pick unit
+order|A variant change cannot use the existing reservation and the buyer accepts a later delivery.|ORD.01=variant amendment;ORD.05=unavailable;ORD.07=revised date
+payment|The payment statement shows a hold and the corresponding capture.|PAY.01=duplicate captures;PAY.04=hold plus capture
+payment|A standalone captured payment cannot be matched to fulfillment.|PAY.01=orphan capture;PAY.03=orphan without fulfillment
+logistics|A parcel went into an expired locker and began its return journey.|LOG.01=delivered but missing;LOG.03=locker;LOG.08=expired;LOG.07=carrier routing failure
+logistics|A customer seeks help with an unrecognized signature at the wrong destination.|LOG.01=delivered but missing;LOG.03=unrecognized person;LOG.04=misdelivery
+eligibility|A late discretionary claim includes evidence of a covered defect.|EL.01=discretionary return;EL.03=late with defect;EL.02=merchant quality period;EL.04=independently priced line;EV.01=sufficient verified record;EV.03=material conflict
+eligibility|The customer cannot use a purchased digital entitlement.|EL.01=digital access;EL.05=activation failed
+evidence|Conflicting service records need independent assessment.|EV.01=sufficient verified record;EV.03=material conflict
+evidence|The customer cannot safely reproduce a credible product hazard.|EV.01=unsafe to reproduce;SAFE.02=unsafe product
+reverse|A domestic return requires a replacement shipping container.|REV.01=domestic prepaid;REV.03=merchant supplies pack
+reverse|An export reference cannot be bound to the item in the return.|REV.01=cross-border merchant lane;REV.10=no battery;REV.02=returned goods relief;BIZ.03=registered merchant broker;REV.08=unmatched export
+inspection|The correct authorization covers a partially received shipment.|WH.01=authorization and item agree;WH.09=no stored customer data;WH.02=partial receipt
+inspection|The received unit has the wrong serial number.|WH.01=authorization and item agree;WH.09=no stored customer data;WH.02=authorized quantity received;WH.03=wrong serial
+repair|A repair request is outside warranty and needs a paid estimate.|REP.01=noncovered work;REP.03=quote required
+repair|The buyer chose a replacement for a repeated fault and accepted the same specification.|REP.01=recurring covered failure;REP.05=refund or replacement;EV.05=exchange;EV.07=same specification at original price;REP.02=same specification;REP.07=saleable service stock
+refund|A prior correction consumed the entire refundable principal and the buyer requests an explanation.|FIN.01=full principal exhausted;SAFE.03=clarification only
+refund|A financial correction has an uncertain prior write and a matched receipt.|FIN.01=unsettled prior operation;OPS.03=matching committed receipt
+enterprise|A procurement agent holds a read-only mandate.|BIZ.01=read-only mandate
+enterprise|A receiving employee lacks purchasing authority for a line adjustment.|BIZ.01=scoped purchasing mandate;BIZ.09=custody authority only
+safety|An authorized subject requests an export that contains third-party information.|SAFE.01=personal data;SAFE.05=access export;SAFE.07=third-party data
+safety|Relief was conditioned on removal of a buyer review.|SAFE.01=review coercion;SAFE.06=review suppression
+exception|A carrier callback missed its scheduled escalation window.|OPS.01=external event;OPS.02=callback overdue;OPS.06=alternate carrier desk
+exception|Two merchant records conflict and the sale-time promise controls.|OPS.01=policy owner;OPS.04=merchant commitment;OPS.07=sale-time promise
+
+

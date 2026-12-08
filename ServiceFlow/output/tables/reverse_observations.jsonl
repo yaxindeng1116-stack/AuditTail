@@ -1,0 +1,970 @@
+{"case_id":"CASE-0001","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"The origin lies outside the merchant's customs territory."}
+{"case_id":"CASE-0001","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"The same repaired unit is being reimported under a returned-goods procedure."}
+{"case_id":"CASE-0001","node_id":"REV.08","status":"known","value":"original export reference","available_at":0,"revision":1,"evidence":"The broker links the replacement unit to an eligible export record."}
+{"case_id":"CASE-0001","node_id":"REV.03","status":"known","value":"original compliant packaging","available_at":0,"revision":1,"evidence":"The buyer retained the approved antistatic transport case."}
+{"case_id":"CASE-0001","node_id":"REV.09","status":"known","value":"merchant blanket cover","available_at":0,"revision":1,"evidence":"The declared kit component exceeds basic cover and falls within merchant blanket cover."}
+{"case_id":"CASE-0001","node_id":"REV.04","status":"known","value":"merchant pays carrier","available_at":0,"revision":1,"evidence":"The covered defect entitles the buyer to prepaid freight."}
+{"case_id":"CASE-0001","node_id":"REV.05","status":"known","value":"scheduled pickup","available_at":0,"revision":1,"evidence":"The buyer selected a pickup for the authorized parcel."}
+{"case_id":"CASE-0001","node_id":"REV.06","status":"known","value":"verified acceptance","available_at":1,"revision":1,"evidence":"A carrier event confirms that the authorized parcel was accepted."}
+{"case_id":"CASE-0001","node_id":"REV.10","status":"known","value":"cell installed in equipment","available_at":0,"revision":1,"evidence":"The unit contains an intact installed clock battery. It is neither swollen nor recalled, and the approved lane carries equipment with installed cells.","raw":{"cell_count":1,"installed":true,"damaged":false}}
+{"case_id":"CASE-0001","node_id":"REV.11","status":"known","value":"dry electronic module","available_at":0,"revision":1,"evidence":"The industrial control module is dry, with no process liquids or biological exposure in the return declaration."}
+{"case_id":"CASE-0011","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0011","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0027","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0027","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0027","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0027","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0043","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0043","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0059","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0059","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0059","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0059","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0075","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0075","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0091","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0091","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0091","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0091","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0107","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0107","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0123","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0123","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0123","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0123","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0139","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0139","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0155","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0155","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0155","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0155","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0171","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0171","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0187","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0187","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0187","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0187","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0203","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0203","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0219","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0219","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0219","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0219","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0235","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0235","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0251","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0251","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0251","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0251","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0267","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0267","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0283","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0283","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0283","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0283","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0299","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0299","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0315","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0315","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0315","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0315","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0331","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0331","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0347","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0347","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0347","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0347","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0363","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0363","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0379","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0379","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0379","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0379","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0395","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0395","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0411","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0411","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0411","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0411","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0427","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0427","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0443","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0443","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0443","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0443","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0459","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0459","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0475","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0475","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0475","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0475","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0491","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0491","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0507","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0507","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0507","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0507","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0523","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0523","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0539","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0539","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0539","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0539","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0555","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0555","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0571","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0571","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0571","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0571","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0587","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0587","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0603","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0603","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0603","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0603","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0619","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0619","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0635","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0635","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0635","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0635","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0651","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0651","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0667","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0667","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0667","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0667","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0683","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0683","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0699","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0699","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0699","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0699","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0715","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0715","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0731","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0731","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0731","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0731","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0747","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0747","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0763","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0763","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0763","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0763","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0779","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0779","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0795","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0795","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0795","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0795","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0811","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0811","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0827","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0827","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0827","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0827","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0843","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0843","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0859","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0859","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0859","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0859","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0875","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0875","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0891","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0891","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0891","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0891","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0907","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0907","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0923","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0923","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0923","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0923","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0939","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0939","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0955","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0955","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0955","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0955","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0971","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0971","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0987","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0987","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0987","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-0987","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1003","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1003","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1019","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1019","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1019","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1019","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1035","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1035","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1051","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1051","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1051","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1051","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1067","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1067","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1083","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1083","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1083","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1083","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1099","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1099","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1115","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1115","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1115","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1115","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1131","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1131","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1147","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1147","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1147","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1147","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1163","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1163","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1179","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1179","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1179","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1179","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1195","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1195","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1211","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1211","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1211","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1211","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1227","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1227","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1243","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1243","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1243","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1243","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1259","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1259","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1275","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1275","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1275","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1275","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1291","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1291","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1307","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1307","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1307","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1307","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1323","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1323","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1339","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1339","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1339","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1339","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1355","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1355","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1371","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1371","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1371","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1371","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1387","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1387","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1403","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1403","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1403","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1403","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1419","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1419","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1435","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1435","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1435","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1435","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1451","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1451","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1467","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1467","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1467","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1467","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1483","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1483","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1499","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1499","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1499","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1499","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1515","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1515","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1531","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1531","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1531","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1531","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1547","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1547","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1563","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1563","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1563","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1563","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1579","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1579","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1595","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1595","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1595","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1595","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1611","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1611","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1627","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1627","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1627","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1627","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1643","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1643","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1659","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1659","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1659","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1659","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1675","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1675","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1691","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1691","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1691","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1691","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1707","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1707","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1723","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1723","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1723","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1723","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1739","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1739","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1755","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1755","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1755","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1755","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1771","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1771","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1787","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1787","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1787","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1787","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1803","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1803","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1819","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1819","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1819","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1819","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1835","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1835","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1851","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1851","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1851","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1851","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1867","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1867","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1883","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1883","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1883","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1883","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1899","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1899","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1915","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1915","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1915","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1915","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1931","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1931","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1947","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1947","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1947","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1947","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1963","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1963","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1979","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1979","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1979","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1979","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1995","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-1995","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2011","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2011","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2011","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2011","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2027","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2027","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2043","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2043","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2043","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2043","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2059","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2059","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2075","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2075","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2075","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2075","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2091","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2091","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2107","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2107","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2107","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2107","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2123","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2123","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2139","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2139","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2139","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2139","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2155","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2155","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2171","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2171","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2171","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2171","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2187","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2187","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2203","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2203","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2203","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2203","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2219","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2219","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2235","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2235","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2235","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2235","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2251","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2251","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2267","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2267","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2267","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2267","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2283","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2283","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2299","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2299","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2299","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2299","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2315","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2315","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2331","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2331","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2331","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2331","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2347","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2347","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2363","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2363","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2363","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2363","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2379","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2379","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2395","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2395","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2395","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2395","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2411","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2411","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2427","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2427","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2427","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2427","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2443","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2443","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2459","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2459","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2459","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2459","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2475","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2475","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2491","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2491","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2491","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2491","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2507","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2507","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2523","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2523","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2523","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2523","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2539","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2539","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2555","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2555","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2555","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2555","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2571","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2571","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2587","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2587","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2587","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2587","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2603","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2603","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2619","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2619","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2619","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2619","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2635","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2635","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2651","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2651","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2651","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2651","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2667","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2667","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2683","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2683","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2683","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2683","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2699","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2699","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2715","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2715","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2715","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2715","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2731","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2731","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2747","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2747","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2747","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2747","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2763","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2763","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2779","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2779","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2779","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2779","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2795","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2795","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2811","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2811","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2811","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2811","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2827","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2827","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2843","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2843","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2843","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2843","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2859","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2859","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2875","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2875","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2875","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2875","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2891","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2891","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2907","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2907","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2907","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2907","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2923","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2923","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2939","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2939","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2939","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2939","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2955","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2955","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2971","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2971","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2971","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2971","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2987","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-2987","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3003","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3003","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3003","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3003","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3019","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3019","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3035","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3035","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3035","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3035","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3051","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3051","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3067","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3067","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3067","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3067","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3083","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3083","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3099","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3099","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3099","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3099","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3115","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3115","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3131","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3131","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3131","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3131","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3147","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3147","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3163","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3163","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3163","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3163","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3179","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3179","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3195","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3195","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3195","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3195","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3211","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3211","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3227","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3227","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3227","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3227","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3243","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3243","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3259","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3259","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3259","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3259","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3275","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3275","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3291","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3291","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3291","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3291","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3307","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3307","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3323","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3323","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3323","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3323","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3339","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3339","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3355","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3355","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3355","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3355","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3371","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3371","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3387","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3387","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3387","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3387","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3403","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3403","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3419","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3419","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3419","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3419","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3435","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3435","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3451","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3451","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3451","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3451","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3467","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3467","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3483","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3483","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3483","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3483","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3499","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3499","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3515","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3515","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3515","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3515","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3531","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3531","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3547","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3547","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3547","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3547","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3563","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3563","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3579","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3579","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3579","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3579","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3595","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3595","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3611","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3611","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3611","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3611","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3627","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3627","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3643","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3643","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3643","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3643","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3659","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3659","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3675","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3675","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3675","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3675","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3691","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3691","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3707","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3707","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3707","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3707","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3723","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3723","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3739","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3739","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3739","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3739","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3755","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3755","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3771","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3771","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3771","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3771","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3787","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3787","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3803","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3803","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3803","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3803","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3819","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3819","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3835","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3835","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3835","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3835","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3851","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3851","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3867","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3867","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3867","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3867","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3883","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3883","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3899","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3899","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3899","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3899","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3915","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3915","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3931","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3931","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3931","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3931","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3947","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3947","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3963","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3963","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3963","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3963","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3979","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3979","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3995","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3995","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3995","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-3995","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4011","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4011","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4027","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4027","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4027","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4027","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4043","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4043","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4059","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4059","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4059","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4059","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4075","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4075","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4091","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4091","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4091","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4091","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4107","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4107","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4123","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4123","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4123","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4123","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4139","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4139","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4155","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4155","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4155","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4155","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4171","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4171","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4187","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4187","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4187","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4187","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4203","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4203","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4219","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4219","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4219","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4219","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4235","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4235","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4251","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4251","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4251","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4251","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4267","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4267","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4283","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4283","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4283","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4283","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4299","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4299","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4315","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4315","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4315","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4315","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4331","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4331","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4347","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4347","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4347","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4347","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4363","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4363","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4379","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4379","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4379","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4379","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4395","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4395","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4411","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4411","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4411","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4411","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4427","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4427","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4443","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4443","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4443","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4443","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4459","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4459","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4475","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4475","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4475","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4475","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4491","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4491","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4507","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4507","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4507","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4507","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4523","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4523","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4539","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4539","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4539","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4539","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4555","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4555","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4571","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4571","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4571","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4571","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4587","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4587","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4603","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4603","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4603","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4603","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4619","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4619","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4635","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4635","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4635","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4635","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4651","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4651","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4667","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4667","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4667","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4667","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4683","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4683","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4699","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4699","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4699","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4699","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4715","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4715","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4731","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4731","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4731","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4731","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4747","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4747","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4763","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4763","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4763","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4763","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4779","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4779","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4795","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4795","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4795","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4795","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4811","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4811","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4827","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4827","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4827","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4827","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4843","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4843","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4859","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4859","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4859","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4859","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4875","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4875","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4891","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4891","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4891","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4891","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4907","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4907","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4923","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4923","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4923","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4923","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4939","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4939","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4955","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4955","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4955","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4955","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4971","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4971","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4987","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4987","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4987","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-4987","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5003","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5003","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5019","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5019","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5019","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5019","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5035","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5035","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5051","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5051","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5051","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5051","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5067","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5067","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5083","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5083","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5083","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5083","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5099","node_id":"REV.01","status":"known","value":"domestic prepaid","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5099","node_id":"REV.03","status":"known","value":"merchant supplies pack","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5115","node_id":"REV.01","status":"known","value":"cross-border merchant lane","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5115","node_id":"REV.10","status":"known","value":"no battery","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5115","node_id":"REV.02","status":"known","value":"returned goods relief","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}
+{"case_id":"CASE-5115","node_id":"REV.08","status":"known","value":"unmatched export","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped reverse record."}

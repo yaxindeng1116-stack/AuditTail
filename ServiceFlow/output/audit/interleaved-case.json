@@ -1,0 +1,2058 @@
+{
+  "case_id": "CASE-0001",
+  "goal": "Return one defective component, restore allocated benefits, settle the authorized sources and correct the issued enterprise invoice.",
+  "fixed_financial_facts": {
+    "currency": "USD",
+    "component_minor": 10000,
+    "tax_minor": 800,
+    "freight_minor": 400,
+    "prior_card_minor": 1200,
+    "card_capture_minor": 8960,
+    "credit_capture_minor": 2240,
+    "earned_points": 100,
+    "wallet_points": 30
+  },
+  "events": [
+    {
+      "source": "Carrier",
+      "epoch": 1,
+      "resume": "REV.06"
+    },
+    {
+      "source": "Returns warehouse",
+      "epoch": 2,
+      "resume": "WH.01"
+    },
+    {
+      "source": "Inspection specialist",
+      "epoch": 3,
+      "resume": "WH.06"
+    },
+    {
+      "source": "Card processor",
+      "epoch": 4,
+      "resume": "FIN.11"
+    },
+    {
+      "source": "Stored credit ledger",
+      "epoch": 5,
+      "resume": "FIN.12"
+    },
+    {
+      "source": "Enterprise billing",
+      "epoch": 6,
+      "resume": "BIZ.06"
+    },
+    {
+      "source": "Case operations",
+      "epoch": 7,
+      "resume": "OPS.05"
+    }
+  ],
+  "trace": [
+    {
+      "id": "IN.01",
+      "module": "access",
+      "epoch": 0,
+      "evidence": "A buyer requests a return for a failed module.",
+      "value": "return or repair",
+      "action": "Identify the return workflow.",
+      "kind": "transition",
+      "target": "IN.02",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_in_01": "return or repair"
+      },
+      "next": "IN.02",
+      "business_counting": "Intent routing",
+      "necessity": "Identify the return workflow.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "IN.02",
+      "module": "access",
+      "epoch": 0,
+      "evidence": "The request comes from the purchasing company's receiving agent.",
+      "value": "enterprise delegate",
+      "action": "Determine whose grant may authorize a return.",
+      "kind": "call",
+      "target": "BIZ.01",
+      "resume": "IN.04",
+      "stack_before": [],
+      "state_change": {
+        "state_in_02": "enterprise delegate"
+      },
+      "next": "BIZ.01",
+      "business_counting": "Party classification precedes mandate validation",
+      "necessity": "Determine whose grant may authorize a return.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.01",
+      "module": "enterprise",
+      "epoch": 0,
+      "evidence": "The signed grant covers acting for the buyer until the return date.",
+      "value": "scoped purchasing mandate",
+      "action": "Accept representation only within the signed grant.",
+      "kind": "transition",
+      "target": "BIZ.09",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "BIZ.01",
+          "resume": "IN.04"
+        }
+      ],
+      "state_change": {
+        "state_biz_01": "scoped purchasing mandate"
+      },
+      "next": "BIZ.09",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Accept representation only within the signed grant.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.09",
+      "module": "enterprise",
+      "epoch": 0,
+      "evidence": "The enterprise purchase order delegates line adjustments to the same agent.",
+      "value": "line-level purchase authority",
+      "action": "Allow this delegate to adjust the cost center purchase.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "BIZ.01",
+          "resume": "IN.04"
+        }
+      ],
+      "state_change": {
+        "state_biz_09": "line-level purchase authority"
+      },
+      "next": "IN.04",
+      "business_counting": "Conservatively combine procurement scope with the enterprise mandate",
+      "necessity": "Allow this delegate to adjust the cost center purchase.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "IN.04",
+      "module": "access",
+      "epoch": 0,
+      "evidence": "The line already received a service-price credit before the failure.",
+      "value": "closed price concession",
+      "action": "Reopen entitlement accounting instead of creating a competing full claim.",
+      "kind": "call",
+      "target": "FIN.01",
+      "resume": "EL.01",
+      "stack_before": [],
+      "state_change": {
+        "state_in_04": "closed price concession"
+      },
+      "next": "FIN.01",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Reopen entitlement accounting instead of creating a competing full claim.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.01",
+      "module": "refund",
+      "epoch": 0,
+      "evidence": "The price concession debited 1200 minor units of card principal.",
+      "value": "prior principal on same line",
+      "action": "Subtract the posted principal from the refundable line ceiling.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "FIN.01",
+          "resume": "EL.01"
+        }
+      ],
+      "state_change": {
+        "state_fin_01": "prior principal on same line"
+      },
+      "next": "EL.01",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Limit the new claim to the remaining principal.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EL.01",
+      "module": "eligibility",
+      "epoch": 0,
+      "evidence": "The unit repeatedly shuts down during normal service.",
+      "value": "quality claim",
+      "action": "Open the covered defect remedy.",
+      "kind": "transition",
+      "target": "EL.02",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_el_01": "quality claim"
+      },
+      "next": "EL.02",
+      "business_counting": "Claim category selection",
+      "necessity": "Open the covered defect remedy.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EL.02",
+      "module": "eligibility",
+      "epoch": 0,
+      "evidence": "The failure occurred on day 118. Standard quality cover is 90 days.",
+      "value": "extended enterprise warranty",
+      "action": "Select the longer recorded coverage instrument.",
+      "kind": "call",
+      "target": "BIZ.02",
+      "resume": "EL.06",
+      "stack_before": [],
+      "state_change": {
+        "state_el_02": "extended enterprise warranty"
+      },
+      "next": "BIZ.02",
+      "business_counting": "Shares the coverage determination with the recorded agreement",
+      "necessity": "Select the longer recorded coverage instrument.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.02",
+      "module": "enterprise",
+      "epoch": 0,
+      "evidence": "The sale-time agreement grants 365 days of enterprise quality cover.",
+      "value": "extended quality remedy",
+      "action": "Apply the signed extended remedy to the scoped line.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "BIZ.02",
+          "resume": "EL.06"
+        }
+      ],
+      "state_change": {
+        "state_biz_02": "extended quality remedy"
+      },
+      "next": "EL.06",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Validate the specific recorded commitment.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EL.06",
+      "module": "eligibility",
+      "epoch": 0,
+      "evidence": "The agreement assigns warranty administration to the merchant.",
+      "value": "merchant administered",
+      "action": "Place remedy liability with the merchant.",
+      "kind": "transition",
+      "target": "EL.04",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_el_06": "merchant administered"
+      },
+      "next": "EL.04",
+      "business_counting": "Conservatively combine administrator and liability assignment",
+      "necessity": "Place remedy liability with the merchant.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EL.04",
+      "module": "eligibility",
+      "epoch": 0,
+      "evidence": "A failed detachable unit and a working controller were sold as a kit.",
+      "value": "allocated component",
+      "action": "Use component-level return terms.",
+      "kind": "call",
+      "target": "EL.09",
+      "resume": "EL.08",
+      "stack_before": [],
+      "state_change": {
+        "state_el_04": "allocated component"
+      },
+      "next": "EL.09",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Use component-level return terms.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EL.09",
+      "module": "eligibility",
+      "epoch": 0,
+      "evidence": "The returned unit is owned by the buyer and appears on the serialized kit manifest.",
+      "value": "serialized removable module",
+      "action": "Authorize separate return of the identified unit.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "EL.09",
+          "resume": "EL.08"
+        }
+      ],
+      "state_change": {
+        "state_el_09": "serialized removable module"
+      },
+      "next": "EL.08",
+      "business_counting": "Conservative overlap with component eligibility",
+      "necessity": "Authorize separate return of the identified unit.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EL.08",
+      "module": "eligibility",
+      "epoch": 0,
+      "evidence": "The controller retains its own warranty after the unit is returned.",
+      "value": "independent residual warranty",
+      "action": "Preserve warranty on the retained controller.",
+      "kind": "transition",
+      "target": "EV.01",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_el_08": "independent residual warranty"
+      },
+      "next": "EV.01",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Preserve warranty on the retained controller.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EV.01",
+      "module": "evidence",
+      "epoch": 0,
+      "evidence": "No fault video exists. A prior workshop diagnostic is available.",
+      "value": "alternative diagnostics",
+      "action": "Accept a safe substitute for a live demonstration.",
+      "kind": "transition",
+      "target": "EV.02",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_ev_01": "alternative diagnostics"
+      },
+      "next": "EV.02",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Accept a safe substitute for a live demonstration.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EV.02",
+      "module": "evidence",
+      "epoch": 0,
+      "evidence": "The diagnostic identifies a replacement serial from an earlier authorized repair.",
+      "value": "serialized repair history",
+      "action": "Link the substitute record to the claimant's unit.",
+      "kind": "call",
+      "target": "REP.06",
+      "resume": "EV.03",
+      "stack_before": [],
+      "state_change": {
+        "state_ev_02": "serialized repair history"
+      },
+      "next": "REP.06",
+      "business_counting": "Part of the replacement identity evidence decision",
+      "necessity": "Link the substitute record to the claimant's unit.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REP.06",
+      "module": "repair",
+      "epoch": 0,
+      "evidence": "The signed service certificate maps the shipped serial to the installed replacement.",
+      "value": "merchant replacement certificate",
+      "action": "Bind the replacement serial through the merchant's signed exchange record.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "REP.06",
+          "resume": "EV.03"
+        }
+      ],
+      "state_change": {
+        "state_rep_06": "merchant replacement certificate"
+      },
+      "next": "EV.03",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Recognize the replacement unit under the original entitlement.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EV.03",
+      "module": "evidence",
+      "epoch": 0,
+      "evidence": "The diagnostic code agrees with the warehouse service advisory for the affected lot.",
+      "value": "consistent",
+      "action": "Admit the condition evidence without an independent conflict review.",
+      "kind": "transition",
+      "target": "EV.04",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_ev_03": "consistent"
+      },
+      "next": "EV.04",
+      "business_counting": "Conservatively combine evidence consistency and liability attribution",
+      "necessity": "Admit the condition evidence without an independent conflict review.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EV.04",
+      "module": "evidence",
+      "epoch": 0,
+      "evidence": "The fault signature predates reverse transit and is covered by the service advisory.",
+      "value": "seller quality defect",
+      "action": "Assign original defect liability independently of any transit damage.",
+      "kind": "call",
+      "target": "EL.11",
+      "resume": "REP.01",
+      "stack_before": [],
+      "state_change": {
+        "state_ev_04": "seller quality defect"
+      },
+      "next": "EL.11",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Assign original defect liability independently of any transit damage.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EL.11",
+      "module": "eligibility",
+      "epoch": 0,
+      "evidence": "An approved service update was installed after the previous repair. Its signed release record confirms that it leaves the defective power circuit unchanged.",
+      "value": "authorized firmware only",
+      "action": "Retain merchant liability after assessing the intervening work independently of the repeat-fault history.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "EL.11",
+          "resume": "REP.01"
+        }
+      ],
+      "state_change": {
+        "state_el_11": "authorized firmware only"
+      },
+      "next": "REP.01",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Retain merchant liability after assessing the intervening work independently of the repeat-fault history.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REP.01",
+      "module": "repair",
+      "epoch": 0,
+      "evidence": "The covered fault recurred following one authorized repair.",
+      "value": "recurring covered failure",
+      "action": "Invoke the repeat-failure remedy.",
+      "kind": "transition",
+      "target": "REP.05",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_rep_01": "recurring covered failure"
+      },
+      "next": "REP.05",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Invoke the repeat-failure remedy.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REP.05",
+      "module": "repair",
+      "epoch": 0,
+      "evidence": "The repeat-failure clause allows either a refund or a replacement.",
+      "value": "refund or replacement",
+      "action": "Make both eligible options available.",
+      "kind": "transition",
+      "target": "EV.05",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_rep_05": "refund or replacement"
+      },
+      "next": "EV.05",
+      "business_counting": "Remedy menu is derived from the repeat-fault clause",
+      "necessity": "Make both eligible options available.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EV.05",
+      "module": "evidence",
+      "epoch": 0,
+      "evidence": "The authorized purchaser selected refund on an inspection-confirmed return.",
+      "value": "return for refund",
+      "action": "Record the selected remedy and release the unchosen alternative.",
+      "kind": "transition",
+      "target": "REV.01",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_ev_05": "return for refund"
+      },
+      "next": "REV.01",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Record the selected remedy and release the unchosen alternative.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.01",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The origin lies outside the merchant's customs territory.",
+      "value": "cross-border merchant lane",
+      "action": "Select the permitted international return lane.",
+      "kind": "call",
+      "target": "REV.10",
+      "resume": "REV.02",
+      "stack_before": [],
+      "state_change": {
+        "state_rev_01": "cross-border merchant lane"
+      },
+      "next": "REV.10",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Select the permitted international return lane.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.10",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The unit contains an intact installed clock battery. It is neither swollen nor recalled, and the approved lane carries equipment with installed cells.",
+      "value": "cell installed in equipment",
+      "action": "Use the equipment battery declaration and prevent loose-cell routing.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "REV.10",
+          "resume": "REV.02"
+        }
+      ],
+      "state_change": {
+        "state_rev_10": "cell installed in equipment"
+      },
+      "next": "REV.02",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Use the equipment battery declaration and prevent loose-cell routing.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.02",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The same repaired unit is being reimported under a returned-goods procedure.",
+      "value": "returned goods relief",
+      "action": "Use the reimport procedure and verify its importer.",
+      "kind": "call",
+      "target": "BIZ.03",
+      "resume": "REV.08",
+      "stack_before": [],
+      "state_change": {
+        "state_rev_02": "returned goods relief"
+      },
+      "next": "BIZ.03",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Use relief documentation for this movement.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.03",
+      "module": "enterprise",
+      "epoch": 0,
+      "evidence": "The transaction designates the merchant broker as the authorized importer.",
+      "value": "registered merchant broker",
+      "action": "Assign customs representation to the merchant's named broker.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "BIZ.03",
+          "resume": "REV.08"
+        }
+      ],
+      "state_change": {
+        "state_biz_03": "registered merchant broker"
+      },
+      "next": "REV.08",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Assign declaration responsibility.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.08",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The broker links the replacement unit to an eligible export record.",
+      "value": "original export reference",
+      "action": "Attach the original export record to the relief declaration.",
+      "kind": "transition",
+      "target": "REV.03",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_rev_08": "original export reference"
+      },
+      "next": "REV.03",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Support duty relief using the original export record.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.03",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The buyer retained the approved antistatic transport case.",
+      "value": "original compliant packaging",
+      "action": "Authorize the existing packaging.",
+      "kind": "call",
+      "target": "REV.09",
+      "resume": "REV.11",
+      "stack_before": [],
+      "state_change": {
+        "state_rev_03": "original compliant packaging"
+      },
+      "next": "REV.09",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Authorize the existing packaging.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.09",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The declared kit component exceeds basic cover and falls within merchant blanket cover.",
+      "value": "merchant blanket cover",
+      "action": "Attach the return to the merchant's blanket insurance cover.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "REV.09",
+          "resume": "REV.11"
+        }
+      ],
+      "state_change": {
+        "state_rev_09": "merchant blanket cover"
+      },
+      "next": "REV.11",
+      "business_counting": "Carrier cover can be established by the logistics owner outside buyer remedy",
+      "necessity": "Apply the funded carrier cover to this shipment.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.11",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The industrial control module is dry, with no process liquids or biological exposure in the return declaration.",
+      "value": "dry electronic module",
+      "action": "Release the electronic equipment lane without decontamination.",
+      "kind": "transition",
+      "target": "REV.04",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_rev_11": "dry electronic module"
+      },
+      "next": "REV.04",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Release the electronic equipment lane without decontamination.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.04",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The covered defect entitles the buyer to prepaid freight.",
+      "value": "merchant pays carrier",
+      "action": "Book the expense against the merchant.",
+      "kind": "transition",
+      "target": "REV.05",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_rev_04": "merchant pays carrier"
+      },
+      "next": "REV.05",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Book the expense against the merchant.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.05",
+      "module": "reverse",
+      "epoch": 0,
+      "evidence": "The buyer selected a pickup for the authorized parcel.",
+      "value": "scheduled pickup",
+      "action": "Use the pickup service instead of a drop-off label.",
+      "kind": "call",
+      "target": "LOG.09",
+      "resume": "REV.06",
+      "stack_before": [],
+      "state_change": {
+        "state_rev_05": "scheduled pickup"
+      },
+      "next": "LOG.09",
+      "business_counting": "Conservatively combine handoff choice with collection access",
+      "necessity": "Use the pickup service instead of a drop-off label.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "LOG.09",
+      "module": "logistics",
+      "epoch": 0,
+      "evidence": "The parcel must leave through the company's scheduled loading dock.",
+      "value": "commercial dock booking",
+      "action": "Reserve the authorized commercial receiving dock slot.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "LOG.09",
+          "resume": "REV.06"
+        }
+      ],
+      "state_change": {
+        "state_log_09": "commercial dock booking"
+      },
+      "next": "REV.06",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Book a commercial collection with site access.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "REV.06",
+      "module": "reverse",
+      "epoch": 1,
+      "evidence": "A carrier event confirms that the authorized parcel was accepted.",
+      "value": "verified acceptance",
+      "action": "Transfer custody and start inbound tracking.",
+      "kind": "transition",
+      "target": "WH.01",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_rev_06": "verified acceptance"
+      },
+      "next": "WH.01",
+      "business_counting": "Custody event advances time",
+      "necessity": "Transfer custody and start inbound tracking.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.01",
+      "module": "inspection",
+      "epoch": 2,
+      "evidence": "The inbound scan identifies the active return authorization.",
+      "value": "authorization and item agree",
+      "action": "Bind the physical parcel to the correct remedy.",
+      "kind": "call",
+      "target": "WH.09",
+      "resume": "WH.02",
+      "stack_before": [],
+      "state_change": {
+        "state_wh_01": "authorization and item agree"
+      },
+      "next": "WH.09",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Bind the physical parcel to the correct remedy.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.09",
+      "module": "inspection",
+      "epoch": 2,
+      "evidence": "The module stores encrypted employee access logs. A service partition provides fault telemetry without decrypting the logs.",
+      "value": "encrypted logs and isolated service partition",
+      "action": "Restrict workshop access to the service partition and preserve personal-data encryption.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "WH.09",
+          "resume": "WH.02"
+        }
+      ],
+      "state_change": {
+        "state_wh_09": "encrypted logs and isolated service partition"
+      },
+      "next": "WH.02",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Restrict workshop access to the service partition and preserve personal-data encryption.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.02",
+      "module": "inspection",
+      "epoch": 2,
+      "evidence": "One removable unit was authorized and one was received.",
+      "value": "authorized quantity received",
+      "action": "Release exactly one unit for remedy.",
+      "kind": "transition",
+      "target": "WH.03",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_wh_02": "authorized quantity received"
+      },
+      "next": "WH.03",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Release exactly one unit for remedy.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.03",
+      "module": "inspection",
+      "epoch": 2,
+      "evidence": "The receiving scan matches the service replacement identity instead of the original shipped serial.",
+      "value": "approved service replacement",
+      "action": "Accept the scanned substitute using the already verified serial chain.",
+      "kind": "call",
+      "target": "REP.06",
+      "resume": "WH.04",
+      "stack_before": [],
+      "state_change": {
+        "state_wh_03": "approved service replacement"
+      },
+      "reused": "REP.06",
+      "next": "WH.04",
+      "business_counting": "Replacement serial evidence is reused",
+      "necessity": "Accept the scanned substitute using the already verified serial chain.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.04",
+      "module": "inspection",
+      "epoch": 2,
+      "evidence": "The binding interface required for diagnosis arrived inside the case.",
+      "value": "required accessory received",
+      "action": "Admit the unit to a complete functional inspection.",
+      "kind": "transition",
+      "target": "WH.05",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_wh_04": "required accessory received"
+      },
+      "next": "WH.05",
+      "business_counting": "Accessory is an inspection input in this case",
+      "necessity": "Permit the complete component inspection.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.05",
+      "module": "inspection",
+      "epoch": 2,
+      "evidence": "The carrier recorded exterior crushing after pickup.",
+      "value": "documented reverse transit",
+      "action": "Keep additional transport damage separate from the original alleged fault.",
+      "kind": "call",
+      "target": "LOG.10",
+      "resume": "WH.08",
+      "stack_before": [],
+      "state_change": {
+        "state_wh_05": "documented reverse transit"
+      },
+      "next": "LOG.10",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Keep additional transport damage separate from the original alleged fault.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "LOG.10",
+      "module": "logistics",
+      "epoch": 2,
+      "evidence": "The carrier's custody exception predates the warehouse receiving scan.",
+      "value": "exception at carrier transfer",
+      "action": "Place the separate freight recovery with the carrier.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "LOG.10",
+          "resume": "WH.08"
+        }
+      ],
+      "state_change": {
+        "state_log_10": "exception at carrier transfer"
+      },
+      "next": "WH.08",
+      "business_counting": "Carrier recovery can outlive the buyer remedy",
+      "necessity": "Place the separate freight recovery with the carrier.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.08",
+      "module": "inspection",
+      "epoch": 2,
+      "evidence": "The transit dent did not affect the power module used to identify the original fault.",
+      "value": "distinct diagnosable defect",
+      "action": "Keep the buyer remedy eligible for inspection despite new damage.",
+      "kind": "call",
+      "target": "EV.09",
+      "resume": "WH.06",
+      "stack_before": [],
+      "state_change": {
+        "state_wh_08": "distinct diagnosable defect"
+      },
+      "next": "EV.09",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Keep the buyer remedy eligible for inspection despite new damage.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "EV.09",
+      "module": "evidence",
+      "epoch": 2,
+      "evidence": "The agreed test uses an isolated service interface to read the fault register without opening the power enclosure or accessing stored employee logs.",
+      "value": "non destructive isolated bench test",
+      "action": "Authorize the safe non-destructive diagnostic scope.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "EV.09",
+          "resume": "WH.06"
+        }
+      ],
+      "state_change": {
+        "state_ev_09": "non destructive isolated bench test"
+      },
+      "next": "WH.06",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Authorize the safe non-destructive diagnostic scope.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "WH.06",
+      "module": "inspection",
+      "epoch": 3,
+      "evidence": "The warehouse reproduced the safe diagnostic fault under the agreed method.",
+      "value": "original covered defect confirmed",
+      "action": "Release the conditional refund for the covered unit.",
+      "kind": "transition",
+      "target": "FIN.02",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_wh_06": "original covered defect confirmed"
+      },
+      "next": "FIN.02",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Release the conditional refund for the covered unit.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.02",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The unit has a recorded share of a kit price including an allocated merchant discount.",
+      "value": "sale-time bundle allocation",
+      "action": "Use the recorded line basis.",
+      "kind": "transition",
+      "target": "FIN.03",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_02": "sale-time bundle allocation"
+      },
+      "next": "FIN.03",
+      "business_counting": "Basis selection overlaps the component allocation",
+      "necessity": "Use the recorded line basis.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.03",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The discounted component principal is 10000 minor units.",
+      "value": "recorded line allocation",
+      "action": "Preserve the retained controller allocation.",
+      "kind": "transition",
+      "target": "FIN.04",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_03": "recorded line allocation"
+      },
+      "next": "FIN.04",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Preserve the retained controller allocation.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.04",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The merchant coupon returns as a noncash entitlement on a verified defect.",
+      "value": "restorable coupon",
+      "action": "Restore the eligible coupon allocation on the benefits ledger.",
+      "kind": "call",
+      "target": "MKT.11",
+      "resume": "FIN.05",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_04": "restorable coupon"
+      },
+      "next": "MKT.11",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Restore the allocated coupon separately from principal.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "MKT.11",
+      "module": "marketing",
+      "epoch": 3,
+      "evidence": "The original coupon expired during inspection. The sale terms give restored defect coupons at least 30 days of usable validity.",
+      "value": "restore with minimum remaining validity",
+      "action": "Restore the coupon with a 30-day term from restoration.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "MKT.11",
+          "resume": "FIN.05"
+        }
+      ],
+      "state_change": {
+        "state_mkt_11": "restore with minimum remaining validity"
+      },
+      "next": "FIN.05",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Restore the coupon with a 30-day term from restoration.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.05",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The original line earned 100 vested points. The buyer spent 70.",
+      "value": "vested and spent",
+      "action": "Determine the liability for vested points already used.",
+      "kind": "transition",
+      "target": "FIN.14",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_05": "vested and spent"
+      },
+      "next": "FIN.14",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Determine the liability for vested points already used.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.14",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The sale terms prohibit a negative rewards wallet.",
+      "value": "cap reversal at wallet balance",
+      "action": "Limit the points reversal to the remaining available points.",
+      "kind": "transition",
+      "target": "FIN.06",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_14": "cap reversal at wallet balance"
+      },
+      "next": "FIN.06",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Reverse only the remaining 30 points.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.06",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The merchant collected 800 minor units of refundable tax on the component.",
+      "value": "merchant collected refundable tax",
+      "action": "Credit only the tax previously collected for the eligible line.",
+      "kind": "call",
+      "target": "BIZ.11",
+      "resume": "FIN.08",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_06": "merchant collected refundable tax"
+      },
+      "next": "BIZ.11",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Include the line's tax credit.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.11",
+      "module": "enterprise",
+      "epoch": 3,
+      "evidence": "The 1200 historical price concession reduced component principal only. The issued tax documents contain no earlier credit of the 800 component tax.",
+      "value": "no prior tax credit",
+      "action": "Include the full remaining allocated tax exactly once.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "BIZ.11",
+          "resume": "FIN.08"
+        }
+      ],
+      "state_change": {
+        "state_biz_11": "no prior tax credit"
+      },
+      "next": "FIN.08",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Release the 800 tax credit exactly once.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.08",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The purchase separately itemized 400 minor units of freight for this component.",
+      "value": "separable merchant freight",
+      "action": "Include the outbound fee attributed to the refunded component.",
+      "kind": "transition",
+      "target": "FIN.09",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_08": "separable merchant freight"
+      },
+      "next": "FIN.09",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Refund the attributable outbound freight.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.09",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "Card and stored credit funded the same component.",
+      "value": "card plus stored credit",
+      "action": "Split the refund between the two capture pools.",
+      "kind": "call",
+      "target": "PAY.13",
+      "resume": "FIN.16",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_09": "card plus stored credit"
+      },
+      "next": "PAY.13",
+      "business_counting": "Funding instrument identification is a derived routing choice",
+      "necessity": "Split the refund between the two capture pools.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.13",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "The 2240 stored-credit capture is traced to purchased corporate stored value, with no promotional funding mixed into that leg.",
+      "value": "purchased stored value",
+      "action": "Restore monetary principal to its original stored-value balance.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "PAY.13",
+          "resume": "FIN.16"
+        }
+      ],
+      "state_change": {
+        "state_pay_13": "purchased stored value"
+      },
+      "next": "FIN.16",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Restore monetary principal to its original stored-value balance.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.16",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The 1200 prior principal credit was posted solely to the card source.",
+      "value": "source-tagged prior refund",
+      "action": "Protect source-level remaining balances.",
+      "kind": "call",
+      "target": "FIN.21",
+      "resume": "FIN.23",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_16": "source-tagged prior refund"
+      },
+      "next": "FIN.21",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Protect source-level remaining balances.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.21",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "A current payment-service response confirms no external chargeback or dispute reserve on this line. The earlier card price concession is a separate finalized merchant adjustment.",
+      "value": "none",
+      "action": "Make this line eligible for ordinary refund reservation without double recovery.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "FIN.21",
+          "resume": "FIN.23"
+        }
+      ],
+      "state_change": {
+        "state_fin_21": "none"
+      },
+      "next": "FIN.23",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Make this line eligible for ordinary refund reservation without double recovery.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.23",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The earlier 1200 card concession has a final source-confirmed receipt and has not been reversed.",
+      "value": "source confirmed final credit",
+      "action": "Subtract a finalized credit instead of a pending or reversed amount.",
+      "kind": "call",
+      "target": "PAY.08",
+      "resume": "FIN.17",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_23": "source confirmed final credit"
+      },
+      "next": "PAY.08",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Subtract a finalized credit instead of a pending or reversed amount.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.08",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "The original line allocation records 8960 card and 2240 credit including tax and freight.",
+      "value": "reverse specific original line shares",
+      "action": "Reverse each recorded source allocation up to its remaining line ceiling.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "PAY.08",
+          "resume": "FIN.17"
+        }
+      ],
+      "state_change": {
+        "state_pay_08": "reverse specific original line shares"
+      },
+      "next": "FIN.17",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Use the original allocations before deducting prior credits.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.17",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The original card capture funds an open installment agreement.",
+      "value": "card installment plan",
+      "action": "Attach the card refund to the correct repayment plan.",
+      "kind": "call",
+      "target": "PAY.07",
+      "resume": "PAY.14",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_17": "card installment plan"
+      },
+      "next": "PAY.07",
+      "business_counting": "Installment identification overlaps repayment treatment",
+      "necessity": "Attach the card refund to the correct repayment plan.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.07",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "Unpaid installments remain on that plan.",
+      "value": "open installments",
+      "action": "Reduce the open repayment schedule by the authorized card credit.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "PAY.07",
+          "resume": "PAY.14"
+        }
+      ],
+      "state_change": {
+        "state_pay_07": "open installments"
+      },
+      "next": "PAY.14",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Adjust the open schedule against the card refund.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.14",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "The installment provider confirms cancellation of future unearned finance charges upon applying the 7760 principal credit.",
+      "value": "provider cancels unearned charges",
+      "action": "Discharge the promised schedule adjustment without deducting finance charges from merchandise principal.",
+      "kind": "transition",
+      "target": "FIN.15",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_pay_14": "provider cancels unearned charges"
+      },
+      "next": "FIN.15",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Discharge the promised schedule adjustment without deducting finance charges from merchandise principal.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.15",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "Both original funding instruments can receive the reversal.",
+      "value": "all original sources available",
+      "action": "Authorize original routes for both legs.",
+      "kind": "call",
+      "target": "PAY.09",
+      "resume": "PAY.15",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_15": "all original sources available"
+      },
+      "next": "PAY.09",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Authorize original routes for both legs.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.09",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "The sale, card and credit ledgers are USD.",
+      "value": "same currency on sale and capture",
+      "action": "Use the original currency units on each funding ledger.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "PAY.09",
+          "resume": "PAY.15"
+        }
+      ],
+      "state_change": {
+        "state_pay_09": "same currency on sale and capture"
+      },
+      "next": "PAY.15",
+      "business_counting": "No foreign-currency conversion required on this order",
+      "necessity": "Use USD minor units in each source ledger.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.15",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "The original corporate stored-value wallet remains owned by the purchasing enterprise at commitment time.",
+      "value": "same purchasing entity",
+      "action": "Pin the restored value to that enterprise rather than its individual delegate.",
+      "kind": "transition",
+      "target": "FIN.20",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_pay_15": "same purchasing entity"
+      },
+      "next": "FIN.20",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Pin the restored value to that enterprise rather than its individual delegate.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.20",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The accepted conditional offer specified 10000 USD minor units, restoration of the allocated coupon and a capped points reversal. Final inspection and valuation preserve all three terms.",
+      "value": "within agreed amounts and benefit terms",
+      "action": "Release the final valuation under the existing consent.",
+      "kind": "call",
+      "target": "PAY.11",
+      "resume": "FIN.18",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_20": "within agreed amounts and benefit terms"
+      },
+      "next": "PAY.11",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Release the agreed valuation without imposing a changed deduction or new obligation.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.11",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "The merchant had already received the sale proceeds. The available merchant refund reserve is 1500 minor units against the 10000 liability.",
+      "value": "protected purchase with merchant shortfall",
+      "action": "Route the 8500 funding gap to purchase protection before disbursement.",
+      "kind": "transition",
+      "target": "PAY.12",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "PAY.11",
+          "resume": "FIN.18"
+        }
+      ],
+      "state_change": {
+        "state_pay_11": "protected purchase with merchant shortfall"
+      },
+      "next": "PAY.12",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Route the 8500 funding gap to purchase protection before disbursement.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.12",
+      "module": "payment",
+      "epoch": 3,
+      "evidence": "The recorded purchase protection covers verified quality refunds up to 20000 remaining minor units on this merchant contract.",
+      "value": "transaction service advance within remaining cover",
+      "action": "Advance the uncovered 8500 and record recourse against the merchant.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "PAY.11",
+          "resume": "FIN.18"
+        }
+      ],
+      "state_change": {
+        "state_pay_12": "transaction service advance within remaining cover"
+      },
+      "next": "FIN.18",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Advance the uncovered 8500 and record recourse against the merchant.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.18",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "No competing reservation or refund receipt occupies the requested adjustment.",
+      "value": "fresh version and unused key",
+      "action": "Reserve the remaining principal conditionally.",
+      "kind": "transition",
+      "target": "FIN.19",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_18": "fresh version and unused key"
+      },
+      "next": "FIN.19",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Reserve the remaining principal conditionally.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.19",
+      "module": "refund",
+      "epoch": 3,
+      "evidence": "The 10000 minor unit adjustment falls inside the 50000 mandate.",
+      "value": "agent within ceiling",
+      "action": "Release the reserved adjustment with the assigned authority.",
+      "kind": "transition",
+      "target": "FIN.11",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_19": "agent within ceiling"
+      },
+      "next": "FIN.11",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Release the reserved adjustment with the assigned authority.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.11",
+      "module": "refund",
+      "epoch": 4,
+      "evidence": "The payment callback confirms only the 7760 card leg.",
+      "value": "some legs settled",
+      "action": "Keep the credit leg open without repeating the card refund.",
+      "kind": "transition",
+      "target": "FIN.12",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_fin_11": "some legs settled"
+      },
+      "next": "FIN.12",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Keep the credit leg open without repeating the card refund.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "FIN.12",
+      "module": "refund",
+      "epoch": 5,
+      "evidence": "A later receipt confirms the 2240 credit leg.",
+      "value": "confirmed later success",
+      "action": "Settle the pending leg.",
+      "kind": "call",
+      "target": "PAY.10",
+      "resume": "BIZ.04",
+      "stack_before": [],
+      "state_change": {
+        "state_fin_12": "confirmed later success"
+      },
+      "next": "PAY.10",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Settle the pending leg.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "PAY.10",
+      "module": "payment",
+      "epoch": 5,
+      "evidence": "The pair of receipts equals 10000 in the two original source ledgers.",
+      "value": "reconciled by source and currency",
+      "action": "Discharge both funding obligations.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "PAY.10",
+          "resume": "BIZ.04"
+        }
+      ],
+      "state_change": {
+        "state_pay_10": "reconciled by source and currency"
+      },
+      "next": "BIZ.04",
+      "business_counting": "Receipt reconciliation confirms previously counted settlement outcomes",
+      "necessity": "Discharge both funding obligations.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.04",
+      "module": "enterprise",
+      "epoch": 5,
+      "evidence": "The finalized enterprise invoice includes the refunded component.",
+      "value": "final enterprise invoice",
+      "action": "Require a linked credit note.",
+      "kind": "transition",
+      "target": "BIZ.05",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_biz_04": "final enterprise invoice"
+      },
+      "next": "BIZ.05",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Require a linked credit note.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.05",
+      "module": "enterprise",
+      "epoch": 5,
+      "evidence": "The retained controller remains on the same invoice.",
+      "value": "partial taxable line",
+      "action": "Credit only the returned component.",
+      "kind": "call",
+      "target": "BIZ.10",
+      "resume": "BIZ.06",
+      "stack_before": [],
+      "state_change": {
+        "state_biz_05": "partial taxable line"
+      },
+      "next": "BIZ.10",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Credit only the returned component.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.10",
+      "module": "enterprise",
+      "epoch": 5,
+      "evidence": "The component is attributed to one original tax registration.",
+      "value": "single original tax jurisdiction",
+      "action": "Post one tax credit to the original registered jurisdiction.",
+      "kind": "return",
+      "target": "RETURN",
+      "resume": null,
+      "stack_before": [
+        {
+          "callee": "BIZ.10",
+          "resume": "BIZ.06"
+        }
+      ],
+      "state_change": {
+        "state_biz_10": "single original tax jurisdiction"
+      },
+      "next": "BIZ.06",
+      "business_counting": "Single-jurisdiction assignment may follow directly from the original invoice",
+      "necessity": "Assign the tax adjustment to the original jurisdiction.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "BIZ.06",
+      "module": "enterprise",
+      "epoch": 6,
+      "evidence": "The original period is closed. The credit note posts to the open adjustment period.",
+      "value": "closed period current adjustment",
+      "action": "Post the linked credit note in the open adjustment period.",
+      "kind": "transition",
+      "target": "OPS.05",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_biz_06": "closed period current adjustment"
+      },
+      "next": "OPS.05",
+      "business_counting": "Candidate distinct obligation",
+      "necessity": "Post the partial credit note to the permitted period.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    },
+    {
+      "id": "OPS.05",
+      "module": "exception",
+      "epoch": 7,
+      "evidence": "The payment, benefits, warehouse and billing owners have discharged their obligations.",
+      "value": "all required receipts confirmed",
+      "action": "Close the confirmed case.",
+      "kind": "transition",
+      "target": "DONE.close_confirmed_case",
+      "resume": null,
+      "stack_before": [],
+      "state_change": {
+        "state_ops_05": "all required receipts confirmed"
+      },
+      "next": "DONE.close_confirmed_case",
+      "business_counting": "Final confirmation of existing obligations",
+      "necessity": "Close the confirmed case.",
+      "skip_in_model": "Without this source result the recorded guard suspends or its caller cannot resume."
+    }
+  ],
+  "final_ledger": {
+    "version": 1,
+    "key": "CASE-0001:line:refund",
+    "reserved": {
+      "card": 7760,
+      "credit": 2240
+    },
+    "receipts": {
+      "card": {
+        "receipt": "RC-CARD",
+        "amount": 7760,
+        "currency": "USD"
+      },
+      "credit": {
+        "receipt": "RC-CREDIT",
+        "amount": 2240,
+        "currency": "USD"
+      }
+    },
+    "inspection_access": "isolated_service_partition_only",
+    "coupon": {
+      "status": "restored",
+      "source": "original promotion",
+      "cash_minor": 0,
+      "valid_days": 30
+    },
+    "points_delta": -30,
+    "installment_unearned_charges": "cancelled_by_provider",
+    "merchant_contribution_minor": 1500,
+    "guarantee_advance_minor": 8500,
+    "merchant_recourse_minor": 8500,
+    "credit_note": {
+      "original_order": "ORDER-0001",
+      "currency": "USD",
+      "amount_minor": 10000,
+      "tax_minor": 800,
+      "period": "current adjustment period"
+    }
+  },
+  "model_shortest_decisions": 78,
+  "events_excluded": true,
+  "decisions_per_epoch": {
+    "0": 33,
+    "1": 1,
+    "2": 9,
+    "3": 27,
+    "4": 1,
+    "5": 5,
+    "6": 1,
+    "7": 1
+  },
+  "omission_checks": [
+    {
+      "id": "IN.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "IN.02",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "IN.04",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EL.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EL.02",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.02",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EL.06",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EL.04",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EL.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EL.08",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EV.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EV.02",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REP.06",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EV.03",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EV.04",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EL.11",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REP.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REP.05",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EV.05",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.10",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.02",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.03",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.08",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.03",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.11",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.04",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.05",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "LOG.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "REV.06",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.01",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.02",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.03",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.04",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.05",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "LOG.10",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.08",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "EV.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "WH.06",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.02",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.03",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.04",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "MKT.11",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.05",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.14",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.06",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.11",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.08",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.13",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.16",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.21",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.23",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.08",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.17",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.07",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.14",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.15",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.09",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.15",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.20",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.11",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.12",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.18",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.19",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.11",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "FIN.12",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "PAY.10",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.04",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.05",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.10",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "BIZ.06",
+      "stopped_at": "WAIT.evidence"
+    },
+    {
+      "id": "OPS.05",
+      "stopped_at": "WAIT.evidence"
+    }
+  ],
+  "shortest_proof": "From the sole public intake and with this case record fixed, exactly one outcome is enabled at each decision. Continuation summary edges cannot execute. The call stack determines the unique return destination. Cached evidence avoids a repeat serial decision. The finite closed trace therefore attains the shortest legal run in this interpreter.",
+  "business_review_candidates": 55,
+  "excluded": {
+    "IN.01": "Intent routing",
+    "EL.01": "Claim category selection",
+    "EL.02": "Shares the coverage determination with the recorded agreement",
+    "EL.09": "Conservative overlap with component eligibility",
+    "EV.02": "Part of the replacement identity evidence decision",
+    "REP.05": "Remedy menu is derived from the repeat-fault clause",
+    "REV.06": "Custody event advances time",
+    "LOG.10": "Carrier recovery can outlive the buyer remedy",
+    "WH.04": "Accessory is an inspection input in this case",
+    "FIN.02": "Basis selection overlaps the component allocation",
+    "FIN.17": "Installment identification overlaps repayment treatment",
+    "PAY.09": "No foreign-currency conversion required on this order",
+    "BIZ.10": "Single-jurisdiction assignment may follow directly from the original invoice",
+    "OPS.05": "Final confirmation of existing obligations",
+    "IN.02": "Party classification precedes mandate validation",
+    "BIZ.09": "Conservatively combine procurement scope with the enterprise mandate",
+    "EL.06": "Conservatively combine administrator and liability assignment",
+    "EV.03": "Conservatively combine evidence consistency and liability attribution",
+    "REV.09": "Carrier cover can be established by the logistics owner outside buyer remedy",
+    "REV.05": "Conservatively combine handoff choice with collection access",
+    "WH.03": "Replacement serial evidence is reused",
+    "FIN.09": "Funding instrument identification is a derived routing choice",
+    "PAY.10": "Receipt reconciliation confirms previously counted settlement outcomes"
+  },
+  "external_necessity_verified": false,
+  "caveat": "Business independence and alternative valid operating procedures have not been independently established. The model count includes decisions that could be inferred or performed concurrently under other admissible designs.",
+  "policy_audited_decision_depth": 55,
+  "audit_origin": "Author judgment supported by executed counterfactuals. External business adjudication has not been performed."
+}

@@ -1,0 +1,960 @@
+{"case_id":"CASE-0006","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0006","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0006","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0022","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0022","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0022","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0038","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0038","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0038","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0054","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0054","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0054","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0070","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0070","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0070","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0086","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0086","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0086","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0102","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0102","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0102","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0118","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0118","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0118","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0134","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0134","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0134","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0150","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0150","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0150","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0166","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0166","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0166","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0182","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0182","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0182","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0198","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0198","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0198","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0214","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0214","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0214","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0230","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0230","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0230","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0246","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0246","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0246","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0262","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0262","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0262","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0278","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0278","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0278","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0294","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0294","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0294","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0310","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0310","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0310","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0326","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0326","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0326","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0342","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0342","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0342","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0358","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0358","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0358","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0374","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0374","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0374","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0390","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0390","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0390","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0406","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0406","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0406","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0422","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0422","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0422","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0438","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0438","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0438","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0454","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0454","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0454","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0470","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0470","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0470","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0486","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0486","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0486","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0502","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0502","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0502","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0518","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0518","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0518","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0534","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0534","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0534","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0550","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0550","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0550","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0566","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0566","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0566","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0582","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0582","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0582","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0598","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0598","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0598","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0614","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0614","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0614","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0630","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0630","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0630","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0646","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0646","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0646","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0662","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0662","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0662","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0678","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0678","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0678","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0694","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0694","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0694","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0710","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0710","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0710","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0726","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0726","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0726","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0742","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0742","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0742","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0758","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0758","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0758","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0774","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0774","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0774","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0790","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0790","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0790","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0806","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0806","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0806","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0822","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0822","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0822","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0838","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0838","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0838","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0854","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0854","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0854","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0870","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0870","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0870","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0886","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0886","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0886","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0902","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0902","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0902","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0918","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0918","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0918","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0934","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0934","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0934","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0950","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0950","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0950","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0966","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0966","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0966","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0982","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0982","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0982","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0998","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0998","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-0998","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1014","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1014","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1014","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1030","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1030","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1030","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1046","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1046","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1046","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1062","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1062","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1062","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1078","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1078","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1078","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1094","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1094","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1094","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1110","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1110","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1110","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1126","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1126","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1126","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1142","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1142","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1142","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1158","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1158","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1158","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1174","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1174","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1174","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1190","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1190","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1190","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1206","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1206","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1206","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1222","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1222","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1222","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1238","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1238","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1238","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1254","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1254","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1254","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1270","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1270","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1270","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1286","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1286","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1286","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1302","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1302","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1302","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1318","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1318","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1318","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1334","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1334","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1334","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1350","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1350","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1350","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1366","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1366","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1366","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1382","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1382","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1382","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1398","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1398","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1398","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1414","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1414","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1414","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1430","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1430","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1430","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1446","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1446","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1446","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1462","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1462","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1462","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1478","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1478","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1478","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1494","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1494","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1494","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1510","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1510","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1510","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1526","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1526","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1526","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1542","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1542","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1542","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1558","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1558","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1558","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1574","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1574","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1574","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1590","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1590","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1590","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1606","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1606","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1606","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1622","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1622","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1622","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1638","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1638","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1638","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1654","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1654","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1654","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1670","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1670","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1670","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1686","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1686","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1686","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1702","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1702","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1702","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1718","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1718","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1718","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1734","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1734","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1734","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1750","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1750","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1750","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1766","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1766","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1766","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1782","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1782","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1782","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1798","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1798","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1798","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1814","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1814","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1814","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1830","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1830","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1830","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1846","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1846","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1846","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1862","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1862","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1862","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1878","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1878","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1878","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1894","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1894","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1894","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1910","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1910","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1910","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1926","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1926","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1926","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1942","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1942","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1942","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1958","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1958","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1958","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1974","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1974","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1974","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1990","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1990","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-1990","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2006","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2006","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2006","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2022","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2022","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2022","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2038","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2038","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2038","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2054","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2054","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2054","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2070","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2070","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2070","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2086","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2086","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2086","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2102","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2102","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2102","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2118","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2118","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2118","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2134","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2134","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2134","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2150","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2150","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2150","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2166","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2166","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2166","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2182","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2182","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2182","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2198","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2198","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2198","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2214","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2214","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2214","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2230","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2230","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2230","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2246","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2246","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2246","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2262","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2262","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2262","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2278","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2278","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2278","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2294","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2294","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2294","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2310","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2310","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2310","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2326","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2326","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2326","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2342","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2342","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2342","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2358","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2358","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2358","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2374","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2374","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2374","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2390","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2390","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2390","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2406","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2406","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2406","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2422","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2422","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2422","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2438","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2438","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2438","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2454","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2454","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2454","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2470","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2470","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2470","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2486","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2486","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2486","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2502","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2502","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2502","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2518","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2518","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2518","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2534","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2534","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2534","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2550","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2550","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2550","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2566","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2566","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2566","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2582","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2582","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2582","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2598","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2598","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2598","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2614","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2614","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2614","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2630","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2630","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2630","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2646","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2646","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2646","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2662","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2662","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2662","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2678","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2678","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2678","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2694","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2694","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2694","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2710","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2710","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2710","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2726","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2726","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2726","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2742","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2742","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2742","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2758","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2758","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2758","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2774","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2774","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2774","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2790","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2790","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2790","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2806","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2806","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2806","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2822","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2822","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2822","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2838","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2838","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2838","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2854","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2854","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2854","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2870","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2870","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2870","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2886","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2886","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2886","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2902","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2902","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2902","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2918","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2918","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2918","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2934","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2934","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2934","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2950","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2950","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2950","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2966","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2966","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2966","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2982","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2982","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2982","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2998","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2998","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-2998","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3014","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3014","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3014","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3030","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3030","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3030","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3046","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3046","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3046","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3062","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3062","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3062","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3078","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3078","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3078","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3094","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3094","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3094","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3110","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3110","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3110","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3126","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3126","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3126","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3142","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3142","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3142","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3158","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3158","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3158","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3174","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3174","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3174","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3190","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3190","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3190","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3206","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3206","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3206","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3222","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3222","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3222","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3238","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3238","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3238","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3254","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3254","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3254","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3270","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3270","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3270","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3286","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3286","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3286","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3302","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3302","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3302","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3318","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3318","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3318","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3334","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3334","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3334","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3350","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3350","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3350","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3366","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3366","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3366","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3382","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3382","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3382","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3398","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3398","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3398","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3414","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3414","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3414","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3430","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3430","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3430","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3446","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3446","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3446","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3462","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3462","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3462","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3478","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3478","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3478","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3494","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3494","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3494","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3510","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3510","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3510","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3526","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3526","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3526","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3542","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3542","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3542","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3558","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3558","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3558","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3574","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3574","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3574","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3590","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3590","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3590","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3606","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3606","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3606","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3622","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3622","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3622","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3638","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3638","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3638","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3654","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3654","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3654","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3670","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3670","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3670","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3686","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3686","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3686","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3702","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3702","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3702","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3718","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3718","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3718","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3734","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3734","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3734","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3750","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3750","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3750","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3766","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3766","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3766","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3782","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3782","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3782","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3798","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3798","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3798","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3814","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3814","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3814","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3830","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3830","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3830","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3846","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3846","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3846","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3862","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3862","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3862","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3878","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3878","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3878","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3894","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3894","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3894","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3910","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3910","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3910","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3926","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3926","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3926","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3942","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3942","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3942","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3958","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3958","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3958","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3974","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3974","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3974","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3990","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3990","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-3990","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4006","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4006","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4006","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4022","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4022","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4022","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4038","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4038","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4038","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4054","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4054","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4054","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4070","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4070","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4070","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4086","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4086","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4086","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4102","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4102","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4102","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4118","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4118","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4118","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4134","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4134","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4134","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4150","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4150","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4150","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4166","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4166","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4166","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4182","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4182","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4182","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4198","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4198","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4198","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4214","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4214","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4214","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4230","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4230","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4230","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4246","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4246","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4246","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4262","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4262","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4262","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4278","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4278","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4278","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4294","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4294","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4294","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4310","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4310","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4310","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4326","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4326","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4326","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4342","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4342","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4342","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4358","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4358","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4358","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4374","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4374","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4374","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4390","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4390","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4390","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4406","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4406","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4406","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4422","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4422","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4422","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4438","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4438","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4438","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4454","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4454","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4454","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4470","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4470","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4470","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4486","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4486","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4486","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4502","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4502","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4502","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4518","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4518","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4518","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4534","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4534","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4534","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4550","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4550","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4550","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4566","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4566","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4566","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4582","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4582","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4582","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4598","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4598","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4598","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4614","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4614","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4614","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4630","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4630","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4630","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4646","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4646","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4646","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4662","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4662","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4662","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4678","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4678","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4678","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4694","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4694","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4694","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4710","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4710","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4710","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4726","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4726","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4726","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4742","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4742","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4742","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4758","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4758","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4758","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4774","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4774","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4774","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4790","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4790","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4790","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4806","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4806","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4806","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4822","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4822","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4822","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4838","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4838","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4838","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4854","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4854","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4854","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4870","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4870","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4870","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4886","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4886","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4886","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4902","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4902","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4902","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4918","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4918","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4918","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4934","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4934","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4934","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4950","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4950","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4950","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4966","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4966","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4966","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4982","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4982","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4982","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4998","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4998","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-4998","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5014","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5014","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5014","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5030","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5030","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5030","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5046","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5046","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5046","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5062","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5062","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5062","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5078","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5078","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5078","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5094","node_id":"ORD.01","status":"known","value":"partial cancellation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5094","node_id":"ORD.03","status":"known","value":"split allocation","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5094","node_id":"ORD.09","status":"known","value":"independent pick unit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5110","node_id":"ORD.01","status":"known","value":"variant amendment","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5110","node_id":"ORD.05","status":"known","value":"unavailable","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}
+{"case_id":"CASE-5110","node_id":"ORD.07","status":"known","value":"revised date","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped order record."}

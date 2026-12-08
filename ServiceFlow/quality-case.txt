@@ -1,0 +1,79 @@
+IN.01|return or repair|A buyer requests a return for a failed module.|Identify the return workflow.|route
+IN.02|enterprise delegate|The request comes from the purchasing company's receiving agent.|Determine whose grant may authorize a return.
+BIZ.01|scoped purchasing mandate|The signed grant covers acting for the buyer until the return date.|Accept representation only within the signed grant.
+BIZ.09|line-level purchase authority|The enterprise purchase order delegates line adjustments to the same agent.|Allow this delegate to adjust the cost center purchase.
+IN.04|closed price concession|The line already received a service-price credit before the failure.|Reopen entitlement accounting instead of creating a competing full claim.
+FIN.01|prior principal on same line|The price concession debited 1200 minor units of card principal.|Limit the new claim to the remaining principal.
+EL.01|quality claim|The unit repeatedly shuts down during normal service.|Open the covered defect remedy.
+EL.02|extended enterprise warranty|The failure occurred on day 118. Standard quality cover is 90 days.|Select the longer recorded coverage instrument.
+BIZ.02|extended quality remedy|The sale-time agreement grants 365 days of enterprise quality cover.|Validate the specific recorded commitment.
+EL.06|merchant administered|The agreement assigns warranty administration to the merchant.|Place remedy liability with the merchant.
+EL.04|allocated component|A failed detachable unit and a working controller were sold as a kit.|Use component-level return terms.
+EL.09|serialized removable module|The returned unit is owned by the buyer and appears on the serialized kit manifest.|Authorize separate return of the identified unit.
+EL.08|independent residual warranty|The controller retains its own warranty after the unit is returned.|Preserve warranty on the retained controller.
+EV.01|alternative diagnostics|No fault video exists. A prior workshop diagnostic is available.|Accept a safe substitute for a live demonstration.
+EV.02|serialized repair history|The diagnostic identifies a replacement serial from an earlier authorized repair.|Link the substitute record to the claimant's unit.
+REP.06|merchant replacement certificate|The signed service certificate maps the shipped serial to the installed replacement.|Recognize the replacement unit under the original entitlement.
+EV.03|consistent|The diagnostic code agrees with the warehouse service advisory for the affected lot.|Admit the condition evidence without an independent conflict review.
+EV.04|seller quality defect|The fault signature predates reverse transit and is covered by the service advisory.|Assign original defect liability independently of any transit damage.
+REP.01|recurring covered failure|The covered fault recurred following one authorized repair.|Invoke the repeat-failure remedy.
+REP.05|refund or replacement|The repeat-failure clause allows either a refund or a replacement.|Make both eligible options available.
+EV.05|return for refund|The authorized purchaser selected refund on an inspection-confirmed return.|Record the selected remedy and release the unchosen alternative.
+REV.01|cross-border merchant lane|The origin lies outside the merchant's customs territory.|Select the permitted international return lane.
+REV.02|returned goods relief|The same repaired unit is being reimported under a returned-goods procedure.|Use relief documentation for this movement.
+BIZ.03|registered merchant broker|The transaction designates the merchant broker as the authorized importer.|Assign declaration responsibility.
+REV.08|original export reference|The broker links the replacement unit to an eligible export record.|Support duty relief using the original export record.
+REV.03|original compliant packaging|The buyer retained the approved antistatic transport case.|Authorize the existing packaging.
+REV.09|merchant blanket cover|The declared kit component exceeds basic cover and falls within merchant blanket cover.|Apply the funded carrier cover to this shipment.
+REV.04|merchant pays carrier|The covered defect entitles the buyer to prepaid freight.|Book the expense against the merchant.
+REV.05|scheduled pickup|The buyer selected a pickup for the authorized parcel.|Use the pickup service instead of a drop-off label.
+LOG.09|commercial dock booking|The parcel must leave through the company's scheduled loading dock.|Book a commercial collection with site access.
+REV.06|verified acceptance|A carrier event confirms that the authorized parcel was accepted.|Transfer custody and start inbound tracking.|event
+WH.01|authorization and item agree|The inbound scan identifies the active return authorization.|Bind the physical parcel to the correct remedy.
+WH.02|authorized quantity received|One removable unit was authorized and one was received.|Release exactly one unit for remedy.
+WH.03|approved service replacement|The receiving scan matches the service replacement identity instead of the original shipped serial.|Accept the scanned substitute using the already verified serial chain.
+WH.04|required accessory received|The binding interface required for diagnosis arrived inside the case.|Permit the complete component inspection.
+WH.05|documented reverse transit|The carrier recorded exterior crushing after pickup.|Keep additional transport damage separate from the original alleged fault.
+LOG.10|exception at carrier transfer|The carrier's custody exception predates the warehouse receiving scan.|Place the separate freight recovery with the carrier.|ancillary
+WH.08|distinct diagnosable defect|The transit dent did not affect the power module used to identify the original fault.|Keep the buyer remedy eligible for inspection despite new damage.
+WH.06|original covered defect confirmed|The warehouse reproduced the safe diagnostic fault under the agreed method.|Release the conditional refund for the covered unit.
+FIN.02|sale-time bundle allocation|The unit has a recorded share of a kit price including an allocated merchant discount.|Use the recorded line basis.
+FIN.03|recorded line allocation|The discounted component principal is 10000 minor units.|Preserve the retained controller allocation.
+FIN.04|restorable coupon|The merchant coupon returns as a noncash entitlement on a verified defect.|Restore the allocated coupon separately from principal.
+FIN.05|vested and spent|The original line earned 100 vested points. The buyer spent 70.|Determine the liability for vested points already used.
+FIN.14|cap reversal at wallet balance|The sale terms prohibit a negative rewards wallet.|Reverse only the remaining 30 points.
+FIN.06|merchant collected refundable tax|The merchant collected 800 minor units of refundable tax on the component.|Include the line's tax credit.
+FIN.08|separable merchant freight|The purchase separately itemized 400 minor units of freight for this component.|Refund the attributable outbound freight.
+FIN.09|card plus stored credit|Card and stored credit funded the same component.|Split the refund between the two capture pools.
+FIN.16|source-tagged prior refund|The 1200 prior principal credit was posted solely to the card source.|Protect source-level remaining balances.
+PAY.08|reverse specific original line shares|The original line allocation records 8960 card and 2240 credit including tax and freight.|Use the original allocations before deducting prior credits.
+FIN.17|card installment plan|The original card capture funds an open installment agreement.|Attach the card refund to the correct repayment plan.
+PAY.07|open installments|Unpaid installments remain on that plan.|Adjust the open schedule against the card refund.
+FIN.15|all original sources available|Both original funding instruments can receive the reversal.|Authorize original routes for both legs.
+PAY.09|same currency on sale and capture|The sale, card and credit ledgers are USD.|Use USD minor units in each source ledger.
+FIN.18|fresh version and unused key|No competing reservation or refund receipt occupies the requested adjustment.|Reserve the remaining principal conditionally.
+FIN.19|agent within ceiling|The 10000 minor unit adjustment falls inside the 50000 mandate.|Release the reserved adjustment with the assigned authority.
+FIN.11|some legs settled|The payment callback confirms only the 7760 card leg.|Keep the credit leg open without repeating the card refund.
+FIN.12|confirmed later success|A later receipt confirms the 2240 credit leg.|Settle the pending leg.
+PAY.10|reconciled by source and currency|The pair of receipts equals 10000 in the two original source ledgers.|Discharge both funding obligations.
+BIZ.04|final enterprise invoice|The finalized enterprise invoice includes the refunded component.|Require a linked credit note.
+BIZ.05|partial taxable line|The retained controller remains on the same invoice.|Credit only the returned component.
+BIZ.10|single original tax jurisdiction|The component is attributed to one original tax registration.|Assign the tax adjustment to the original jurisdiction.
+BIZ.06|closed period current adjustment|The original period is closed. The credit note posts to the open adjustment period.|Post the partial credit note to the permitted period.
+OPS.05|all required receipts confirmed|The payment, benefits, warehouse and billing owners have discharged their obligations.|Close the confirmed case.|closure
+FIN.20|within agreed amounts and benefit terms|The accepted conditional offer specified 10000 USD minor units, restoration of the allocated coupon and a capped points reversal. Final inspection and valuation preserve all three terms.|Release the agreed valuation without imposing a changed deduction or new obligation.
+PAY.11|protected purchase with merchant shortfall|The merchant had already received the sale proceeds. The available merchant refund reserve is 1500 minor units against the 10000 liability.|Route the 8500 funding gap to purchase protection before disbursement.
+PAY.12|transaction service advance within remaining cover|The recorded purchase protection covers verified quality refunds up to 20000 remaining minor units on this merchant contract.|Advance the uncovered 8500 and record recourse against the merchant.
+
+EL.11|authorized firmware only|An approved service update was installed after the previous repair. Its signed release record confirms that it leaves the defective power circuit unchanged.|Retain merchant liability after assessing the intervening work independently of the repeat-fault history.
+REV.10|cell installed in equipment|The unit contains an intact installed clock battery. It is neither swollen nor recalled, and the approved lane carries equipment with installed cells.|Use the equipment battery declaration and prevent loose-cell routing.
+REV.11|dry electronic module|The industrial control module is dry, with no process liquids or biological exposure in the return declaration.|Release the electronic equipment lane without decontamination.
+WH.09|encrypted logs and isolated service partition|The module stores encrypted employee access logs. A service partition provides fault telemetry without decrypting the logs.|Restrict workshop access to the service partition and preserve personal-data encryption.
+EV.09|non destructive isolated bench test|The agreed test uses an isolated service interface to read the fault register without opening the power enclosure or accessing stored employee logs.|Authorize the safe non-destructive diagnostic scope.
+PAY.13|purchased stored value|The 2240 stored-credit capture is traced to purchased corporate stored value, with no promotional funding mixed into that leg.|Restore monetary principal to its original stored-value balance.
+FIN.21|none|A current payment-service response confirms no external chargeback or dispute reserve on this line. The earlier card price concession is a separate finalized merchant adjustment.|Make this line eligible for ordinary refund reservation without double recovery.
+FIN.23|source confirmed final credit|The earlier 1200 card concession has a final source-confirmed receipt and has not been reversed.|Subtract a finalized credit instead of a pending or reversed amount.
+PAY.14|provider cancels unearned charges|The installment provider confirms cancellation of future unearned finance charges upon applying the 7760 principal credit.|Discharge the promised schedule adjustment without deducting finance charges from merchandise principal.
+MKT.11|restore with minimum remaining validity|The original coupon expired during inspection. The sale terms give restored defect coupons at least 30 days of usable validity.|Restore the coupon with a 30-day term from restoration.
+BIZ.11|no prior tax credit|The 1200 historical price concession reduced component principal only. The issued tax documents contain no earlier credit of the 800 component tax.|Release the 800 tax credit exactly once.
+PAY.15|same purchasing entity|The original corporate stored-value wallet remains owned by the purchasing enterprise at commitment time.|Pin the restored value to that enterprise rather than its individual delegate.

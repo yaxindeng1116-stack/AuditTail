@@ -1,0 +1,25 @@
+ACC.03|I lost the login method attached to my account.|enrolled factor>DONE.issue_scoped_reset_challenge;lost channels>TASK.specialist_ownership_recovery
+ACC.05|Please close my account after accounting for my outstanding commitments.|sole enterprise owner>ACC.06;outstanding funds>PAY.06
+ACC.10|I want to replace the contact channel on my verified account.|unbound>DONE.replace_verified_binding;different active account>TASK.resolve_binding_ownership
+BIZ.01|I am handling this order for the purchasing company.|read-only mandate>DONE.show_scoped_purchase_status;revoked>TASK.restore_authorized_representation
+CAT.02|Will this component work with my current configuration?|exact match>DONE.confirm_documented_configuration;adapter required>CAT.08
+CAT.03|Can you supply this item to our site?|available>CAT.04;reserved>CAT.05
+CAT.05|When can I count on receiving the preorder?|firm allocation>DONE.quote_reserved_release_date;waitlist>TASK.register_availability_alert
+MKT.05|The same listing is cheaper now. Please review my purchase.|same SKU within window>TASK.authorize_price_protection_credit;outside window>DONE.explain_dated_protection_limit
+MKT.08|The checkout price differed from the advertised price.|price commitment verified>TASK.correct_order_price;conflicting archives>OPS.04
+ORD.03|Please cancel only the selected quantity.|unreleased>DONE.cancel_authorized_quantity;already tendered>LOG.02
+PAY.03|My payment went through but I cannot find the order.|recoverable orphan>TASK.restore_order_link;orphan without fulfillment>TASK.reverse_orphan_capture
+PAY.04|There are two entries for what I believe is one purchase.|two captures one obligation>TASK.recover_duplicate_principal;hold plus capture>DONE.explain_hold_release
+LOG.03|Tracking says delivered. I have not personally received the parcel.|authorized proxy>DONE.provide_redacted_proxy_receipt;unrecognized person>LOG.04
+EL.03|Can I still return the product?|inside window>EL.04;late with defect>EL.02
+EV.01|The unit failed and I cannot safely recreate the fault for a video.|alternative diagnostics>EV.02;unsafe to reproduce>SAFE.02
+EV.05|I have reviewed the current remedy proposal.|return for refund>REV.01;declined>TASK.retain_unresolved_offer
+REV.02|Please identify the border procedure for my authorized shipment.|returned goods relief>BIZ.03;restricted movement>TASK.obtain_specialist_route
+WH.02|Which units on my return have been credited to the receipt?|authorized quantity received>WH.03;partial receipt>TASK.split_accepted_and_outstanding_quantity
+REP.03|What happens next with the repair estimate?|accepted paid quote>REP.08;buyer declines>EV.05
+FIN.10|My original payment instrument has closed. Where will the refund go?|verified successor instrument>FIN.18;no approval>TASK.hold_affected_funding_leg
+FIN.11|Please trace the outstanding refund.|all sources settled>BIZ.04;some legs settled>FIN.12
+FIN.18|Please process the approved adjustment against the original sources.|fresh version and unused key>FIN.19;competing reservation>OPS.03
+IN.05|My message includes more than one service issue.|independent obligations>TASK.open_separately_owned_child_cases;credible safety incident>SAFE.02
+SAFE.08|Which records can be removed when I close the account?|financial retention>TASK.restrict_retained_data_and_schedule_deletion;open obligation>ACC.05
+OPS.05|Please confirm whether my whole case can be closed.|all required receipts confirmed>DONE.close_confirmed_case;open appeal>SAFE.03

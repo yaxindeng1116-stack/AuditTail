@@ -1,0 +1,651 @@
+{
+  "cases": {
+    "columns": [
+      "case_id",
+      "order_id",
+      "customer_id",
+      "module",
+      "entry",
+      "story",
+      "case_scope",
+      "currency"
+    ],
+    "primary_key": [
+      "case_id"
+    ],
+    "foreign_keys": [],
+    "rows": 5121
+  },
+  "funding_allocations": {
+    "columns": [
+      "case_id",
+      "order_id",
+      "currency",
+      "component_minor",
+      "tax_minor",
+      "freight_minor",
+      "prior_card_minor",
+      "card_capture_minor",
+      "credit_capture_minor",
+      "earned_points",
+      "wallet_points"
+    ],
+    "primary_key": [
+      "case_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 5121
+  },
+  "access_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 803
+  },
+  "access_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "presale_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 960
+  },
+  "presale_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 320
+  },
+  "account_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 1120
+  },
+  "account_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 320
+  },
+  "marketing_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence",
+      "raw"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 641
+  },
+  "marketing_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "order_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 960
+  },
+  "order_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 320
+  },
+  "payment_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 649
+  },
+  "payment_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "logistics_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 1122
+  },
+  "logistics_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "eligibility_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 967
+  },
+  "eligibility_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "evidence_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 1126
+  },
+  "evidence_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 641
+  },
+  "reverse_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 970
+  },
+  "reverse_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "inspection_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 1128
+  },
+  "inspection_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "repair_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 963
+  },
+  "repair_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "refund_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 339
+  },
+  "refund_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 321
+  },
+  "enterprise_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence",
+      "raw"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 969
+  },
+  "enterprise_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 641
+  },
+  "safety_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 1120
+  },
+  "safety_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 640
+  },
+  "exception_observations": {
+    "columns": [
+      "case_id",
+      "node_id",
+      "status",
+      "value",
+      "available_at",
+      "revision",
+      "evidence"
+    ],
+    "primary_key": [
+      "case_id",
+      "node_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 1121
+  },
+  "exception_tasks": {
+    "columns": [
+      "task_id",
+      "case_id",
+      "order_id",
+      "owner",
+      "state",
+      "revision",
+      "due_at",
+      "next_update"
+    ],
+    "primary_key": [
+      "task_id"
+    ],
+    "foreign_keys": [
+      "case_id -> cases.case_id"
+    ],
+    "rows": 481
+  }
+}

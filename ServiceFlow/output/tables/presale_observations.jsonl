@@ -1,0 +1,960 @@
+{"case_id":"CASE-0003","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0003","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0003","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0019","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0019","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0019","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0035","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0035","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0035","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0051","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0051","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0051","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0067","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0067","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0067","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0083","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0083","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0083","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0099","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0099","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0099","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0115","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0115","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0115","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0131","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0131","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0131","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0147","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0147","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0147","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0163","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0163","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0163","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0179","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0179","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0179","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0195","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0195","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0195","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0211","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0211","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0211","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0227","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0227","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0227","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0243","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0243","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0243","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0259","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0259","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0259","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0275","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0275","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0275","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0291","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0291","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0291","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0307","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0307","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0307","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0323","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0323","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0323","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0339","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0339","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0339","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0355","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0355","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0355","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0371","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0371","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0371","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0387","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0387","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0387","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0403","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0403","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0403","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0419","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0419","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0419","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0435","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0435","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0435","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0451","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0451","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0451","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0467","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0467","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0467","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0483","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0483","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0483","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0499","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0499","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0499","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0515","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0515","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0515","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0531","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0531","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0531","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0547","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0547","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0547","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0563","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0563","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0563","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0579","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0579","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0579","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0595","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0595","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0595","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0611","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0611","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0611","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0627","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0627","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0627","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0643","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0643","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0643","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0659","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0659","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0659","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0675","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0675","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0675","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0691","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0691","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0691","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0707","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0707","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0707","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0723","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0723","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0723","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0739","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0739","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0739","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0755","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0755","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0755","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0771","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0771","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0771","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0787","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0787","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0787","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0803","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0803","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0803","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0819","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0819","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0819","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0835","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0835","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0835","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0851","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0851","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0851","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0867","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0867","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0867","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0883","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0883","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0883","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0899","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0899","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0899","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0915","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0915","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0915","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0931","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0931","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0931","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0947","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0947","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0947","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0963","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0963","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0963","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0979","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0979","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0979","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0995","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0995","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-0995","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1011","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1011","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1011","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1027","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1027","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1027","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1043","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1043","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1043","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1059","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1059","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1059","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1075","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1075","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1075","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1091","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1091","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1091","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1107","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1107","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1107","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1123","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1123","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1123","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1139","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1139","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1139","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1155","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1155","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1155","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1171","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1171","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1171","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1187","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1187","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1187","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1203","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1203","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1203","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1219","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1219","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1219","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1235","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1235","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1235","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1251","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1251","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1251","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1267","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1267","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1267","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1283","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1283","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1283","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1299","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1299","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1299","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1315","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1315","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1315","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1331","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1331","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1331","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1347","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1347","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1347","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1363","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1363","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1363","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1379","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1379","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1379","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1395","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1395","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1395","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1411","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1411","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1411","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1427","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1427","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1427","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1443","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1443","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1443","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1459","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1459","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1459","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1475","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1475","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1475","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1491","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1491","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1491","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1507","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1507","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1507","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1523","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1523","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1523","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1539","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1539","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1539","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1555","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1555","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1555","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1571","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1571","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1571","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1587","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1587","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1587","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1603","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1603","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1603","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1619","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1619","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1619","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1635","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1635","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1635","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1651","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1651","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1651","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1667","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1667","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1667","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1683","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1683","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1683","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1699","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1699","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1699","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1715","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1715","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1715","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1731","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1731","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1731","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1747","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1747","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1747","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1763","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1763","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1763","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1779","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1779","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1779","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1795","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1795","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1795","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1811","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1811","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1811","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1827","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1827","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1827","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1843","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1843","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1843","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1859","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1859","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1859","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1875","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1875","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1875","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1891","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1891","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1891","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1907","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1907","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1907","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1923","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1923","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1923","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1939","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1939","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1939","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1955","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1955","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1955","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1971","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1971","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1971","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1987","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1987","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-1987","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2003","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2003","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2003","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2019","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2019","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2019","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2035","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2035","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2035","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2051","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2051","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2051","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2067","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2067","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2067","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2083","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2083","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2083","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2099","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2099","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2099","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2115","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2115","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2115","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2131","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2131","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2131","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2147","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2147","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2147","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2163","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2163","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2163","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2179","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2179","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2179","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2195","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2195","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2195","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2211","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2211","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2211","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2227","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2227","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2227","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2243","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2243","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2243","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2259","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2259","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2259","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2275","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2275","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2275","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2291","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2291","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2291","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2307","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2307","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2307","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2323","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2323","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2323","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2339","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2339","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2339","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2355","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2355","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2355","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2371","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2371","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2371","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2387","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2387","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2387","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2403","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2403","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2403","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2419","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2419","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2419","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2435","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2435","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2435","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2451","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2451","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2451","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2467","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2467","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2467","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2483","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2483","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2483","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2499","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2499","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2499","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2515","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2515","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2515","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2531","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2531","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2531","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2547","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2547","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2547","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2563","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2563","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2563","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2579","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2579","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2579","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2595","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2595","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2595","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2611","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2611","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2611","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2627","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2627","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2627","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2643","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2643","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2643","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2659","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2659","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2659","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2675","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2675","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2675","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2691","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2691","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2691","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2707","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2707","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2707","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2723","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2723","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2723","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2739","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2739","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2739","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2755","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2755","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2755","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2771","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2771","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2771","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2787","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2787","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2787","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2803","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2803","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2803","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2819","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2819","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2819","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2835","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2835","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2835","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2851","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2851","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2851","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2867","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2867","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2867","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2883","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2883","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2883","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2899","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2899","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2899","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2915","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2915","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2915","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2931","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2931","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2931","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2947","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2947","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2947","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2963","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2963","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2963","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2979","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2979","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2979","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2995","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2995","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-2995","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3011","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3011","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3011","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3027","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3027","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3027","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3043","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3043","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3043","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3059","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3059","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3059","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3075","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3075","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3075","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3091","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3091","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3091","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3107","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3107","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3107","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3123","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3123","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3123","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3139","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3139","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3139","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3155","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3155","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3155","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3171","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3171","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3171","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3187","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3187","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3187","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3203","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3203","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3203","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3219","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3219","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3219","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3235","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3235","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3235","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3251","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3251","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3251","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3267","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3267","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3267","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3283","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3283","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3283","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3299","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3299","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3299","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3315","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3315","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3315","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3331","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3331","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3331","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3347","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3347","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3347","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3363","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3363","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3363","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3379","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3379","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3379","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3395","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3395","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3395","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3411","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3411","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3411","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3427","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3427","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3427","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3443","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3443","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3443","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3459","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3459","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3459","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3475","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3475","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3475","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3491","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3491","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3491","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3507","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3507","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3507","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3523","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3523","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3523","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3539","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3539","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3539","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3555","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3555","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3555","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3571","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3571","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3571","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3587","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3587","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3587","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3603","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3603","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3603","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3619","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3619","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3619","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3635","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3635","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3635","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3651","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3651","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3651","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3667","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3667","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3667","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3683","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3683","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3683","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3699","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3699","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3699","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3715","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3715","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3715","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3731","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3731","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3731","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3747","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3747","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3747","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3763","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3763","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3763","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3779","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3779","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3779","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3795","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3795","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3795","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3811","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3811","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3811","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3827","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3827","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3827","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3843","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3843","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3843","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3859","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3859","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3859","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3875","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3875","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3875","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3891","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3891","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3891","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3907","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3907","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3907","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3923","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3923","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3923","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3939","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3939","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3939","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3955","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3955","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3955","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3971","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3971","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3971","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3987","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3987","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-3987","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4003","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4003","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4003","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4019","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4019","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4019","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4035","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4035","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4035","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4051","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4051","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4051","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4067","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4067","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4067","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4083","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4083","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4083","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4099","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4099","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4099","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4115","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4115","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4115","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4131","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4131","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4131","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4147","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4147","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4147","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4163","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4163","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4163","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4179","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4179","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4179","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4195","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4195","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4195","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4211","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4211","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4211","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4227","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4227","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4227","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4243","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4243","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4243","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4259","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4259","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4259","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4275","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4275","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4275","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4291","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4291","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4291","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4307","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4307","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4307","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4323","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4323","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4323","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4339","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4339","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4339","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4355","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4355","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4355","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4371","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4371","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4371","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4387","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4387","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4387","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4403","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4403","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4403","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4419","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4419","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4419","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4435","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4435","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4435","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4451","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4451","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4451","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4467","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4467","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4467","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4483","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4483","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4483","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4499","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4499","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4499","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4515","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4515","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4515","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4531","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4531","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4531","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4547","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4547","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4547","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4563","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4563","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4563","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4579","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4579","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4579","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4595","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4595","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4595","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4611","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4611","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4611","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4627","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4627","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4627","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4643","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4643","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4643","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4659","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4659","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4659","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4675","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4675","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4675","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4691","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4691","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4691","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4707","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4707","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4707","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4723","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4723","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4723","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4739","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4739","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4739","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4755","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4755","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4755","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4771","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4771","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4771","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4787","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4787","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4787","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4803","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4803","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4803","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4819","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4819","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4819","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4835","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4835","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4835","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4851","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4851","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4851","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4867","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4867","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4867","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4883","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4883","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4883","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4899","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4899","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4899","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4915","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4915","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4915","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4931","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4931","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4931","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4947","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4947","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4947","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4963","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4963","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4963","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4979","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4979","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4979","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4995","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4995","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-4995","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5011","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5011","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5011","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5027","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5027","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5027","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5043","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5043","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5043","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5059","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5059","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5059","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5075","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5075","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5075","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5091","node_id":"CAT.01","status":"known","value":"technical fit","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5091","node_id":"CAT.02","status":"known","value":"adapter required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5091","node_id":"CAT.08","status":"known","value":"included with selected variant","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5107","node_id":"CAT.01","status":"known","value":"custom specification","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5107","node_id":"CAT.06","status":"known","value":"installation service","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}
+{"case_id":"CASE-5107","node_id":"CAT.09","status":"known","value":"survey required","available_at":0,"revision":1,"evidence":"Synthetic source classification for the scoped presale record."}

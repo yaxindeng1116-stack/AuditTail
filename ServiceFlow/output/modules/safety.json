@@ -1,0 +1,2066 @@
+{
+  "version": "3.0.0",
+  "id": "safety",
+  "entry": "SAFE.01",
+  "owner": "Safety and privacy operations",
+  "nodes": [
+    {
+      "id": "SAFE.01",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which protected service is requested?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which protected service is requested?",
+      "required_observations": [
+        "state_safe_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "product danger",
+          "guard": {
+            "field": "state_safe_01",
+            "equals": "product danger"
+          },
+          "kind": "transition",
+          "target": "SAFE.02",
+          "effect": "Apply \"product danger\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "appeal",
+          "guard": {
+            "field": "state_safe_01",
+            "equals": "appeal"
+          },
+          "kind": "transition",
+          "target": "SAFE.03",
+          "effect": "Apply \"appeal\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "takeover",
+          "guard": {
+            "field": "state_safe_01",
+            "equals": "takeover"
+          },
+          "kind": "transition",
+          "target": "SAFE.04",
+          "effect": "Apply \"takeover\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "personal data",
+          "guard": {
+            "field": "state_safe_01",
+            "equals": "personal data"
+          },
+          "kind": "transition",
+          "target": "SAFE.05",
+          "effect": "Apply \"personal data\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "review coercion",
+          "guard": {
+            "field": "state_safe_01",
+            "equals": "review coercion"
+          },
+          "kind": "transition",
+          "target": "SAFE.06",
+          "effect": "Apply \"review coercion\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.issue_safe_isolation_guidance",
+      "module": "safety",
+      "type": "work_item",
+      "title": "issue safe isolation guidance",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign issue safe isolation guidance to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.urgent_specialist_case",
+      "module": "safety",
+      "type": "work_item",
+      "title": "urgent specialist case",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign urgent specialist case to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.arrange_controlled_collection",
+      "module": "safety",
+      "type": "work_item",
+      "title": "arrange controlled collection",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign arrange controlled collection to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "SAFE.02",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which exposure requires immediate containment?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which exposure requires immediate containment?",
+      "required_observations": [
+        "state_safe_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "unsafe product",
+          "guard": {
+            "field": "state_safe_02",
+            "equals": "unsafe product"
+          },
+          "kind": "transition",
+          "target": "TASK.issue_safe_isolation_guidance",
+          "effect": "issue safe isolation guidance"
+        },
+        {
+          "outcome": "injury report",
+          "guard": {
+            "field": "state_safe_02",
+            "equals": "injury report"
+          },
+          "kind": "transition",
+          "target": "TASK.urgent_specialist_case",
+          "effect": "urgent specialist case"
+        },
+        {
+          "outcome": "restricted transit",
+          "guard": {
+            "field": "state_safe_02",
+            "equals": "restricted transit"
+          },
+          "kind": "transition",
+          "target": "TASK.arrange_controlled_collection",
+          "effect": "arrange controlled collection"
+        },
+        {
+          "outcome": "no active hazard",
+          "guard": {
+            "field": "state_safe_02",
+            "equals": "no active hazard"
+          },
+          "kind": "transition",
+          "target": "EV.01",
+          "effect": "Apply \"no active hazard\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.independent_appeal_reviewer",
+      "module": "safety",
+      "type": "work_item",
+      "title": "independent appeal reviewer",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign independent appeal reviewer to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "DONE.explain_recorded_decision",
+      "module": "safety",
+      "type": "outcome",
+      "title": "explain recorded decision",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "explain recorded decision",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "SAFE.03",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which remedy determination is being challenged?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which remedy determination is being challenged?",
+      "required_observations": [
+        "state_safe_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "new evidence",
+          "guard": {
+            "field": "state_safe_03",
+            "equals": "new evidence"
+          },
+          "kind": "transition",
+          "target": "EV.01",
+          "effect": "Apply \"new evidence\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "final adverse decision",
+          "guard": {
+            "field": "state_safe_03",
+            "equals": "final adverse decision"
+          },
+          "kind": "transition",
+          "target": "TASK.independent_appeal_reviewer",
+          "effect": "independent appeal reviewer"
+        },
+        {
+          "outcome": "service conduct",
+          "guard": {
+            "field": "state_safe_03",
+            "equals": "service conduct"
+          },
+          "kind": "transition",
+          "target": "SAFE.06",
+          "effect": "Apply \"service conduct\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "clarification only",
+          "guard": {
+            "field": "state_safe_03",
+            "equals": "clarification only"
+          },
+          "kind": "transition",
+          "target": "DONE.explain_recorded_decision",
+          "effect": "explain recorded decision"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.revoke_affected_sessions",
+      "module": "safety",
+      "type": "work_item",
+      "title": "revoke affected sessions",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign revoke affected sessions to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.open_payment_protection_dispute",
+      "module": "safety",
+      "type": "work_item",
+      "title": "open payment protection dispute",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign open payment protection dispute to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.review_reported_signal",
+      "module": "safety",
+      "type": "work_item",
+      "title": "review reported signal",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign review reported signal to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "SAFE.04",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which assets are exposed to suspected misuse?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which assets are exposed to suspected misuse?",
+      "required_observations": [
+        "state_safe_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "active session",
+          "guard": {
+            "field": "state_safe_04",
+            "equals": "active session"
+          },
+          "kind": "transition",
+          "target": "TASK.revoke_affected_sessions",
+          "effect": "revoke affected sessions"
+        },
+        {
+          "outcome": "unrecognized capture",
+          "guard": {
+            "field": "state_safe_04",
+            "equals": "unrecognized capture"
+          },
+          "kind": "transition",
+          "target": "TASK.open_payment_protection_dispute",
+          "effect": "open payment protection dispute"
+        },
+        {
+          "outcome": "lost factor",
+          "guard": {
+            "field": "state_safe_04",
+            "equals": "lost factor"
+          },
+          "kind": "transition",
+          "target": "ACC.03",
+          "effect": "Apply \"lost factor\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no supporting evidence",
+          "guard": {
+            "field": "state_safe_04",
+            "equals": "no supporting evidence"
+          },
+          "kind": "transition",
+          "target": "TASK.review_reported_signal",
+          "effect": "review reported signal"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "SAFE.05",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which privacy operation is authorized?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which privacy operation is authorized?",
+      "required_observations": [
+        "state_safe_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "access export",
+          "guard": {
+            "field": "state_safe_05",
+            "equals": "access export"
+          },
+          "kind": "transition",
+          "target": "SAFE.07",
+          "effect": "Apply \"access export\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "verified correction",
+          "guard": {
+            "field": "state_safe_05",
+            "equals": "verified correction"
+          },
+          "kind": "transition",
+          "target": "SAFE.09",
+          "effect": "Apply \"verified correction\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "deletion",
+          "guard": {
+            "field": "state_safe_05",
+            "equals": "deletion"
+          },
+          "kind": "transition",
+          "target": "SAFE.08",
+          "effect": "Apply \"deletion\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "scope unresolved",
+          "guard": {
+            "field": "state_safe_05",
+            "equals": "scope unresolved"
+          },
+          "kind": "transition",
+          "target": "IN.03",
+          "effect": "Apply \"scope unresolved\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.separate_remedy_and_investigate",
+      "module": "safety",
+      "type": "work_item",
+      "title": "separate remedy and investigate",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign separate remedy and investigate to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "TASK.assign_supervisor",
+      "module": "safety",
+      "type": "work_item",
+      "title": "assign supervisor",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign assign supervisor to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "SAFE.06",
+      "module": "safety",
+      "type": "decision",
+      "title": "What service conduct needs investigation?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What service conduct needs investigation?",
+      "required_observations": [
+        "state_safe_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "review suppression",
+          "guard": {
+            "field": "state_safe_06",
+            "equals": "review suppression"
+          },
+          "kind": "transition",
+          "target": "TASK.separate_remedy_and_investigate",
+          "effect": "separate remedy and investigate"
+        },
+        {
+          "outcome": "agent conduct",
+          "guard": {
+            "field": "state_safe_06",
+            "equals": "agent conduct"
+          },
+          "kind": "transition",
+          "target": "TASK.assign_supervisor",
+          "effect": "assign supervisor"
+        },
+        {
+          "outcome": "timeliness",
+          "guard": {
+            "field": "state_safe_06",
+            "equals": "timeliness"
+          },
+          "kind": "transition",
+          "target": "OPS.01",
+          "effect": "Apply \"timeliness\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.deliver_redacted_export",
+      "module": "safety",
+      "type": "outcome",
+      "title": "deliver redacted export",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "deliver redacted export",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.deliver_scoped_export",
+      "module": "safety",
+      "type": "outcome",
+      "title": "deliver scoped export",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "deliver scoped export",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "SAFE.07",
+      "module": "safety",
+      "type": "decision",
+      "title": "What must be removed from the disclosure?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What must be removed from the disclosure?",
+      "required_observations": [
+        "state_safe_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "third-party data",
+          "guard": {
+            "field": "state_safe_07",
+            "equals": "third-party data"
+          },
+          "kind": "transition",
+          "target": "DONE.deliver_redacted_export",
+          "effect": "deliver redacted export"
+        },
+        {
+          "outcome": "restricted enterprise records",
+          "guard": {
+            "field": "state_safe_07",
+            "equals": "restricted enterprise records"
+          },
+          "kind": "transition",
+          "target": "BIZ.08",
+          "effect": "Apply \"restricted enterprise records\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no protected overlap",
+          "guard": {
+            "field": "state_safe_07",
+            "equals": "no protected overlap"
+          },
+          "kind": "transition",
+          "target": "DONE.deliver_scoped_export",
+          "effect": "deliver scoped export"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.restrict_retained_data_and_schedule_deletion",
+      "module": "safety",
+      "type": "work_item",
+      "title": "restrict retained data and schedule deletion",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign restrict retained data and schedule deletion to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "SAFE.08",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which records remain subject to retention?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which records remain subject to retention?",
+      "required_observations": [
+        "state_safe_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "financial retention",
+          "guard": {
+            "field": "state_safe_08",
+            "equals": "financial retention"
+          },
+          "kind": "transition",
+          "target": "TASK.restrict_retained_data_and_schedule_deletion",
+          "effect": "restrict retained data and schedule deletion"
+        },
+        {
+          "outcome": "open obligation",
+          "guard": {
+            "field": "state_safe_08",
+            "equals": "open obligation"
+          },
+          "kind": "transition",
+          "target": "ACC.05",
+          "effect": "Apply \"open obligation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "none",
+          "guard": {
+            "field": "state_safe_08",
+            "equals": "none"
+          },
+          "kind": "transition",
+          "target": "SAFE.10",
+          "effect": "Apply \"none\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.correct_supported_personal_data",
+      "module": "safety",
+      "type": "outcome",
+      "title": "correct supported personal data",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "correct supported personal data",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.refer_enterprise_directory_owner",
+      "module": "safety",
+      "type": "work_item",
+      "title": "refer enterprise directory owner",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign refer enterprise directory owner to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "SAFE.09",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which authoritative source controls the disputed personal field?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which authoritative source controls the disputed personal field?",
+      "required_observations": [
+        "state_safe_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "verified customer profile",
+          "guard": {
+            "field": "state_safe_09",
+            "equals": "verified customer profile"
+          },
+          "kind": "transition",
+          "target": "DONE.correct_supported_personal_data",
+          "effect": "correct supported personal data"
+        },
+        {
+          "outcome": "invoice identity",
+          "guard": {
+            "field": "state_safe_09",
+            "equals": "invoice identity"
+          },
+          "kind": "transition",
+          "target": "BIZ.07",
+          "effect": "Apply \"invoice identity\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "enterprise directory",
+          "guard": {
+            "field": "state_safe_09",
+            "equals": "enterprise directory"
+          },
+          "kind": "transition",
+          "target": "TASK.refer_enterprise_directory_owner",
+          "effect": "refer enterprise directory owner"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.erase_eligible_account_data",
+      "module": "safety",
+      "type": "outcome",
+      "title": "erase eligible account data",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "erase eligible account data",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.separate_subject_records",
+      "module": "safety",
+      "type": "work_item",
+      "title": "separate subject records",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign separate subject records to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "SAFE.10",
+      "module": "safety",
+      "type": "decision",
+      "title": "Which form of erasure preserves unrelated account rights?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which form of erasure preserves unrelated account rights?",
+      "required_observations": [
+        "state_safe_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_safe_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_safe_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Safety and privacy operations",
+      "sla": {
+        "follow_up_hours": 0.25
+      },
+      "transitions": [
+        {
+          "outcome": "single-user account",
+          "guard": {
+            "field": "state_safe_10",
+            "equals": "single-user account"
+          },
+          "kind": "transition",
+          "target": "DONE.erase_eligible_account_data",
+          "effect": "erase eligible account data"
+        },
+        {
+          "outcome": "shared account",
+          "guard": {
+            "field": "state_safe_10",
+            "equals": "shared account"
+          },
+          "kind": "transition",
+          "target": "TASK.separate_subject_records",
+          "effect": "separate subject records"
+        },
+        {
+          "outcome": "linked pseudonymous entitlement",
+          "guard": {
+            "field": "state_safe_10",
+            "equals": "linked pseudonymous entitlement"
+          },
+          "kind": "transition",
+          "target": "ACC.07",
+          "effect": "Apply \"linked pseudonymous entitlement\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-03",
+        "HR-04",
+        "HR-05",
+        "HR-06",
+        "HR-09",
+        "HR-25"
+      ],
+      "policy_id": "POL-SAFETY",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "SAFE.01",
+      "kind": "transition",
+      "label": "complaint or privacy"
+    },
+    {
+      "from": "IN.04",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "settled full remedy"
+    },
+    {
+      "from": "IN.05",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "credible safety incident"
+    },
+    {
+      "from": "IN.05",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "disputed prior decision"
+    },
+    {
+      "from": "ACC.01",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "suspected takeover"
+    },
+    {
+      "from": "ACC.01",
+      "to": "SAFE.05",
+      "kind": "transition",
+      "label": "correct identity data"
+    },
+    {
+      "from": "ACC.02",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "disabled for risk"
+    },
+    {
+      "from": "ACC.04",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "compromise signal"
+    },
+    {
+      "from": "PAY.01",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "unrecognized charge"
+    },
+    {
+      "from": "LOG.04",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "agreed location"
+    },
+    {
+      "from": "LOG.06",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "hazard present"
+    },
+    {
+      "from": "EL.01",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "safety recall"
+    },
+    {
+      "from": "EL.03",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "late without alternate grounds"
+    },
+    {
+      "from": "EL.05",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "consumed and disputed"
+    },
+    {
+      "from": "EL.07",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "none"
+    },
+    {
+      "from": "EV.01",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unsafe to reproduce"
+    },
+    {
+      "from": "REV.01",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "special handling"
+    },
+    {
+      "from": "REV.03",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "hazard classification"
+    },
+    {
+      "from": "WH.06",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "no fault found"
+    },
+    {
+      "from": "REP.04",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unsafe handling"
+    },
+    {
+      "from": "FIN.01",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "full principal exhausted"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "product danger"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "appeal"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "takeover"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "SAFE.05",
+      "kind": "transition",
+      "label": "personal data"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "SAFE.06",
+      "kind": "transition",
+      "label": "review coercion"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "TASK.issue_safe_isolation_guidance",
+      "kind": "transition",
+      "label": "unsafe product"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "TASK.urgent_specialist_case",
+      "kind": "transition",
+      "label": "injury report"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "TASK.arrange_controlled_collection",
+      "kind": "transition",
+      "label": "restricted transit"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "no active hazard"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "EV.01",
+      "kind": "transition",
+      "label": "new evidence"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "TASK.independent_appeal_reviewer",
+      "kind": "transition",
+      "label": "final adverse decision"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "SAFE.06",
+      "kind": "transition",
+      "label": "service conduct"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "DONE.explain_recorded_decision",
+      "kind": "transition",
+      "label": "clarification only"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "TASK.revoke_affected_sessions",
+      "kind": "transition",
+      "label": "active session"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "TASK.open_payment_protection_dispute",
+      "kind": "transition",
+      "label": "unrecognized capture"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "ACC.03",
+      "kind": "transition",
+      "label": "lost factor"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "TASK.review_reported_signal",
+      "kind": "transition",
+      "label": "no supporting evidence"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "SAFE.07",
+      "kind": "transition",
+      "label": "access export"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "SAFE.09",
+      "kind": "transition",
+      "label": "verified correction"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "SAFE.08",
+      "kind": "transition",
+      "label": "deletion"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "IN.03",
+      "kind": "transition",
+      "label": "scope unresolved"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.06",
+      "to": "TASK.separate_remedy_and_investigate",
+      "kind": "transition",
+      "label": "review suppression"
+    },
+    {
+      "from": "SAFE.06",
+      "to": "TASK.assign_supervisor",
+      "kind": "transition",
+      "label": "agent conduct"
+    },
+    {
+      "from": "SAFE.06",
+      "to": "OPS.01",
+      "kind": "transition",
+      "label": "timeliness"
+    },
+    {
+      "from": "SAFE.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "DONE.deliver_redacted_export",
+      "kind": "transition",
+      "label": "third-party data"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "BIZ.08",
+      "kind": "transition",
+      "label": "restricted enterprise records"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "DONE.deliver_scoped_export",
+      "kind": "transition",
+      "label": "no protected overlap"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "TASK.restrict_retained_data_and_schedule_deletion",
+      "kind": "transition",
+      "label": "financial retention"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "ACC.05",
+      "kind": "transition",
+      "label": "open obligation"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "SAFE.10",
+      "kind": "transition",
+      "label": "none"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "OPS.04",
+      "to": "SAFE.05",
+      "kind": "transition",
+      "label": "privacy boundary"
+    },
+    {
+      "from": "OPS.05",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "open appeal"
+    },
+    {
+      "from": "EL.10",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "indivisible license"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "DONE.correct_supported_personal_data",
+      "kind": "transition",
+      "label": "verified customer profile"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "BIZ.07",
+      "kind": "transition",
+      "label": "invoice identity"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "TASK.refer_enterprise_directory_owner",
+      "kind": "transition",
+      "label": "enterprise directory"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "DONE.erase_eligible_account_data",
+      "kind": "transition",
+      "label": "single-user account"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "TASK.separate_subject_records",
+      "kind": "transition",
+      "label": "shared account"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "ACC.07",
+      "kind": "transition",
+      "label": "linked pseudonymous entitlement"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "REV.10",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "damaged or swollen cell"
+    },
+    {
+      "from": "REV.11",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unknown industrial residue"
+    },
+    {
+      "from": "EV.09",
+      "to": "SAFE.02",
+      "kind": "transition",
+      "label": "unsafe energized test"
+    },
+    {
+      "from": "FIN.25",
+      "to": "SAFE.03",
+      "kind": "transition",
+      "label": "entire entitlement exhausted"
+    }
+  ],
+  "policy": {
+    "id": "POL-SAFETY",
+    "version": "3.0.0",
+    "owner": "Safety and privacy operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "urgent_ack_minutes": 15
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

@@ -1,0 +1,1730 @@
+{
+  "version": "3.0.0",
+  "id": "order",
+  "entry": "ORD.01",
+  "owner": "Fulfillment operations",
+  "nodes": [
+    {
+      "id": "ORD.01",
+      "module": "order",
+      "type": "decision",
+      "title": "Which order event requires intervention?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which order event requires intervention?",
+      "required_observations": [
+        "state_ord_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "failed placement",
+          "guard": {
+            "field": "state_ord_01",
+            "equals": "failed placement"
+          },
+          "kind": "transition",
+          "target": "ORD.02",
+          "effect": "Apply \"failed placement\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "partial cancellation",
+          "guard": {
+            "field": "state_ord_01",
+            "equals": "partial cancellation"
+          },
+          "kind": "transition",
+          "target": "ORD.03",
+          "effect": "Apply \"partial cancellation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "change destination",
+          "guard": {
+            "field": "state_ord_01",
+            "equals": "change destination"
+          },
+          "kind": "transition",
+          "target": "ORD.04",
+          "effect": "Apply \"change destination\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "variant amendment",
+          "guard": {
+            "field": "state_ord_01",
+            "equals": "variant amendment"
+          },
+          "kind": "transition",
+          "target": "ORD.05",
+          "effect": "Apply \"variant amendment\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "presale balance",
+          "guard": {
+            "field": "state_ord_01",
+            "equals": "presale balance"
+          },
+          "kind": "transition",
+          "target": "ORD.06",
+          "effect": "Apply \"presale balance\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "short stock",
+          "guard": {
+            "field": "state_ord_01",
+            "equals": "short stock"
+          },
+          "kind": "transition",
+          "target": "ORD.07",
+          "effect": "Apply \"short stock\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "closure dependency",
+          "guard": {
+            "field": "state_ord_01",
+            "equals": "closure dependency"
+          },
+          "kind": "transition",
+          "target": "ORD.08",
+          "effect": "Apply \"closure dependency\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.provide_verified_order_status",
+      "module": "order",
+      "type": "outcome",
+      "title": "provide verified order status",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "provide verified order status",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.offer_new_checkout",
+      "module": "order",
+      "type": "outcome",
+      "title": "offer new checkout",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "offer new checkout",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ORD.02",
+      "module": "order",
+      "type": "decision",
+      "title": "What survived the interrupted checkout?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What survived the interrupted checkout?",
+      "required_observations": [
+        "state_ord_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "capture without order",
+          "guard": {
+            "field": "state_ord_02",
+            "equals": "capture without order"
+          },
+          "kind": "transition",
+          "target": "PAY.03",
+          "effect": "Apply \"capture without order\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "reservation only",
+          "guard": {
+            "field": "state_ord_02",
+            "equals": "reservation only"
+          },
+          "kind": "transition",
+          "target": "CAT.03",
+          "effect": "Apply \"reservation only\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "order exists",
+          "guard": {
+            "field": "state_ord_02",
+            "equals": "order exists"
+          },
+          "kind": "transition",
+          "target": "DONE.provide_verified_order_status",
+          "effect": "provide verified order status"
+        },
+        {
+          "outcome": "no side effects",
+          "guard": {
+            "field": "state_ord_02",
+            "equals": "no side effects"
+          },
+          "kind": "transition",
+          "target": "DONE.offer_new_checkout",
+          "effect": "offer new checkout"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.cancel_authorized_quantity",
+      "module": "order",
+      "type": "outcome",
+      "title": "cancel authorized quantity",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "cancel authorized quantity",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ORD.03",
+      "module": "order",
+      "type": "decision",
+      "title": "Where is the requested quantity in warehouse release?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Where is the requested quantity in warehouse release?",
+      "required_observations": [
+        "state_ord_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "unreleased",
+          "guard": {
+            "field": "state_ord_03",
+            "equals": "unreleased"
+          },
+          "kind": "transition",
+          "target": "DONE.cancel_authorized_quantity",
+          "effect": "cancel authorized quantity"
+        },
+        {
+          "outcome": "split allocation",
+          "guard": {
+            "field": "state_ord_03",
+            "equals": "split allocation"
+          },
+          "kind": "transition",
+          "target": "ORD.09",
+          "effect": "Apply \"split allocation\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "already tendered",
+          "guard": {
+            "field": "state_ord_03",
+            "equals": "already tendered"
+          },
+          "kind": "transition",
+          "target": "LOG.02",
+          "effect": "Apply \"already tendered\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "digital activation",
+          "guard": {
+            "field": "state_ord_03",
+            "equals": "digital activation"
+          },
+          "kind": "transition",
+          "target": "EL.05",
+          "effect": "Apply \"digital activation\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.update_verified_address",
+      "module": "order",
+      "type": "outcome",
+      "title": "update verified address",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "update verified address",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ORD.04",
+      "module": "order",
+      "type": "decision",
+      "title": "Which routing change is still possible?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which routing change is still possible?",
+      "required_observations": [
+        "state_ord_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "before label lock",
+          "guard": {
+            "field": "state_ord_04",
+            "equals": "before label lock"
+          },
+          "kind": "transition",
+          "target": "DONE.update_verified_address",
+          "effect": "update verified address"
+        },
+        {
+          "outcome": "carrier reroute",
+          "guard": {
+            "field": "state_ord_04",
+            "equals": "carrier reroute"
+          },
+          "kind": "transition",
+          "target": "LOG.11",
+          "effect": "Apply \"carrier reroute\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "cross-border change",
+          "guard": {
+            "field": "state_ord_04",
+            "equals": "cross-border change"
+          },
+          "kind": "transition",
+          "target": "LOG.05",
+          "effect": "Apply \"cross-border change\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "already delivered",
+          "guard": {
+            "field": "state_ord_04",
+            "equals": "already delivered"
+          },
+          "kind": "transition",
+          "target": "LOG.04",
+          "effect": "Apply \"already delivered\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.swap_reserved_variant",
+      "module": "order",
+      "type": "outcome",
+      "title": "swap reserved variant",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "swap reserved variant",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ORD.05",
+      "module": "order",
+      "type": "decision",
+      "title": "Can the proposed variant use the original reservation?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Can the proposed variant use the original reservation?",
+      "required_observations": [
+        "state_ord_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "same price and stock",
+          "guard": {
+            "field": "state_ord_05",
+            "equals": "same price and stock"
+          },
+          "kind": "transition",
+          "target": "DONE.swap_reserved_variant",
+          "effect": "swap reserved variant"
+        },
+        {
+          "outcome": "different price",
+          "guard": {
+            "field": "state_ord_05",
+            "equals": "different price"
+          },
+          "kind": "transition",
+          "target": "MKT.01",
+          "effect": "Apply \"different price\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unavailable",
+          "guard": {
+            "field": "state_ord_05",
+            "equals": "unavailable"
+          },
+          "kind": "transition",
+          "target": "ORD.07",
+          "effect": "Apply \"unavailable\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.open_balance_checkout",
+      "module": "order",
+      "type": "outcome",
+      "title": "open balance checkout",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "open balance checkout",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ORD.06",
+      "module": "order",
+      "type": "decision",
+      "title": "What is the balance collection status?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What is the balance collection status?",
+      "required_observations": [
+        "state_ord_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "payable now",
+          "guard": {
+            "field": "state_ord_06",
+            "equals": "payable now"
+          },
+          "kind": "transition",
+          "target": "DONE.open_balance_checkout",
+          "effect": "open balance checkout"
+        },
+        {
+          "outcome": "already captured",
+          "guard": {
+            "field": "state_ord_06",
+            "equals": "already captured"
+          },
+          "kind": "transition",
+          "target": "PAY.02",
+          "effect": "Apply \"already captured\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "reservation expired",
+          "guard": {
+            "field": "state_ord_06",
+            "equals": "reservation expired"
+          },
+          "kind": "transition",
+          "target": "CAT.05",
+          "effect": "Apply \"reservation expired\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.retain_dated_backorder",
+      "module": "order",
+      "type": "outcome",
+      "title": "retain dated backorder",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "retain dated backorder",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.await_buyer_selection",
+      "module": "order",
+      "type": "work_item",
+      "title": "await buyer selection",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign await buyer selection to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ORD.07",
+      "module": "order",
+      "type": "decision",
+      "title": "Which supply alternative did the buyer accept?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which supply alternative did the buyer accept?",
+      "required_observations": [
+        "state_ord_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "revised date",
+          "guard": {
+            "field": "state_ord_07",
+            "equals": "revised date"
+          },
+          "kind": "transition",
+          "target": "DONE.retain_dated_backorder",
+          "effect": "retain dated backorder"
+        },
+        {
+          "outcome": "substitute",
+          "guard": {
+            "field": "state_ord_07",
+            "equals": "substitute"
+          },
+          "kind": "transition",
+          "target": "ORD.05",
+          "effect": "Apply \"substitute\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "cancel",
+          "guard": {
+            "field": "state_ord_07",
+            "equals": "cancel"
+          },
+          "kind": "transition",
+          "target": "ORD.03",
+          "effect": "Apply \"cancel\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "undecided",
+          "guard": {
+            "field": "state_ord_07",
+            "equals": "undecided"
+          },
+          "kind": "transition",
+          "target": "TASK.await_buyer_selection",
+          "effect": "await buyer selection"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.confirm_order_obligation_discharged",
+      "module": "order",
+      "type": "outcome",
+      "title": "confirm order obligation discharged",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "confirm order obligation discharged",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ORD.08",
+      "module": "order",
+      "type": "decision",
+      "title": "What can be released independently?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What can be released independently?",
+      "required_observations": [
+        "state_ord_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "separate unshipped line",
+          "guard": {
+            "field": "state_ord_08",
+            "equals": "separate unshipped line"
+          },
+          "kind": "transition",
+          "target": "ORD.03",
+          "effect": "Apply \"separate unshipped line\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "shared kit commitment",
+          "guard": {
+            "field": "state_ord_08",
+            "equals": "shared kit commitment"
+          },
+          "kind": "transition",
+          "target": "EL.04",
+          "effect": "Apply \"shared kit commitment\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "open shipment",
+          "guard": {
+            "field": "state_ord_08",
+            "equals": "open shipment"
+          },
+          "kind": "transition",
+          "target": "LOG.01",
+          "effect": "Apply \"open shipment\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "settled order",
+          "guard": {
+            "field": "state_ord_08",
+            "equals": "settled order"
+          },
+          "kind": "transition",
+          "target": "DONE.confirm_order_obligation_discharged",
+          "effect": "confirm order obligation discharged"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.cancel_unreleased_pick_units",
+      "module": "order",
+      "type": "outcome",
+      "title": "cancel unreleased pick units",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "cancel unreleased pick units",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.request_warehouse_repack",
+      "module": "order",
+      "type": "work_item",
+      "title": "request warehouse repack",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request warehouse repack to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ORD.09",
+      "module": "order",
+      "type": "decision",
+      "title": "How can the warehouse release the uncancelled quantity?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "How can the warehouse release the uncancelled quantity?",
+      "required_observations": [
+        "state_ord_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "independent pick unit",
+          "guard": {
+            "field": "state_ord_09",
+            "equals": "independent pick unit"
+          },
+          "kind": "transition",
+          "target": "DONE.cancel_unreleased_pick_units",
+          "effect": "cancel unreleased pick units"
+        },
+        {
+          "outcome": "shared carton before seal",
+          "guard": {
+            "field": "state_ord_09",
+            "equals": "shared carton before seal"
+          },
+          "kind": "transition",
+          "target": "TASK.request_warehouse_repack",
+          "effect": "request warehouse repack"
+        },
+        {
+          "outcome": "carton already sealed",
+          "guard": {
+            "field": "state_ord_09",
+            "equals": "carton already sealed"
+          },
+          "kind": "transition",
+          "target": "LOG.02",
+          "effect": "Apply \"carton already sealed\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.reconcile_pick_and_carrier_weights",
+      "module": "order",
+      "type": "work_item",
+      "title": "reconcile pick and carrier weights",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign reconcile pick and carrier weights to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ORD.10",
+      "module": "order",
+      "type": "decision",
+      "title": "Which fulfillment evidence explains the reported missing quantity?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which fulfillment evidence explains the reported missing quantity?",
+      "required_observations": [
+        "state_ord_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_ord_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_ord_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Fulfillment operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "separate parcel still moving",
+          "guard": {
+            "field": "state_ord_10",
+            "equals": "separate parcel still moving"
+          },
+          "kind": "transition",
+          "target": "LOG.01",
+          "effect": "Apply \"separate parcel still moving\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "warehouse short pick",
+          "guard": {
+            "field": "state_ord_10",
+            "equals": "warehouse short pick"
+          },
+          "kind": "transition",
+          "target": "EV.05",
+          "effect": "Apply \"warehouse short pick\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "carrier seal broken",
+          "guard": {
+            "field": "state_ord_10",
+            "equals": "carrier seal broken"
+          },
+          "kind": "transition",
+          "target": "LOG.06",
+          "effect": "Apply \"carrier seal broken\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "inventory and delivery disagree",
+          "guard": {
+            "field": "state_ord_10",
+            "equals": "inventory and delivery disagree"
+          },
+          "kind": "transition",
+          "target": "TASK.reconcile_pick_and_carrier_weights",
+          "effect": "reconcile pick and carrier weights"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-19",
+        "HR-20"
+      ],
+      "policy_id": "POL-ORDER",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "ORD.01",
+      "kind": "transition",
+      "label": "order amendment"
+    },
+    {
+      "from": "ACC.05",
+      "to": "ORD.08",
+      "kind": "transition",
+      "label": "open order"
+    },
+    {
+      "from": "ORD.01",
+      "to": "ORD.02",
+      "kind": "transition",
+      "label": "failed placement"
+    },
+    {
+      "from": "ORD.01",
+      "to": "ORD.03",
+      "kind": "transition",
+      "label": "partial cancellation"
+    },
+    {
+      "from": "ORD.01",
+      "to": "ORD.04",
+      "kind": "transition",
+      "label": "change destination"
+    },
+    {
+      "from": "ORD.01",
+      "to": "ORD.05",
+      "kind": "transition",
+      "label": "variant amendment"
+    },
+    {
+      "from": "ORD.01",
+      "to": "ORD.06",
+      "kind": "transition",
+      "label": "presale balance"
+    },
+    {
+      "from": "ORD.01",
+      "to": "ORD.07",
+      "kind": "transition",
+      "label": "short stock"
+    },
+    {
+      "from": "ORD.01",
+      "to": "ORD.08",
+      "kind": "transition",
+      "label": "closure dependency"
+    },
+    {
+      "from": "ORD.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.02",
+      "to": "PAY.03",
+      "kind": "transition",
+      "label": "capture without order"
+    },
+    {
+      "from": "ORD.02",
+      "to": "CAT.03",
+      "kind": "transition",
+      "label": "reservation only"
+    },
+    {
+      "from": "ORD.02",
+      "to": "DONE.provide_verified_order_status",
+      "kind": "transition",
+      "label": "order exists"
+    },
+    {
+      "from": "ORD.02",
+      "to": "DONE.offer_new_checkout",
+      "kind": "transition",
+      "label": "no side effects"
+    },
+    {
+      "from": "ORD.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.03",
+      "to": "DONE.cancel_authorized_quantity",
+      "kind": "transition",
+      "label": "unreleased"
+    },
+    {
+      "from": "ORD.03",
+      "to": "ORD.09",
+      "kind": "transition",
+      "label": "split allocation"
+    },
+    {
+      "from": "ORD.03",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "already tendered"
+    },
+    {
+      "from": "ORD.03",
+      "to": "EL.05",
+      "kind": "transition",
+      "label": "digital activation"
+    },
+    {
+      "from": "ORD.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.04",
+      "to": "DONE.update_verified_address",
+      "kind": "transition",
+      "label": "before label lock"
+    },
+    {
+      "from": "ORD.04",
+      "to": "LOG.11",
+      "kind": "transition",
+      "label": "carrier reroute"
+    },
+    {
+      "from": "ORD.04",
+      "to": "LOG.05",
+      "kind": "transition",
+      "label": "cross-border change"
+    },
+    {
+      "from": "ORD.04",
+      "to": "LOG.04",
+      "kind": "transition",
+      "label": "already delivered"
+    },
+    {
+      "from": "ORD.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.05",
+      "to": "DONE.swap_reserved_variant",
+      "kind": "transition",
+      "label": "same price and stock"
+    },
+    {
+      "from": "ORD.05",
+      "to": "MKT.01",
+      "kind": "transition",
+      "label": "different price"
+    },
+    {
+      "from": "ORD.05",
+      "to": "ORD.07",
+      "kind": "transition",
+      "label": "unavailable"
+    },
+    {
+      "from": "ORD.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.06",
+      "to": "DONE.open_balance_checkout",
+      "kind": "transition",
+      "label": "payable now"
+    },
+    {
+      "from": "ORD.06",
+      "to": "PAY.02",
+      "kind": "transition",
+      "label": "already captured"
+    },
+    {
+      "from": "ORD.06",
+      "to": "CAT.05",
+      "kind": "transition",
+      "label": "reservation expired"
+    },
+    {
+      "from": "ORD.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.07",
+      "to": "DONE.retain_dated_backorder",
+      "kind": "transition",
+      "label": "revised date"
+    },
+    {
+      "from": "ORD.07",
+      "to": "ORD.05",
+      "kind": "transition",
+      "label": "substitute"
+    },
+    {
+      "from": "ORD.07",
+      "to": "ORD.03",
+      "kind": "transition",
+      "label": "cancel"
+    },
+    {
+      "from": "ORD.07",
+      "to": "TASK.await_buyer_selection",
+      "kind": "transition",
+      "label": "undecided"
+    },
+    {
+      "from": "ORD.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.08",
+      "to": "ORD.03",
+      "kind": "transition",
+      "label": "separate unshipped line"
+    },
+    {
+      "from": "ORD.08",
+      "to": "EL.04",
+      "kind": "transition",
+      "label": "shared kit commitment"
+    },
+    {
+      "from": "ORD.08",
+      "to": "LOG.01",
+      "kind": "transition",
+      "label": "open shipment"
+    },
+    {
+      "from": "ORD.08",
+      "to": "DONE.confirm_order_obligation_discharged",
+      "kind": "transition",
+      "label": "settled order"
+    },
+    {
+      "from": "ORD.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "LOG.01",
+      "to": "ORD.08",
+      "kind": "transition",
+      "label": "not collected"
+    },
+    {
+      "from": "LOG.07",
+      "to": "ORD.04",
+      "kind": "transition",
+      "label": "bad address"
+    },
+    {
+      "from": "EL.01",
+      "to": "ORD.10",
+      "kind": "transition",
+      "label": "missing quantity"
+    },
+    {
+      "from": "EV.06",
+      "to": "ORD.07",
+      "kind": "transition",
+      "label": "delivery date only"
+    },
+    {
+      "from": "ORD.09",
+      "to": "DONE.cancel_unreleased_pick_units",
+      "kind": "transition",
+      "label": "independent pick unit"
+    },
+    {
+      "from": "ORD.09",
+      "to": "TASK.request_warehouse_repack",
+      "kind": "transition",
+      "label": "shared carton before seal"
+    },
+    {
+      "from": "ORD.09",
+      "to": "LOG.02",
+      "kind": "transition",
+      "label": "carton already sealed"
+    },
+    {
+      "from": "ORD.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ORD.10",
+      "to": "LOG.01",
+      "kind": "transition",
+      "label": "separate parcel still moving"
+    },
+    {
+      "from": "ORD.10",
+      "to": "EV.05",
+      "kind": "transition",
+      "label": "warehouse short pick"
+    },
+    {
+      "from": "ORD.10",
+      "to": "LOG.06",
+      "kind": "transition",
+      "label": "carrier seal broken"
+    },
+    {
+      "from": "ORD.10",
+      "to": "TASK.reconcile_pick_and_carrier_weights",
+      "kind": "transition",
+      "label": "inventory and delivery disagree"
+    },
+    {
+      "from": "ORD.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ORD.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ORD.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ORD.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    }
+  ],
+  "policy": {
+    "id": "POL-ORDER",
+    "version": "3.0.0",
+    "owner": "Fulfillment operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "reservation_minutes": 30
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

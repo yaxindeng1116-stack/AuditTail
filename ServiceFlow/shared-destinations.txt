@@ -1,0 +1,71 @@
+IN.02|gift recipient|Limit disclosure to delivery and documented gift-return rights.
+IN.02|delegated consumer|Read the principal's grant and restrict action to its scope.
+PAY.01|capture posted|Match the posted capture to the sales obligation.
+PAY.01|orphan capture|Quarantine the unmatched principal until reconciliation identifies a payable order.
+PAY.05|no active reserve|Release the verified undisputed principal to the calling remedy.
+PAY.05|partial unrelated reserve|Keep the separately disputed allocation reserved and return only the free portion.
+PAY.07|open installments|Reduce the open repayment schedule by the authorized card credit.
+PAY.07|plan paid off|Request a payer credit without reopening the completed installment plan.
+REV.02|returned goods relief|Use the reimport procedure and verify its importer.
+REV.02|missing importer authority|Hold the declaration until an authorized importer accepts responsibility.
+REV.08|original export reference|Attach the original export record to the relief declaration.
+REV.08|broker-certified substitute|Attach the broker's certified substitute and retain its provenance.
+WH.04|required accessory received|Admit the unit to a complete functional inspection.
+WH.04|nonessential accessory absent|Proceed with available tests and record that the absent accessory has no deduction.
+REP.06|merchant replacement certificate|Bind the replacement serial through the merchant's signed exchange record.
+REP.06|serial alias in warranty registry|Bind the replacement serial through its verified registry alias.
+FIN.01|prior principal on same line|Subtract the posted principal from the refundable line ceiling.
+FIN.01|separate goodwill ledger|Preserve the compensation entry and leave original principal available.
+FIN.02|independent line price|Base principal on the purchased quantity and its net unit price.
+FIN.02|unused service period|Prorate the recorded service price to the approved unconsumed period.
+FIN.04|restorable coupon|Restore the eligible coupon allocation on the benefits ledger.
+FIN.04|expired nonrestorable coupon|Close the consumed coupon allocation with its recorded expiry basis.
+FIN.05|vested and available|Reverse the line's earned points from available vested balance.
+FIN.05|unvested|Cancel the pending accrual without debiting the available wallet.
+FIN.14|cap reversal at wallet balance|Limit the points reversal to the remaining available points.
+FIN.14|negative rewards permitted|Reverse the earned points and carry the authorized negative rewards balance.
+FIN.06|merchant collected refundable tax|Credit only the tax previously collected for the eligible line.
+FIN.06|tax exempt|Keep the line tax adjustment at zero.
+FIN.07|retains discount|Keep the original discount on the retained units.
+FIN.07|consented repricing|Use the buyer-approved revised retained-line allocation.
+FIN.08|separable merchant freight|Include the outbound fee attributed to the refunded component.
+FIN.08|shared freight retained|Leave the common delivery fee with the retained shipment.
+FIN.08|full-order service failure|Include the eligible outbound service fee once across the order.
+FIN.10|verified successor instrument|Bind the affected leg to the separately approved successor route.
+FIN.10|original route restored|Release the affected leg to the recovered original instrument.
+BIZ.02|extended quality remedy|Apply the signed extended remedy to the scoped line.
+BIZ.02|ordinary terms|Return the transaction's ordinary remedy schedule to the caller.
+BIZ.03|registered merchant broker|Assign customs representation to the merchant's named broker.
+BIZ.03|enterprise consignee mandate|Assign declaration to the enterprise consignee under its documented mandate.
+BIZ.04|unissued invoice|Reduce the unissued billing basis before the invoice is created.
+BIZ.04|consumer receipt only|Attach the source refund receipt to the buyer transaction.
+BIZ.06|original period open|Issue the linked credit note in the original open period.
+BIZ.06|closed period current adjustment|Post the linked credit note in the open adjustment period.
+IN.06|original payer only|Pin the funding destination to the original payer.
+IN.06|approved corporate instrument|Carry the approved corporate destination and its authorizing reference.
+REV.09|within basic cover|Use the standard shipment value cover.
+REV.09|merchant blanket cover|Attach the return to the merchant's blanket insurance cover.
+LOG.09|commercial dock booking|Reserve the authorized commercial receiving dock slot.
+LOG.09|residential window|Reserve the buyer-approved residential collection window.
+PAY.08|reverse specific original line shares|Reverse each recorded source allocation up to its remaining line ceiling.
+PAY.08|restore stored value first|Restore stored principal to its captured ceiling before allocating card credit.
+PAY.09|same currency on sale and capture|Use the original currency units on each funding ledger.
+PAY.09|locked capture exchange rate|Use the recorded capture rate and check each currency independently.
+BIZ.10|single original tax jurisdiction|Post one tax credit to the original registered jurisdiction.
+BIZ.10|two allocable jurisdictions|Split the tax credit according to the two original tax allocations.
+EV.07|same specification at original price|Limit replacement reservation to the originally purchased configuration and price.
+EV.07|explicitly accepted substitute|Permit the specifically accepted alternate configuration.
+FIN.20|within agreed amounts and benefit terms|Release the final valuation under the existing consent.
+FIN.20|greater entitlement without adverse change|Increase the proposal to the documented entitlement and communicate the adjustment.
+PAY.11|unreleased merchant proceeds|Offset the refund against the merchant payout that has not been released.
+PAY.11|funded merchant reserve|Debit the authorized merchant reserve for the refund amount.
+
+EL.11|unapproved modification causally unrelated|Keep normal defect entitlement where the change did not cause the failure.
+EL.11|no intervening work|Use the original service history without modification attribution.
+REV.10|no battery|Use ordinary electronics transport classification.
+WH.09|no stored customer data|Use normal service access without personal-data extraction.
+EV.09|destructive test within written authorization|Limit destructive work to the expressly authorized test scope.
+PAY.13|earlier cash refund held in credit|Restore the traceable monetary credit without treating it as a promotional grant.
+MKT.11|original expiry still sufficient|Preserve the original later expiry.
+MKT.11|buyer chooses permitted points equivalent|Credit the agreed points equivalent as a benefit.
+BIZ.11|no prior tax credit|Include the full remaining allocated tax exactly once.

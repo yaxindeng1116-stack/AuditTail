@@ -1,0 +1,5046 @@
+{
+  "version": "3.0.0",
+  "functions": [
+    {
+      "name": "inspect_in_01",
+      "description": "Which service record owns the requested outcome?",
+      "module": "access",
+      "owner": "Transaction service",
+      "table": "access_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "IN.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "catalog consultation",
+          "account operation",
+          "price or benefit",
+          "order amendment",
+          "payment incident",
+          "parcel investigation",
+          "return or repair",
+          "existing return shipment",
+          "warehouse discrepancy",
+          "refund trace",
+          "enterprise billing",
+          "complaint or privacy",
+          "overdue case",
+          "multiple commitments",
+          "unclassified"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_in_02",
+      "description": "Who is exercising the return right for this line?",
+      "module": "access",
+      "owner": "Transaction service",
+      "table": "access_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "IN.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "buyer",
+          "gift recipient",
+          "enterprise delegate",
+          "unverified claimant",
+          "delegated consumer"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_in_03",
+      "description": "What does the delegation allow for this line?",
+      "module": "access",
+      "owner": "Transaction service",
+      "table": "access_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "IN.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "read only",
+          "return within quantity",
+          "money to another recipient",
+          "expired"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_in_04",
+      "description": "Which case currently controls the affected entitlement?",
+      "module": "access",
+      "owner": "Transaction service",
+      "table": "access_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "IN.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "new claim",
+          "closed price concession",
+          "existing active return",
+          "overlapping dispute",
+          "settled full remedy"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_in_05",
+      "description": "How do the requested outcomes depend on one another?",
+      "module": "access",
+      "owner": "Transaction service",
+      "table": "access_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "IN.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "same entitlement",
+          "independent obligations",
+          "credible safety incident",
+          "disputed prior decision"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_01",
+      "description": "Which promise must be established before purchase?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "technical fit",
+          "stock",
+          "destination",
+          "preorder",
+          "custom specification",
+          "digital territory",
+          "renewal price"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_02",
+      "description": "What does the compatibility matrix establish?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "exact match",
+          "adapter required",
+          "unsupported",
+          "inconclusive"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_03",
+      "description": "Which inventory pool can serve the destination?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "available",
+          "transferable",
+          "reserved",
+          "discontinued"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_04",
+      "description": "What delivery service covers the requested site?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "standard",
+          "scheduled installation",
+          "restricted lane",
+          "outside network"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_05",
+      "description": "What commitment is attached to the release allocation?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "firm allocation",
+          "estimated batch",
+          "waitlist"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_06",
+      "description": "Which component of the request changes the merchant promise?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "approved option",
+          "bespoke fabrication",
+          "installation service"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_07",
+      "description": "What license can be activated in the requested region?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "permanent",
+          "subscription",
+          "territory restricted"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_01",
+      "description": "Which identity lifecycle operation is being requested?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "sign in",
+          "recover lost factor",
+          "change binding",
+          "close account",
+          "transfer entitlement",
+          "suspected takeover",
+          "correct identity data",
+          "new registration"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_02",
+      "description": "Which authority controls sign-in for the identifier?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "enterprise federation",
+          "local credential",
+          "unregistered",
+          "disabled for risk"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_03",
+      "description": "Which recovery evidence is available now?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "enrolled factor",
+          "trusted active session",
+          "ongoing recovery",
+          "lost channels"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_04",
+      "description": "What governs the requested factor replacement?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "verified step-up",
+          "recent recovery hold",
+          "compromise signal"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_05",
+      "description": "What obligation survives closure?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "open order",
+          "outstanding funds",
+          "sole enterprise owner",
+          "active subscription",
+          "clear"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_06",
+      "description": "Who can assume the enterprise owner role?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "verified successor",
+          "no eligible successor"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_07",
+      "description": "What may happen to the active service entitlement?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "transfer permitted",
+          "cancel at renewal",
+          "nontransferable"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_08",
+      "description": "What is the status of this registration identifier?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "free",
+          "already bound",
+          "reserved organization domain"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_09",
+      "description": "Did the ownership transfer commit?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "confirmed",
+          "version conflict",
+          "pending acceptance"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_01",
+      "description": "Which pricing mechanism is under dispute?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "coupon",
+          "offer combination",
+          "points",
+          "price protection",
+          "renewal benefit",
+          "gift",
+          "advertised price"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_02",
+      "description": "How did the coupon qualify at checkout?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "eligible",
+          "threshold missed",
+          "merchant excluded",
+          "consumed elsewhere"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_03",
+      "description": "Which combination is permitted by the recorded offer terms?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "stackable",
+          "exclusive",
+          "bundle only"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_04",
+      "description": "What kind of points entry is contested?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "expired",
+          "unvested",
+          "missing accrual",
+          "refund reversal"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_05",
+      "description": "How does the comparison offer differ?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "same SKU within window",
+          "outside window",
+          "different configuration",
+          "archived quote disputed"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_06",
+      "description": "How will the next subscription charge be determined?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "introductory rate expires",
+          "active fixed term",
+          "cancel at term",
+          "already captured"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_07",
+      "description": "How does retained spend affect the attached gift right?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "threshold retained",
+          "gift due back",
+          "agreed value adjustment"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_08",
+      "description": "What does the sale-time listing establish?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "price commitment verified",
+          "different period",
+          "conflicting archives"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_01",
+      "description": "Which order event requires intervention?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "failed placement",
+          "partial cancellation",
+          "change destination",
+          "variant amendment",
+          "presale balance",
+          "short stock",
+          "closure dependency"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_02",
+      "description": "What survived the interrupted checkout?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "capture without order",
+          "reservation only",
+          "order exists",
+          "no side effects"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_03",
+      "description": "Where is the requested quantity in warehouse release?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "unreleased",
+          "split allocation",
+          "already tendered",
+          "digital activation"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_04",
+      "description": "Which routing change is still possible?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "before label lock",
+          "carrier reroute",
+          "cross-border change",
+          "already delivered"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_05",
+      "description": "Can the proposed variant use the original reservation?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "same price and stock",
+          "different price",
+          "unavailable"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_06",
+      "description": "What is the balance collection status?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "payable now",
+          "already captured",
+          "reservation expired"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_07",
+      "description": "Which supply alternative did the buyer accept?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "revised date",
+          "substitute",
+          "cancel",
+          "undecided"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_08",
+      "description": "What can be released independently?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "separate unshipped line",
+          "shared kit commitment",
+          "open shipment",
+          "settled order"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_01",
+      "description": "Which authoritative payment event is being reconciled?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "authorization open",
+          "authorization expired",
+          "capture posted",
+          "capture reversed",
+          "duplicate captures",
+          "orphan capture",
+          "charge disputed",
+          "refund pending",
+          "refund rejected",
+          "installment adjustment",
+          "credit balance frozen",
+          "processor timeout",
+          "unrecognized charge",
+          "partial settlement"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_02",
+      "description": "What amount is still capturable?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "uncaptured",
+          "partial capture",
+          "fully captured"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_03",
+      "description": "How does the capture bind to the sales record?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "matched open order",
+          "recoverable orphan",
+          "orphan without fulfillment",
+          "conflicting references"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_04",
+      "description": "Which postings represent separate economic charges?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "two captures one obligation",
+          "hold plus capture",
+          "separate line obligations"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_05",
+      "description": "Which portion of the remedy is reserved by the external dispute?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "no active reserve",
+          "partial unrelated reserve",
+          "same principal reserved",
+          "processor conflict"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_06",
+      "description": "What restriction applies to the original credit instrument?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "active wallet",
+          "closed wallet",
+          "restricted balance"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_07",
+      "description": "How must a refund affect the installment plan?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "open installments",
+          "plan paid off",
+          "collector reconciliation"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_01",
+      "description": "Which custody event is contested?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "not collected",
+          "in transit stall",
+          "customs hold",
+          "delivered but missing",
+          "damage",
+          "returned to sender"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_02",
+      "description": "What can the carrier still do with this parcel?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "intercept possible",
+          "active movement",
+          "stalled beyond SLA",
+          "handed to last mile"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_03",
+      "description": "Who took custody at the recorded delivery?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "authorized proxy",
+          "unrecognized person",
+          "locker",
+          "no delivery evidence"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_04",
+      "description": "Where was the shipment left relative to the agreed location?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "misdelivery",
+          "agreed location",
+          "ambiguous location"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_05",
+      "description": "What blocks border release?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "missing buyer declaration",
+          "restricted commodity",
+          "unpaid approved duties",
+          "cleared"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_06",
+      "description": "Which damage evidence can establish transit liability?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "carrier exception scan",
+          "sealed parcel images",
+          "hazard present"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_07",
+      "description": "Why did the carrier return the parcel?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "bad address",
+          "refused delivery",
+          "carrier routing failure"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_08",
+      "description": "What is the locker collection state?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "available",
+          "expired",
+          "opened without recipient"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_01",
+      "description": "Which entitlement covers the reported failure?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "quality claim",
+          "wrong item",
+          "missing quantity",
+          "discretionary return",
+          "digital access",
+          "safety recall",
+          "service contract"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_02",
+      "description": "Which recorded coverage period governs this unit?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "merchant quality period",
+          "extended enterprise warranty",
+          "manufacturer only",
+          "exception required"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_03",
+      "description": "What is the discretionary return position?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "inside window",
+          "late with defect",
+          "customized or sealed exception",
+          "late without alternate grounds"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_04",
+      "description": "How can the affected item be separated from its sales bundle?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "independently priced line",
+          "allocated component",
+          "inseparable kit",
+          "promotional gift"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_05",
+      "description": "What digital performance has occurred?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "unused license",
+          "partial service delivered",
+          "activation failed",
+          "consumed and disputed"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_06",
+      "description": "Which party must fund the covered service under the contract?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "merchant administered",
+          "third party warranty",
+          "split liability"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_07",
+      "description": "Which alternate ground supports an exception?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "verified fault",
+          "documented seller promise",
+          "discretionary approval",
+          "none"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_08",
+      "description": "Which right remains with the retained kit components?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "independent residual warranty",
+          "whole-kit warranty only",
+          "linked accessory required"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_01",
+      "description": "Which evidence can establish the reported condition safely?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "sufficient verified record",
+          "alternative diagnostics",
+          "physical inspection needed",
+          "unsafe to reproduce"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_02",
+      "description": "How does the diagnostic record identify the affected unit?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "serialized repair history",
+          "lot-level match only",
+          "unrelated model"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_03",
+      "description": "How do the independent condition records agree?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "consistent",
+          "material conflict",
+          "limited observation"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_04",
+      "description": "What responsibility follows from the available evidence?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "seller quality defect",
+          "carrier damage",
+          "buyer-caused damage",
+          "liability unresolved"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_05",
+      "description": "Which remedy has the authorized buyer selected?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "return for refund",
+          "exchange",
+          "paid repair",
+          "partial allowance",
+          "declined",
+          "proposed change"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_06",
+      "description": "Does the revised offer preserve the previously accepted obligations?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "price change",
+          "delivery date only",
+          "same accepted terms"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_01",
+      "description": "Which reverse network can carry the authorized unit?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "domestic prepaid",
+          "cross-border merchant lane",
+          "special handling",
+          "local disposal only",
+          "self-ship exception"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_02",
+      "description": "What border treatment applies to the returning commodity?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "returned goods relief",
+          "ordinary import",
+          "restricted movement",
+          "missing importer authority"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_08",
+      "description": "What establishes eligibility for reimport relief?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "original export reference",
+          "broker-certified substitute",
+          "unmatched export"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_03",
+      "description": "What packaging is suitable for the selected carrier lane?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "original compliant packaging",
+          "merchant supplies pack",
+          "hazard classification",
+          "oversize crate"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_04",
+      "description": "Who bears approved reverse freight under the accepted cause?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "merchant pays carrier",
+          "buyer prepaid reimbursable",
+          "buyer pays disclosed fee",
+          "disputed payer"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_05",
+      "description": "How will custody transfer at the return origin?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "scheduled pickup",
+          "approved dropoff",
+          "pickup inaccessible"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_06",
+      "description": "Which carrier event now controls the return?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "verified acceptance",
+          "pickup missed",
+          "rejected packaging",
+          "lost in transit"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_07",
+      "description": "What alternative handoff can the program fund?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "capped self shipping",
+          "special collection",
+          "unapproved carrier"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_01",
+      "description": "How is the received parcel matched to a return authorization?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "authorization and item agree",
+          "multiple open authorizations",
+          "unannounced parcel"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_02",
+      "description": "What quantity can the receipt discharge?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "authorized quantity received",
+          "partial receipt",
+          "overage"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_03",
+      "description": "How does the scanned unit relate to the shipped identity?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "serialized unit matches",
+          "approved service replacement",
+          "wrong serial",
+          "nonserialized lot"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_04",
+      "description": "Which accessory disposition applies to this unit?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "required accessory received",
+          "nonessential accessory absent",
+          "required part missing"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_05",
+      "description": "Where did any new damage occur?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "documented reverse transit",
+          "no new damage",
+          "damage origin contested"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_08",
+      "description": "Can the original defect be inspected independently of transport damage?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "distinct diagnosable defect",
+          "masked defect",
+          "carrier admits total loss"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_06",
+      "description": "What does the agreed inspection establish?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "original covered defect confirmed",
+          "repairable under chosen plan",
+          "no fault found",
+          "different covered fault"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_07",
+      "description": "What locally documented disposition is permitted?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "certified destruction",
+          "controlled collection",
+          "insufficient authority"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_01",
+      "description": "Which service history changes the available remedies?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "recurring covered failure",
+          "first covered failure",
+          "open repair job",
+          "noncovered work"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_05",
+      "description": "What remedy does the repeat-fault commitment permit?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "refund or replacement",
+          "mandatory specialist evaluation",
+          "upgrade only"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_02",
+      "description": "What replacement can be reserved for the buyer?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "same specification",
+          "alternate configuration",
+          "no stock",
+          "conditional stock conflict"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_03",
+      "description": "What repair authorization is required?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "covered repair",
+          "accepted paid quote",
+          "quote required",
+          "buyer declines"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_04",
+      "description": "What protection does the device require before service?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "data-bearing",
+          "ordinary hardware",
+          "unsafe handling"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_06",
+      "description": "What establishes the service replacement serial chain?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "merchant replacement certificate",
+          "serial alias in warranty registry",
+          "no trusted link"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_01",
+      "description": "How did an earlier concession affect this entitlement?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "prior principal on same line",
+          "separate goodwill ledger",
+          "full principal exhausted",
+          "unsettled prior operation"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_02",
+      "description": "Which sales basis determines the refundable line amount?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "independent line price",
+          "sale-time bundle allocation",
+          "unused service period",
+          "unpriced gift"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_03",
+      "description": "How is the kit-level discount attributed to the returned component?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "recorded line allocation",
+          "conditional retained-spend repricing",
+          "allocation disputed"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_04",
+      "description": "How must the refund treat the consumed promotional tender?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "restorable coupon",
+          "expired nonrestorable coupon",
+          "no coupon",
+          "replacement entitlement needs approval"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_05",
+      "description": "What happened to the loyalty points earned on this line?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "vested and available",
+          "vested and spent",
+          "unvested"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_14",
+      "description": "How may a spent reward be recovered under the sale terms?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.14"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "cap reversal at wallet balance",
+          "negative rewards permitted",
+          "manual exception"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_06",
+      "description": "What tax treatment applies to the physical refund?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "merchant collected refundable tax",
+          "import tax with broker",
+          "tax exempt"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_07",
+      "description": "How does the remaining basket qualify after the return?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "retains discount",
+          "consented repricing",
+          "revised quote required"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_08",
+      "description": "Which outbound service charge is attributable to the defective line?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "separable merchant freight",
+          "shared freight retained",
+          "full-order service failure"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_09",
+      "description": "Which original capture pools back the adjusted principal?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "card only",
+          "card plus stored credit",
+          "installment only",
+          "open chargeback"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_16",
+      "description": "How do prior credits reduce the mixed-tender ceiling?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.16"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "source-tagged prior refund",
+          "unassigned historical refund",
+          "no prior refund"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_17",
+      "description": "Which instrument is subject to a separate repayment schedule?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.17"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "card installment plan",
+          "neither instrument",
+          "collector-held claim"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_15",
+      "description": "What route is available for the approved funding legs?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.15"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "all original sources available",
+          "one route closed",
+          "provider status conflicting"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_10",
+      "description": "What alternate route has the payer and payment owner approved?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "verified successor instrument",
+          "original route restored",
+          "no approval"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_18",
+      "description": "Which mutation owns this refund reservation?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.18"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "fresh version and unused key",
+          "matching committed key",
+          "competing reservation",
+          "amount exceeds free principal"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_11",
+      "description": "What is the authoritative settlement position?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "all sources settled",
+          "some legs settled",
+          "declined before commitment",
+          "unknown commit",
+          "processing"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_12",
+      "description": "What happened to the outstanding leg independently of settled legs?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.12"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "confirmed later success",
+          "credit leg rejected",
+          "stale local ledger",
+          "external dispute"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_01",
+      "description": "Which enterprise mandate covers this delegate and purchase line?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "scoped purchasing mandate",
+          "read-only mandate",
+          "dual approval outstanding",
+          "revoked"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_02",
+      "description": "Which compatible term was recorded at transaction time?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "extended quality remedy",
+          "ordinary terms",
+          "conflicting amendments",
+          "contract belongs to another buyer"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_03",
+      "description": "Who is authorized to act as importer for the return?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "registered merchant broker",
+          "enterprise consignee mandate",
+          "no authorized importer"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_04",
+      "description": "How does settlement affect the sales invoice?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "final enterprise invoice",
+          "unissued invoice",
+          "consumer receipt only",
+          "billing request without refund"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_05",
+      "description": "What portion of the issued invoice is reversed?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "partial taxable line",
+          "entire invoice",
+          "multi-entity invoice"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_06",
+      "description": "Which accounting period can receive the linked credit note?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "original period open",
+          "closed period current adjustment",
+          "posting dispute"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_07",
+      "description": "Which invoice change is requested?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "draft correction",
+          "final recipient error",
+          "copy request"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_08",
+      "description": "Which billing fields can the verified requester receive?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "full billing scope",
+          "restricted procurement scope",
+          "no billing scope"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_01",
+      "description": "Which protected service is requested?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "product danger",
+          "appeal",
+          "takeover",
+          "personal data",
+          "review coercion"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_02",
+      "description": "Which exposure requires immediate containment?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "unsafe product",
+          "injury report",
+          "restricted transit",
+          "no active hazard"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_03",
+      "description": "Which remedy determination is being challenged?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "new evidence",
+          "final adverse decision",
+          "service conduct",
+          "clarification only"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_04",
+      "description": "Which assets are exposed to suspected misuse?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "active session",
+          "unrecognized capture",
+          "lost factor",
+          "no supporting evidence"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_05",
+      "description": "Which privacy operation is authorized?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "access export",
+          "verified correction",
+          "deletion",
+          "scope unresolved"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_06",
+      "description": "What service conduct needs investigation?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "review suppression",
+          "agent conduct",
+          "timeliness"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_07",
+      "description": "What must be removed from the disclosure?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "third-party data",
+          "restricted enterprise records",
+          "no protected overlap"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_08",
+      "description": "Which records remain subject to retention?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "financial retention",
+          "open obligation",
+          "none"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ops_01",
+      "description": "What does the overdue obligation depend on?",
+      "module": "exception",
+      "owner": "Case operations",
+      "table": "exception_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "OPS.01"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "external event",
+          "undetermined commit",
+          "policy owner",
+          "unassigned work"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ops_02",
+      "description": "What is the controlling task state?",
+      "module": "exception",
+      "owner": "Case operations",
+      "table": "exception_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "OPS.02"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "owner still active",
+          "callback overdue",
+          "receipt available"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ops_03",
+      "description": "What can the source prove after an uncertain write?",
+      "module": "exception",
+      "owner": "Case operations",
+      "table": "exception_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "OPS.03"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "matching committed receipt",
+          "definitely absent",
+          "partial settlement",
+          "still unknown"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ops_04",
+      "description": "Which authority can resolve the conflicting records?",
+      "module": "exception",
+      "owner": "Case operations",
+      "table": "exception_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "OPS.04"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "merchant commitment",
+          "processor evidence",
+          "privacy boundary",
+          "contract amendment"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ops_05",
+      "description": "Which commitments remain after the remedy posts?",
+      "module": "exception",
+      "owner": "Case operations",
+      "table": "exception_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "OPS.05"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "all required receipts confirmed",
+          "credit note outstanding",
+          "funding leg outstanding",
+          "open appeal",
+          "unrelated child open"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_in_06",
+      "description": "Which financial rights accompany the delegate's return mandate?",
+      "module": "access",
+      "owner": "Transaction service",
+      "table": "access_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "IN.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "original payer only",
+          "approved corporate instrument",
+          "collection only"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_09",
+      "description": "Which procurement instrument can commit this cost center to a partial return?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "line-level purchase authority",
+          "master agreement with countersignature",
+          "custody authority only"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_09",
+      "description": "Which unit was sold with the retained kit entitlement?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "serialized removable module",
+          "pooled consumable",
+          "leased component"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_09",
+      "description": "What declared value cover is available on the authorized carrier lane?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "within basic cover",
+          "merchant blanket cover",
+          "separate insured service required"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_09",
+      "description": "Which collection service can enter the return premises?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "commercial dock booking",
+          "residential window",
+          "restricted site without access"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_10",
+      "description": "What custody evidence controls the separate transit claim?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "exception at carrier transfer",
+          "clean delivery later damage",
+          "loss origin unresolved"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_08",
+      "description": "Which payment-source allocation method was recorded for a partial reversal?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "reverse specific original line shares",
+          "restore stored value first",
+          "missing split ledger"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_09",
+      "description": "How is the refundable amount denominated across the two ledgers?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "same currency on sale and capture",
+          "locked capture exchange rate",
+          "unverified exchange basis"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_19",
+      "description": "Who may release the computed principal under the configured amount mandate?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.19"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "agent within ceiling",
+          "supervisor release required",
+          "outside refundable amount"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_10",
+      "description": "Do the two receipts reconcile to the same funding obligation?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "reconciled by source and currency",
+          "one receipt reversed",
+          "duplicate processor receipt"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_10",
+      "description": "How is the negative tax entry attributed on the original invoice?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "single original tax jurisdiction",
+          "two allocable jurisdictions",
+          "unmatched tax registration"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_08",
+      "description": "Which adapter can satisfy the documented interface requirements?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "certified in catalog",
+          "included with selected variant",
+          "unsupported voltage"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_cat_09",
+      "description": "What does the site preparation record permit?",
+      "module": "presale",
+      "owner": "Catalog operations",
+      "table": "presale_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "CAT.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "site ready",
+          "survey required",
+          "unsupported location"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_10",
+      "description": "Who currently owns the requested replacement contact channel?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "unbound",
+          "same verified account",
+          "different active account"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_acc_11",
+      "description": "Which shared resources would lose an owner at closure?",
+      "module": "account",
+      "owner": "Account operations",
+      "table": "account_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ACC.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "organization ownership",
+          "family subscription",
+          "no dependencies"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_09",
+      "description": "How was the preferred exclusive benefit selected?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "highest immediate saving",
+          "buyer retains points",
+          "buyer undecided"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_10",
+      "description": "Which subscription period did the renewal fund?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "future unstarted period",
+          "active service period",
+          "duplicate period"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_09",
+      "description": "How can the warehouse release the uncancelled quantity?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "independent pick unit",
+          "shared carton before seal",
+          "carton already sealed"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_log_11",
+      "description": "Which redirect authority is recorded for the shipment?",
+      "module": "logistics",
+      "owner": "Carrier operations",
+      "table": "logistics_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "LOG.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "recipient pickup-point permission",
+          "shipper-only change",
+          "customs label locked"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_10",
+      "description": "Which portion of the paid service is independently reversible?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "dated unused period",
+          "consumed seat with transferable balance",
+          "indivisible license"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_07",
+      "description": "What does the exchange consent cover?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "same specification at original price",
+          "explicitly accepted substitute",
+          "unapproved surcharge"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_07",
+      "description": "Which replacement inventory is actually available to reserve?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "saleable service stock",
+          "quarantined batch",
+          "regional pool"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rep_08",
+      "description": "What did diagnosis change relative to the accepted repair estimate?",
+      "module": "repair",
+      "owner": "Service workshop",
+      "table": "repair_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REP.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "unchanged scope",
+          "higher cost",
+          "uneconomic repair"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_09",
+      "description": "Which authoritative source controls the disputed personal field?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "verified customer profile",
+          "invoice identity",
+          "enterprise directory"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_safe_10",
+      "description": "Which form of erasure preserves unrelated account rights?",
+      "module": "safety",
+      "owner": "Safety and privacy operations",
+      "table": "safety_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "SAFE.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "single-user account",
+          "shared account",
+          "linked pseudonymous entitlement"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ops_06",
+      "description": "Which escalation is permitted for this missed callback?",
+      "module": "exception",
+      "owner": "Case operations",
+      "table": "exception_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "OPS.06"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "alternate carrier desk",
+          "finance settlement owner",
+          "customer confirmation pending"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ops_07",
+      "description": "Which issued commitment resolves the competing merchant terms?",
+      "module": "exception",
+      "owner": "Case operations",
+      "table": "exception_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "OPS.07"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "sale-time promise",
+          "later accepted amendment",
+          "irreconcilable evidence"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_20",
+      "description": "How does final valuation compare with the authorized conditional return offer?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.20"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "within agreed amounts and benefit terms",
+          "material reduction or new obligation",
+          "greater entitlement without adverse change"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_11",
+      "description": "Which balance can fund this merchant-liable refund before source disbursement?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "unreleased merchant proceeds",
+          "funded merchant reserve",
+          "protected purchase with merchant shortfall",
+          "unprotected shortfall"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_12",
+      "description": "Which recorded guarantee covers the merchant shortfall?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.12"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "transaction service advance within remaining cover",
+          "insurer must authorize first",
+          "guarantee exhausted"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ord_10",
+      "description": "Which fulfillment evidence explains the reported missing quantity?",
+      "module": "order",
+      "owner": "Fulfillment operations",
+      "table": "order_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "ORD.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "separate parcel still moving",
+          "warehouse short pick",
+          "carrier seal broken",
+          "inventory and delivery disagree"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_08",
+      "description": "Which disposition for the linked accessory was agreed before return?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.08"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "include accessory in authorized parcel",
+          "customer retains it under contract",
+          "customer disputes condition"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_el_11",
+      "description": "What service modification occurred after the last authorized repair?",
+      "module": "eligibility",
+      "owner": "Returns operations",
+      "table": "eligibility_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EL.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "authorized firmware only",
+          "unapproved modification causally unrelated",
+          "modification could explain the failure",
+          "no intervening work"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_10",
+      "description": "What establishes whether the modification caused the claimed failure?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "independent diagnostic excludes causation",
+          "modification caused claimed fault",
+          "attribution unresolved"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_10",
+      "description": "Which battery configuration is declared for the reverse parcel?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.10"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "cell installed in equipment",
+          "loose spare cell",
+          "damaged or swollen cell",
+          "no battery"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_rev_11",
+      "description": "What liquid or process contamination remains in the returned equipment?",
+      "module": "reverse",
+      "owner": "Reverse transport coordinator",
+      "table": "reverse_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "REV.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "dry electronic module",
+          "safe removable residue",
+          "unknown industrial residue"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_wh_09",
+      "description": "Which customer data protection permits service access to the returned unit?",
+      "module": "inspection",
+      "owner": "Returns warehouse",
+      "table": "inspection_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "WH.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "encrypted logs and isolated service partition",
+          "customer requests witnessed erasure",
+          "unencrypted personal data without consent",
+          "no stored customer data"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_ev_09",
+      "description": "What inspection method can establish the agreed defect without exceeding the mandate?",
+      "module": "evidence",
+      "owner": "Remedy specialist",
+      "table": "evidence_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "EV.09"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "non destructive isolated bench test",
+          "destructive test within written authorization",
+          "destructive test outside authorization",
+          "unsafe energized test"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_13",
+      "description": "Which legal-economic origin backs the captured store credit?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.13"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "purchased stored value",
+          "earlier cash refund held in credit",
+          "promotional service grant",
+          "mixed provenance"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_24",
+      "description": "What remedy restores the noncash grant under its earning terms?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.24"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "reissue original service entitlement",
+          "convertible by recorded agreement",
+          "nonrestorable"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_21",
+      "description": "Which concurrent payment dispute encumbers this line at reservation time?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.21"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "none",
+          "separate line dispute",
+          "same principal under chargeback",
+          "unconfirmed provider reserve"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_23",
+      "description": "Which prior adjustment state supplies the remaining line ceiling?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.23"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "source confirmed final credit",
+          "reversed credit",
+          "pending credit",
+          "amount under independent dispute"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_14",
+      "description": "How does the installment provider treat unearned finance charges after the principal credit?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.14"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "provider cancels unearned charges",
+          "charges remain and merchant promised reimbursement",
+          "provider schedule unresolved",
+          "interest free plan"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_mkt_11",
+      "description": "What validity should the restored coupon carry under the original defect terms?",
+      "module": "marketing",
+      "owner": "Pricing operations",
+      "table": "marketing_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "MKT.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "restore with minimum remaining validity",
+          "original expiry still sufficient",
+          "merchant no longer accepts coupon",
+          "buyer chooses permitted points equivalent"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_biz_11",
+      "description": "What earlier tax adjustment affects the eligible component tax?",
+      "module": "enterprise",
+      "owner": "Enterprise operations",
+      "table": "enterprise_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "BIZ.11"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "no prior tax credit",
+          "partial prior tax credit",
+          "original tax fully reversed",
+          "conflicting tax credit"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_fin_25",
+      "description": "What valuation remains after removing previously credited tax?",
+      "module": "refund",
+      "owner": "Settlement operations",
+      "table": "refund_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "FIN.25"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "principal and freight remain",
+          "entire entitlement exhausted",
+          "buyer contests adjustment"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "inspect_pay_15",
+      "description": "Who owns the original stored-value instrument when the refund is committed?",
+      "module": "payment",
+      "owner": "Payments operations",
+      "table": "payment_observations",
+      "lookup": {
+        "case_id": "argument",
+        "node_id": "PAY.15"
+      },
+      "arguments": {
+        "case_id": "string",
+        "actor_scope": "authorized module set",
+        "as_of_event": "integer"
+      },
+      "returns": {
+        "status": "known | unknown | conflicting | not_applicable | tool_error",
+        "value": [
+          "same purchasing entity",
+          "verified legal successor",
+          "gift recipient owns separate wallet",
+          "instrument ownership disputed"
+        ],
+        "available_at": "event number",
+        "revision": "integer"
+      },
+      "permission": "assigned operator with module scope",
+      "side_effect": "none"
+    },
+    {
+      "name": "reserve_principal",
+      "description": "Conditionally reserve the refundable source balances",
+      "arguments": [
+        "case_id",
+        "expected_version",
+        "idempotency_key"
+      ],
+      "owner": "Transaction service",
+      "permission": "Assigned operation owner",
+      "returns": "Receipt or open obligation",
+      "mode": "synthetic case operation"
+    },
+    {
+      "name": "post_source_receipt",
+      "description": "Apply one source-confirmed settlement receipt",
+      "arguments": [
+        "case_id",
+        "source",
+        "amount_minor",
+        "currency",
+        "receipt_id"
+      ],
+      "owner": "Transaction service",
+      "permission": "Assigned operation owner",
+      "returns": "Receipt or open obligation",
+      "mode": "synthetic case operation"
+    },
+    {
+      "name": "open_task",
+      "description": "Create a scoped waiting task with a resume address",
+      "arguments": [
+        "case_id",
+        "node_id",
+        "owner",
+        "due_at",
+        "next_update"
+      ],
+      "owner": "Transaction service",
+      "permission": "Assigned operation owner",
+      "returns": "Receipt or open obligation",
+      "mode": "synthetic case operation"
+    },
+    {
+      "name": "resume_case",
+      "description": "Release observations supplied by the authenticated event source",
+      "arguments": [
+        "case_id",
+        "event_index",
+        "source"
+      ],
+      "owner": "Transaction service",
+      "permission": "Assigned operation owner",
+      "returns": "Receipt or open obligation",
+      "mode": "synthetic case operation"
+    },
+    {
+      "name": "close_case",
+      "description": "Close after all required funded sources and dependent obligations resolve",
+      "arguments": [
+        "case_id",
+        "case_version"
+      ],
+      "owner": "Transaction service",
+      "permission": "Assigned operation owner",
+      "returns": "Receipt or open obligation",
+      "mode": "synthetic case operation"
+    }
+  ]
+}

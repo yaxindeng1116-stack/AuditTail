@@ -1,0 +1,1903 @@
+{
+  "version": "3.0.0",
+  "id": "account",
+  "entry": "ACC.01",
+  "owner": "Account operations",
+  "nodes": [
+    {
+      "id": "ACC.01",
+      "module": "account",
+      "type": "decision",
+      "title": "Which identity lifecycle operation is being requested?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which identity lifecycle operation is being requested?",
+      "required_observations": [
+        "state_acc_01"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_01"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_01",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "sign in",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "sign in"
+          },
+          "kind": "transition",
+          "target": "ACC.02",
+          "effect": "Apply \"sign in\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "recover lost factor",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "recover lost factor"
+          },
+          "kind": "transition",
+          "target": "ACC.03",
+          "effect": "Apply \"recover lost factor\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "change binding",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "change binding"
+          },
+          "kind": "transition",
+          "target": "ACC.04",
+          "effect": "Apply \"change binding\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "close account",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "close account"
+          },
+          "kind": "transition",
+          "target": "ACC.05",
+          "effect": "Apply \"close account\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "transfer entitlement",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "transfer entitlement"
+          },
+          "kind": "transition",
+          "target": "ACC.07",
+          "effect": "Apply \"transfer entitlement\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "suspected takeover",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "suspected takeover"
+          },
+          "kind": "transition",
+          "target": "SAFE.04",
+          "effect": "Apply \"suspected takeover\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "correct identity data",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "correct identity data"
+          },
+          "kind": "transition",
+          "target": "SAFE.05",
+          "effect": "Apply \"correct identity data\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "new registration",
+          "guard": {
+            "field": "state_acc_01",
+            "equals": "new registration"
+          },
+          "kind": "transition",
+          "target": "ACC.08",
+          "effect": "Apply \"new registration\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.refer_verified_organization_administrator",
+      "module": "account",
+      "type": "work_item",
+      "title": "refer verified organization administrator",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign refer verified organization administrator to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ACC.02",
+      "module": "account",
+      "type": "decision",
+      "title": "Which authority controls sign-in for the identifier?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which authority controls sign-in for the identifier?",
+      "required_observations": [
+        "state_acc_02"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_02"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_02",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "enterprise federation",
+          "guard": {
+            "field": "state_acc_02",
+            "equals": "enterprise federation"
+          },
+          "kind": "transition",
+          "target": "TASK.refer_verified_organization_administrator",
+          "effect": "refer verified organization administrator"
+        },
+        {
+          "outcome": "local credential",
+          "guard": {
+            "field": "state_acc_02",
+            "equals": "local credential"
+          },
+          "kind": "transition",
+          "target": "ACC.03",
+          "effect": "Apply \"local credential\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "unregistered",
+          "guard": {
+            "field": "state_acc_02",
+            "equals": "unregistered"
+          },
+          "kind": "transition",
+          "target": "ACC.08",
+          "effect": "Apply \"unregistered\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "disabled for risk",
+          "guard": {
+            "field": "state_acc_02",
+            "equals": "disabled for risk"
+          },
+          "kind": "transition",
+          "target": "SAFE.04",
+          "effect": "Apply \"disabled for risk\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.issue_scoped_reset_challenge",
+      "module": "account",
+      "type": "outcome",
+      "title": "issue scoped reset challenge",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "issue scoped reset challenge",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.specialist_ownership_recovery",
+      "module": "account",
+      "type": "work_item",
+      "title": "specialist ownership recovery",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign specialist ownership recovery to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ACC.03",
+      "module": "account",
+      "type": "decision",
+      "title": "Which recovery evidence is available now?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which recovery evidence is available now?",
+      "required_observations": [
+        "state_acc_03"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_03"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_03",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "enrolled factor",
+          "guard": {
+            "field": "state_acc_03",
+            "equals": "enrolled factor"
+          },
+          "kind": "transition",
+          "target": "DONE.issue_scoped_reset_challenge",
+          "effect": "issue scoped reset challenge"
+        },
+        {
+          "outcome": "trusted active session",
+          "guard": {
+            "field": "state_acc_03",
+            "equals": "trusted active session"
+          },
+          "kind": "transition",
+          "target": "ACC.04",
+          "effect": "Apply \"trusted active session\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "ongoing recovery",
+          "guard": {
+            "field": "state_acc_03",
+            "equals": "ongoing recovery"
+          },
+          "kind": "transition",
+          "target": "OPS.02",
+          "effect": "Apply \"ongoing recovery\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "lost channels",
+          "guard": {
+            "field": "state_acc_03",
+            "equals": "lost channels"
+          },
+          "kind": "transition",
+          "target": "TASK.specialist_ownership_recovery",
+          "effect": "specialist ownership recovery"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.defer_binding_until_hold_expires",
+      "module": "account",
+      "type": "work_item",
+      "title": "defer binding until hold expires",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign defer binding until hold expires to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ACC.04",
+      "module": "account",
+      "type": "decision",
+      "title": "What governs the requested factor replacement?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What governs the requested factor replacement?",
+      "required_observations": [
+        "state_acc_04"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_04"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_04",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "verified step-up",
+          "guard": {
+            "field": "state_acc_04",
+            "equals": "verified step-up"
+          },
+          "kind": "transition",
+          "target": "ACC.10",
+          "effect": "Apply \"verified step-up\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "recent recovery hold",
+          "guard": {
+            "field": "state_acc_04",
+            "equals": "recent recovery hold"
+          },
+          "kind": "transition",
+          "target": "TASK.defer_binding_until_hold_expires",
+          "effect": "defer binding until hold expires"
+        },
+        {
+          "outcome": "compromise signal",
+          "guard": {
+            "field": "state_acc_04",
+            "equals": "compromise signal"
+          },
+          "kind": "transition",
+          "target": "SAFE.04",
+          "effect": "Apply \"compromise signal\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "ACC.05",
+      "module": "account",
+      "type": "decision",
+      "title": "What obligation survives closure?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What obligation survives closure?",
+      "required_observations": [
+        "state_acc_05"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_05"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_05",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "open order",
+          "guard": {
+            "field": "state_acc_05",
+            "equals": "open order"
+          },
+          "kind": "transition",
+          "target": "ORD.08",
+          "effect": "Apply \"open order\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "outstanding funds",
+          "guard": {
+            "field": "state_acc_05",
+            "equals": "outstanding funds"
+          },
+          "kind": "transition",
+          "target": "PAY.06",
+          "effect": "Apply \"outstanding funds\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "sole enterprise owner",
+          "guard": {
+            "field": "state_acc_05",
+            "equals": "sole enterprise owner"
+          },
+          "kind": "transition",
+          "target": "ACC.06",
+          "effect": "Apply \"sole enterprise owner\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "active subscription",
+          "guard": {
+            "field": "state_acc_05",
+            "equals": "active subscription"
+          },
+          "kind": "transition",
+          "target": "ACC.07",
+          "effect": "Apply \"active subscription\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "clear",
+          "guard": {
+            "field": "state_acc_05",
+            "equals": "clear"
+          },
+          "kind": "transition",
+          "target": "ACC.11",
+          "effect": "Apply \"clear\" as the basis for the next disposition"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.request_organization_nomination",
+      "module": "account",
+      "type": "work_item",
+      "title": "request organization nomination",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request organization nomination to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ACC.06",
+      "module": "account",
+      "type": "decision",
+      "title": "Who can assume the enterprise owner role?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Who can assume the enterprise owner role?",
+      "required_observations": [
+        "state_acc_06"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_06"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_06",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "verified successor",
+          "guard": {
+            "field": "state_acc_06",
+            "equals": "verified successor"
+          },
+          "kind": "call",
+          "target": "BIZ.01",
+          "resume": "ACC.09",
+          "effect": "Apply \"verified successor\" as the basis for delegation and subsequent resumption"
+        },
+        {
+          "outcome": "no eligible successor",
+          "guard": {
+            "field": "state_acc_06",
+            "equals": "no eligible successor"
+          },
+          "kind": "transition",
+          "target": "TASK.request_organization_nomination",
+          "effect": "request organization nomination"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.migrate_verified_entitlement",
+      "module": "account",
+      "type": "outcome",
+      "title": "migrate verified entitlement",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "migrate verified entitlement",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.retain_original_ownership",
+      "module": "account",
+      "type": "outcome",
+      "title": "retain original ownership",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "retain original ownership",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ACC.07",
+      "module": "account",
+      "type": "decision",
+      "title": "What may happen to the active service entitlement?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What may happen to the active service entitlement?",
+      "required_observations": [
+        "state_acc_07"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_07"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_07",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "transfer permitted",
+          "guard": {
+            "field": "state_acc_07",
+            "equals": "transfer permitted"
+          },
+          "kind": "transition",
+          "target": "DONE.migrate_verified_entitlement",
+          "effect": "migrate verified entitlement"
+        },
+        {
+          "outcome": "cancel at renewal",
+          "guard": {
+            "field": "state_acc_07",
+            "equals": "cancel at renewal"
+          },
+          "kind": "transition",
+          "target": "MKT.06",
+          "effect": "Apply \"cancel at renewal\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "nontransferable",
+          "guard": {
+            "field": "state_acc_07",
+            "equals": "nontransferable"
+          },
+          "kind": "transition",
+          "target": "DONE.retain_original_ownership",
+          "effect": "retain original ownership"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.create_verified_identity",
+      "module": "account",
+      "type": "outcome",
+      "title": "create verified identity",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "create verified identity",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.request_enterprise_invitation",
+      "module": "account",
+      "type": "work_item",
+      "title": "request enterprise invitation",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign request enterprise invitation to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ACC.08",
+      "module": "account",
+      "type": "decision",
+      "title": "What is the status of this registration identifier?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "What is the status of this registration identifier?",
+      "required_observations": [
+        "state_acc_08"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_08"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_08",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "free",
+          "guard": {
+            "field": "state_acc_08",
+            "equals": "free"
+          },
+          "kind": "transition",
+          "target": "DONE.create_verified_identity",
+          "effect": "create verified identity"
+        },
+        {
+          "outcome": "already bound",
+          "guard": {
+            "field": "state_acc_08",
+            "equals": "already bound"
+          },
+          "kind": "transition",
+          "target": "ACC.02",
+          "effect": "Apply \"already bound\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "reserved organization domain",
+          "guard": {
+            "field": "state_acc_08",
+            "equals": "reserved organization domain"
+          },
+          "kind": "transition",
+          "target": "TASK.request_enterprise_invitation",
+          "effect": "request enterprise invitation"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "TASK.await_successor_acceptance",
+      "module": "account",
+      "type": "work_item",
+      "title": "await successor acceptance",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign await successor acceptance to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ACC.09",
+      "module": "account",
+      "type": "decision",
+      "title": "Did the ownership transfer commit?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Did the ownership transfer commit?",
+      "required_observations": [
+        "state_acc_09"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_09"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_09",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "confirmed",
+          "guard": {
+            "field": "state_acc_09",
+            "equals": "confirmed"
+          },
+          "kind": "transition",
+          "target": "ACC.05",
+          "effect": "Apply \"confirmed\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "version conflict",
+          "guard": {
+            "field": "state_acc_09",
+            "equals": "version conflict"
+          },
+          "kind": "transition",
+          "target": "OPS.03",
+          "effect": "Apply \"version conflict\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "pending acceptance",
+          "guard": {
+            "field": "state_acc_09",
+            "equals": "pending acceptance"
+          },
+          "kind": "transition",
+          "target": "TASK.await_successor_acceptance",
+          "effect": "await successor acceptance"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.replace_verified_binding",
+      "module": "account",
+      "type": "outcome",
+      "title": "replace verified binding",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "replace verified binding",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "DONE.confirm_existing_binding",
+      "module": "account",
+      "type": "outcome",
+      "title": "confirm existing binding",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "confirm existing binding",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "TASK.resolve_binding_ownership",
+      "module": "account",
+      "type": "work_item",
+      "title": "resolve binding ownership",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "Assign resolve binding ownership to the owner with a due time.",
+      "postconditions": [
+        "Track the outstanding task until an authoritative completion."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "pending"
+    },
+    {
+      "id": "ACC.10",
+      "module": "account",
+      "type": "decision",
+      "title": "Who currently owns the requested replacement contact channel?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Who currently owns the requested replacement contact channel?",
+      "required_observations": [
+        "state_acc_10"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_10"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_10",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "unbound",
+          "guard": {
+            "field": "state_acc_10",
+            "equals": "unbound"
+          },
+          "kind": "transition",
+          "target": "DONE.replace_verified_binding",
+          "effect": "replace verified binding"
+        },
+        {
+          "outcome": "same verified account",
+          "guard": {
+            "field": "state_acc_10",
+            "equals": "same verified account"
+          },
+          "kind": "transition",
+          "target": "DONE.confirm_existing_binding",
+          "effect": "confirm existing binding"
+        },
+        {
+          "outcome": "different active account",
+          "guard": {
+            "field": "state_acc_10",
+            "equals": "different active account"
+          },
+          "kind": "transition",
+          "target": "TASK.resolve_binding_ownership",
+          "effect": "resolve binding ownership"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    },
+    {
+      "id": "DONE.close_verified_account",
+      "module": "account",
+      "type": "outcome",
+      "title": "close verified account",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": null,
+      "required_observations": [],
+      "guard": null,
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": "close verified account",
+      "postconditions": [
+        "Record the result for the scoped operation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": "completed_operation"
+    },
+    {
+      "id": "ACC.11",
+      "module": "account",
+      "type": "decision",
+      "title": "Which shared resources would lose an owner at closure?",
+      "applies_if": "A matching incoming transition or authorized entry selects this procedure.",
+      "question": "Which shared resources would lose an owner at closure?",
+      "required_observations": [
+        "state_acc_11"
+      ],
+      "guard": {
+        "op": "match_known_enum",
+        "field": "state_acc_11"
+      },
+      "preconditions": [
+        "Assigned operator has case-scoped access."
+      ],
+      "action": {
+        "function": "inspect_acc_11",
+        "case_id": "$case_id"
+      },
+      "postconditions": [
+        "Apply the selected disposition to the scoped operation and follow its continuation."
+      ],
+      "owner": "Account operations",
+      "sla": {
+        "follow_up_hours": 24
+      },
+      "transitions": [
+        {
+          "outcome": "organization ownership",
+          "guard": {
+            "field": "state_acc_11",
+            "equals": "organization ownership"
+          },
+          "kind": "transition",
+          "target": "ACC.06",
+          "effect": "Apply \"organization ownership\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "family subscription",
+          "guard": {
+            "field": "state_acc_11",
+            "equals": "family subscription"
+          },
+          "kind": "transition",
+          "target": "ACC.07",
+          "effect": "Apply \"family subscription\" as the basis for the next disposition"
+        },
+        {
+          "outcome": "no dependencies",
+          "guard": {
+            "field": "state_acc_11",
+            "equals": "no dependencies"
+          },
+          "kind": "transition",
+          "target": "DONE.close_verified_account",
+          "effect": "close verified account"
+        }
+      ],
+      "on_unknown": "WAIT.evidence",
+      "on_conflict": "WAIT.review",
+      "on_tool_error": "WAIT.reconcile",
+      "on_not_applicable": "WAIT.review",
+      "hard_rule_refs": [
+        "HR-01",
+        "HR-03",
+        "HR-19"
+      ],
+      "policy_id": "POL-ACCOUNT",
+      "terminal_status": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "IN.01",
+      "to": "ACC.01",
+      "kind": "transition",
+      "label": "account operation"
+    },
+    {
+      "from": "ACC.01",
+      "to": "ACC.02",
+      "kind": "transition",
+      "label": "sign in"
+    },
+    {
+      "from": "ACC.01",
+      "to": "ACC.03",
+      "kind": "transition",
+      "label": "recover lost factor"
+    },
+    {
+      "from": "ACC.01",
+      "to": "ACC.04",
+      "kind": "transition",
+      "label": "change binding"
+    },
+    {
+      "from": "ACC.01",
+      "to": "ACC.05",
+      "kind": "transition",
+      "label": "close account"
+    },
+    {
+      "from": "ACC.01",
+      "to": "ACC.07",
+      "kind": "transition",
+      "label": "transfer entitlement"
+    },
+    {
+      "from": "ACC.01",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "suspected takeover"
+    },
+    {
+      "from": "ACC.01",
+      "to": "SAFE.05",
+      "kind": "transition",
+      "label": "correct identity data"
+    },
+    {
+      "from": "ACC.01",
+      "to": "ACC.08",
+      "kind": "transition",
+      "label": "new registration"
+    },
+    {
+      "from": "ACC.01",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.01",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.01",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.02",
+      "to": "TASK.refer_verified_organization_administrator",
+      "kind": "transition",
+      "label": "enterprise federation"
+    },
+    {
+      "from": "ACC.02",
+      "to": "ACC.03",
+      "kind": "transition",
+      "label": "local credential"
+    },
+    {
+      "from": "ACC.02",
+      "to": "ACC.08",
+      "kind": "transition",
+      "label": "unregistered"
+    },
+    {
+      "from": "ACC.02",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "disabled for risk"
+    },
+    {
+      "from": "ACC.02",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.02",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.02",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.03",
+      "to": "DONE.issue_scoped_reset_challenge",
+      "kind": "transition",
+      "label": "enrolled factor"
+    },
+    {
+      "from": "ACC.03",
+      "to": "ACC.04",
+      "kind": "transition",
+      "label": "trusted active session"
+    },
+    {
+      "from": "ACC.03",
+      "to": "OPS.02",
+      "kind": "transition",
+      "label": "ongoing recovery"
+    },
+    {
+      "from": "ACC.03",
+      "to": "TASK.specialist_ownership_recovery",
+      "kind": "transition",
+      "label": "lost channels"
+    },
+    {
+      "from": "ACC.03",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.03",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.03",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.04",
+      "to": "ACC.10",
+      "kind": "transition",
+      "label": "verified step-up"
+    },
+    {
+      "from": "ACC.04",
+      "to": "TASK.defer_binding_until_hold_expires",
+      "kind": "transition",
+      "label": "recent recovery hold"
+    },
+    {
+      "from": "ACC.04",
+      "to": "SAFE.04",
+      "kind": "transition",
+      "label": "compromise signal"
+    },
+    {
+      "from": "ACC.04",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.04",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.04",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.05",
+      "to": "ORD.08",
+      "kind": "transition",
+      "label": "open order"
+    },
+    {
+      "from": "ACC.05",
+      "to": "PAY.06",
+      "kind": "transition",
+      "label": "outstanding funds"
+    },
+    {
+      "from": "ACC.05",
+      "to": "ACC.06",
+      "kind": "transition",
+      "label": "sole enterprise owner"
+    },
+    {
+      "from": "ACC.05",
+      "to": "ACC.07",
+      "kind": "transition",
+      "label": "active subscription"
+    },
+    {
+      "from": "ACC.05",
+      "to": "ACC.11",
+      "kind": "transition",
+      "label": "clear"
+    },
+    {
+      "from": "ACC.05",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.05",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.05",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.06",
+      "to": "BIZ.01",
+      "kind": "call",
+      "label": "verified successor",
+      "resume": "ACC.09"
+    },
+    {
+      "from": "ACC.06",
+      "to": "TASK.request_organization_nomination",
+      "kind": "transition",
+      "label": "no eligible successor"
+    },
+    {
+      "from": "ACC.06",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.06",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.06",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.07",
+      "to": "DONE.migrate_verified_entitlement",
+      "kind": "transition",
+      "label": "transfer permitted"
+    },
+    {
+      "from": "ACC.07",
+      "to": "MKT.06",
+      "kind": "transition",
+      "label": "cancel at renewal"
+    },
+    {
+      "from": "ACC.07",
+      "to": "DONE.retain_original_ownership",
+      "kind": "transition",
+      "label": "nontransferable"
+    },
+    {
+      "from": "ACC.07",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.07",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.07",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.08",
+      "to": "DONE.create_verified_identity",
+      "kind": "transition",
+      "label": "free"
+    },
+    {
+      "from": "ACC.08",
+      "to": "ACC.02",
+      "kind": "transition",
+      "label": "already bound"
+    },
+    {
+      "from": "ACC.08",
+      "to": "TASK.request_enterprise_invitation",
+      "kind": "transition",
+      "label": "reserved organization domain"
+    },
+    {
+      "from": "ACC.08",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.08",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.08",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.09",
+      "to": "ACC.05",
+      "kind": "transition",
+      "label": "confirmed"
+    },
+    {
+      "from": "ACC.09",
+      "to": "OPS.03",
+      "kind": "transition",
+      "label": "version conflict"
+    },
+    {
+      "from": "ACC.09",
+      "to": "TASK.await_successor_acceptance",
+      "kind": "transition",
+      "label": "pending acceptance"
+    },
+    {
+      "from": "ACC.09",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.09",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.09",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "SAFE.04",
+      "to": "ACC.03",
+      "kind": "transition",
+      "label": "lost factor"
+    },
+    {
+      "from": "SAFE.08",
+      "to": "ACC.05",
+      "kind": "transition",
+      "label": "open obligation"
+    },
+    {
+      "from": "ACC.10",
+      "to": "DONE.replace_verified_binding",
+      "kind": "transition",
+      "label": "unbound"
+    },
+    {
+      "from": "ACC.10",
+      "to": "DONE.confirm_existing_binding",
+      "kind": "transition",
+      "label": "same verified account"
+    },
+    {
+      "from": "ACC.10",
+      "to": "TASK.resolve_binding_ownership",
+      "kind": "transition",
+      "label": "different active account"
+    },
+    {
+      "from": "ACC.10",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.10",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.10",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "ACC.11",
+      "to": "ACC.06",
+      "kind": "transition",
+      "label": "organization ownership"
+    },
+    {
+      "from": "ACC.11",
+      "to": "ACC.07",
+      "kind": "transition",
+      "label": "family subscription"
+    },
+    {
+      "from": "ACC.11",
+      "to": "DONE.close_verified_account",
+      "kind": "transition",
+      "label": "no dependencies"
+    },
+    {
+      "from": "ACC.11",
+      "to": "WAIT.evidence",
+      "kind": "exception",
+      "label": "on_unknown"
+    },
+    {
+      "from": "ACC.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_conflict"
+    },
+    {
+      "from": "ACC.11",
+      "to": "WAIT.reconcile",
+      "kind": "exception",
+      "label": "on_tool_error"
+    },
+    {
+      "from": "ACC.11",
+      "to": "WAIT.review",
+      "kind": "exception",
+      "label": "on_not_applicable"
+    },
+    {
+      "from": "EL.10",
+      "to": "ACC.07",
+      "kind": "transition",
+      "label": "consumed seat with transferable balance"
+    },
+    {
+      "from": "SAFE.10",
+      "to": "ACC.07",
+      "kind": "transition",
+      "label": "linked pseudonymous entitlement"
+    },
+    {
+      "from": "BIZ.09",
+      "to": "ACC.09",
+      "kind": "continuation",
+      "label": "Return to ACC.09 when called by ACC.06",
+      "caller": "ACC.06"
+    }
+  ],
+  "policy": {
+    "id": "POL-ACCOUNT",
+    "version": "3.0.0",
+    "owner": "Account operations",
+    "classification": "Synthetic experiment configuration",
+    "parameters": {
+      "binding_hold_hours": 24
+    },
+    "precedence": "Apply a compatible recorded commitment before the general configuration. Escalate a material conflict to the policy owner."
+  }
+}

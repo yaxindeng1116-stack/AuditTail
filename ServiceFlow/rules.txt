@@ -1,0 +1,1 @@
+Version 2.0.0 uses network.sop for the complete English decision network and policies.mjs for versioned hard rules and parameters.
